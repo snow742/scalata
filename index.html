@@ -2,9 +2,9 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>Scalata</title>
-<meta name="claude:search" content="App di scalate sulle scommesse sportive. I consigli del giorno sono divisi in sicura (quote 1,25-1,40) e rischiosa (1,40-1,70): una consigliata grande in alto e le probabili sotto, con campionato, orario, giocata in chiaro, quota giusta e semaforo di affidabilità. Ci sono due scalate automatiche giorno per giorno, le proprie scalate e un registro dei risultati. Stile tabellone sportivo scuro con accento lime e logo a vetta.">
+<meta name="claude:search" content="App di scalate sulle scommesse sportive. I consigli del giorno sono divisi in con sola quota minima 1,40: una consigliata grande in alto e le probabili sotto, con campionato, orario, giocata in chiaro, quota giusta e semaforo di affidabilità. Ci sono due scalate automatiche giorno per giorno, le proprie scalate e un registro dei risultati. Stile tabellone sportivo scuro con accento lime e logo a vetta.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='40 40 96 96'%3E%3CclipPath id='c'%3E%3Crect x='40' y='40' width='96' height='96' rx='22'/%3E%3C/clipPath%3E%3Cg clip-path='url%28%23c%29'%3E%3Crect x='40' y='40' width='96' height='96' rx='22' fill='%230b1f1c'/%3E%3Ccircle cx='108' cy='66' r='13' fill='%23c6f432'/%3E%3Cpath d='M44 132 L80 70 L96 94 L106 82 L132 132 Z' fill='%231f4a40'/%3E%3Cpath d='M58 132 L80 92 L92 112 L104 100 L122 132 Z' fill='%232e6b5c'/%3E%3Cpath d='M80 70 L80 50' stroke='%23eef5ec' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M80 50 L94 55 L80 60 Z' fill='%23c6f432'/%3E%3Cpath d='M66 126 H74 V118 H82 V110 H90' fill='none' stroke='%23c6f432' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -24,7 +24,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#f3f6ee,#0b1f1c);--card:light-dark(#ffffff,#122b27);--line:light-dark(#d9e0d2,#21423c);--ink:light-dark(#0b1f1c,#eef5ec);--mut:light-dark(#4f6460,#9db5ae);--acc:light-dark(#4d7a00,#c6f432);--accInk:light-dark(#ffffff,#0b1f1c);--bad:light-dark(#b3261e,#ff7a6b);--soft:light-dark(#e7f0d6,#1a3a2f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html{-webkit-text-size-adjust:100%;touch-action:manipulation}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
 .num{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
 .wrap{max-width:1040px;margin:0 auto;padding:0 max(4vw,16px)}
 button,input,select{font:inherit;font-size:16px;color:inherit}
@@ -45,7 +45,7 @@ header p{margin:4px 0 0;color:var(--mut);font-size:14px}
 </style>
 <header class="wrap">
   <h1 style="display:flex;align-items:center;gap:10px"><svg width="40" height="40" viewBox="40 40 96 96" aria-hidden="true"><clipPath id="lc"><rect x="40" y="40" width="96" height="96" rx="22"/></clipPath><g clip-path="url(#lc)"><rect x="40" y="40" width="96" height="96" rx="22" fill="#0b1f1c"/><circle cx="108" cy="66" r="13" fill="#c6f432"/><path d="M44 132 L80 70 L96 94 L106 82 L132 132 Z" fill="#1f4a40"/><path d="M58 132 L80 92 L92 112 L104 100 L122 132 Z" fill="#2e6b5c"/><path d="M80 70 L80 50" stroke="#eef5ec" stroke-width="3" stroke-linecap="round"/><path d="M80 50 L94 55 L80 60 Z" fill="#c6f432"/><path d="M66 126 H74 V118 H82 V110 H90" fill="none" stroke="#c6f432" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></svg>Scalata</h1>
-  <p id="h-date">Consigli di giovedì 10 dicembre · quote da verificare su Millennium</p>
+  <p id="h-date">Consigli di giovedì 10 dicembre · solo quote da 1,40 in su</p>
   <nav class="tabs" role="tablist">
     <button role="tab" id="t-sel" aria-selected="true">Consigli</button>
     <button role="tab" id="t-auto" aria-selected="false">Scalate automatiche</button>
@@ -99,10 +99,7 @@ header p{margin:4px 0 0;color:var(--mut);font-size:14px}
 .addto select{min-height:40px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 8px}
 </style>
 <section class="wrap" id="p-sel" style="padding-bottom:30px">
-  <div class="seg" id="seg">
-    <button data-sez="sicura" aria-pressed="true">Sicura<small>quote 1,25–1,40</small></button>
-    <button data-sez="rischiosa" aria-pressed="false">Rischiosa<small>quote 1,40–1,70</small></button>
-  </div>
+    <div id="oggi"></div>
   <div class="addto"><label for="addto">«Usa» aggiunge lo step a:</label><select id="addto"></select></div>
   <div class="lbl">La consigliata <small id="soglia"></small></div>
   <div id="hero"></div>
@@ -134,7 +131,7 @@ header p{margin:4px 0 0;color:var(--mut);font-size:14px}
 </style>
 <section class="wrap" id="p-auto" hidden>
   <div id="auto"></div>
-  <p class="prob" style="padding-bottom:30px">Le scalate automatiche le porto avanti io: ogni giorno gioco la consigliata della sezione, dopo le partite segno centrata o non centrata. Se un giorno non c'è una consigliata, la scalata resta ferma. Se uno step non è centrato, riparte da capo.</p>
+  <p class="prob" style="padding-bottom:30px">Le tre scalate automatiche vanno avanti da sole: ogni giorno scelgono lo step e lo giocano all-in, cioè tutta la cassa, partendo da 50 €. Tu decidi quali seguire: quelle che segui compaiono in cima ai Consigli, dopo le partite segno centrata o non centrata. Se un giorno non c'è una consigliata, la scalata resta ferma. Se uno step non è centrato, riparte da capo.</p>
 </section>
 
 <section class="wrap" id="p-mie" hidden>
@@ -162,7 +159,7 @@ table.rg{width:100%;border-collapse:collapse;font-size:14px}
 <section class="wrap" id="p-reg" hidden style="padding-bottom:30px">
   <div class="rate" id="rate"></div>
   <div class="panel"><h2>Tutte le consigliate</h2>
-    <table class="rg stack"><thead><tr><th>Data</th><th>Sezione</th><th>Giocata</th><th>Quota</th><th>Prob.</th><th>Esito</th></tr></thead><tbody id="reg"></tbody></table>
+    <table class="rg stack"><thead><tr><th>Data</th><th>Giocata</th><th>Quota</th><th>Prob.</th><th>Esito</th></tr></thead><tbody id="reg"></tbody></table>
   </div>
   <p class="prob">Dopo 50–100 consigliate questa pagina dirà se le probabilità dell'app sono vere: se la percentuale reale di centrate è vicina a quella stimata, ci si può fidare.</p>
 </section>
@@ -172,10 +169,9 @@ table.rg{width:100%;border-collapse:collapse;font-size:14px}
 </style>
 <section class="wrap info" id="p-info" hidden>
   <div class="panel">
-    <h2>Sicura o rischiosa</h2>
-    <p><b>Sicura</b>: quote 1,25–1,40. La consigliata deve avere almeno il 72% di probabilità. La cassa cresce piano ma salta meno.</p>
-    <p><b>Rischiosa</b>: quote 1,40–1,70. Basta il 62%. La cassa cresce più in fretta ma salta più spesso.</p>
-    <p>Se nessuna partita supera la soglia, l'app non dà la consigliata: anche «oggi niente scalata» è un consiglio.</p>
+    <h2>Quali giocate</h2>
+    <p>L'app consiglia solo quote da <b>1,40 in su</b>. La consigliata del giorno è la più probabile e deve arrivare almeno al 62%; le altre sono le probabili.</p>
+    <p>Se nessuna partita supera la soglia, l'app non dà la consigliata: anche «oggi niente step» è un consiglio.</p>
   </div>
   <div class="panel">
     <h2>I numeri di ogni giocata</h2>
@@ -187,41 +183,44 @@ table.rg{width:100%;border-collapse:collapse;font-size:14px}
   </div>
   <div class="panel">
     <h2>Le scalate</h2>
-    <p>Ogni step rigioca tutta la cassa e devono riuscire tutti. Con 5 step al 72% la probabilità di chiudere è circa il 19%; al 63% è circa il 10%. Ogni scalata mostra sempre questo numero.</p>
+    <p>Ogni step rigioca tutta la cassa e devono riuscire tutti. Le scalate automatiche (prudente, rischiosa e tris) partono da 50 € e vanno sempre all-in: tutta la cassa su ogni step. Con 5 step al 63% la probabilità di chiuderla è circa il 10%. Ogni scalata mostra sempre questo numero.</p>
   </div>
 </section>
 
 <script>
 {
 /* Consigli del 10/12: quote lette su Forebet il mattino; prob = 75% mercato senza margine + 25% Forebet */
-const SOGLIA={sicura:0.72,rischiosa:0.62};
+const SOGLIA=0.62,QMIN=1.40;
 const C=[
- {id:"d1-bou",sez:"sicura",lega:"Europa League",fase:"6ª giornata",data:"Gio 10/12",ora:"21:00",casa:"Bournemouth",osp:"Viktoria Plzen",mercato:"Esito finale 1X2",gioco:"Vince il Bournemouth",segno:"1",q:1.27,p:0.69,pros:["Bournemouth primo nella fase campionato, 5 vittorie su 5","Forebet prevede 2-0","Mercato senza margine al 74%, Forebet più prudente (54%)"]},
- {id:"d1-juv",sez:"sicura",lega:"Europa League",fase:"6ª giornata",data:"Gio 10/12",ora:"18:45",casa:"Hapoel Beer Sheva",osp:"Juventus",mercato:"Esito finale 1X2",gioco:"Vince la Juventus",segno:"2",q:1.27,p:0.68,pros:["Juventus imbattuta nella fase campionato (4 vittorie, 1 pari)","Forebet prevede 0-1: vittoria probabile ma stretta","Mercato al 74%, Forebet al 50%"]},
  {id:"d1-az",sez:"rischiosa",lega:"Europa League",fase:"6ª giornata",data:"Gio 10/12",ora:"18:45",casa:"AZ Alkmaar",osp:"Sturm Graz",mercato:"Esito finale 1X2",gioco:"Vince l'AZ Alkmaar",segno:"1",q:1.42,p:0.63,pros:["AZ in casa, Forebet prevede 3-0","Mercato senza margine al 66%, Forebet al 54%","La più probabile della fascia 1,40–1,70"]},
  {id:"d1-lev",sez:"rischiosa",lega:"Europa League",fase:"6ª giornata",data:"Gio 10/12",ora:"21:00",casa:"Bayer Leverkusen",osp:"Besiktas",mercato:"Esito finale 1X2",gioco:"Vince il Leverkusen",segno:"1",q:1.45,p:0.62,pros:["Forebet prevede 3-0 con quasi 3 gol attesi","Mercato al 65%, Forebet al 55%","Rischio: il Besiktas segna spesso"]},
  {id:"d1-nij",sez:"rischiosa",lega:"Europa League",fase:"6ª giornata",data:"Gio 10/12",ora:"18:45",casa:"Ararat-Armenia",osp:"Nijmegen",mercato:"Esito finale 1X2",gioco:"Vince il Nijmegen",segno:"2",q:1.45,p:0.59,pros:["Mercato sicuro (65%), Forebet molto meno (41%)","Partita aperta: più di 3 gol attesi"]},
  {id:"d1-oly",sez:"rischiosa",lega:"Europa League",fase:"6ª giornata",data:"Gio 10/12",ora:"18:45",casa:"Celje",osp:"Olympiacos",mercato:"Esito finale 1X2",gioco:"Vince l'Olympiacos",segno:"2",q:1.53,p:0.58,pros:["Favorito in trasferta: mercato al 62%, Forebet al 47%","Forebet prevede 0-1, vittoria di misura"]},
+ {id:"d1-mil",sez:"rischiosa",lega:"Europa League",fase:"6ª giornata",data:"Gio 10/12",ora:"21:00",casa:"Milan",osp:"Sunderland",mercato:"Esito finale 1X2",gioco:"Vince il Milan",segno:"1",q:1.75,p:0.52,pros:["Milan in casa, Forebet prevede 3-1","Mercato al 54%, Forebet al 48%: quasi una moneta"]},
+ {id:"d1-om",sez:"rischiosa",lega:"Europa League",fase:"6ª giornata",data:"Gio 10/12",ora:"18:45",casa:"Olympique Marseille",osp:"Celta Vigo",mercato:"Esito finale 1X2",gioco:"Vince il Marsiglia",segno:"1",q:2.25,p:0.45,pros:["Forebet dà il Marsiglia al 56%, più di quanto dice la quota (44%)","L'unica di oggi che paga più della quota giusta, ma sotto il 50%"]},
  {id:"d1-cpa",sez:"rischiosa",lega:"Europa League",fase:"6ª giornata",data:"Gio 10/12",ora:"18:45",casa:"Jagiellonia",osp:"Crystal Palace",mercato:"Esito finale 1X2",gioco:"Vince il Crystal Palace",segno:"2",q:1.66,p:0.51,pros:["Mercato al 57%, ma Forebet dà favorito lo Jagiellonia (2-1)","Da evitare in scalata"]}
 ];
 const TRIS={id:"d1-tris",legs:["d1-az","d1-lev","d1-oly"]};
 /* Scalate automatiche: aggiornate da Claude. esito: wait | ok | ko */
 const AUTO=[
- {nome:"Automatica sicura",sez:"sicura",cassa0:10,n:6,giorni:[]},
- {nome:"Automatica rischiosa",sez:"rischiosa",cassa0:10,n:5,giorni:[
-  {g:1,data:"Gio 10/12",desc:"AZ Alkmaar – Sturm Graz · vince l'AZ (1)",q:1.42,p:0.63,esito:"wait"}]}
+ {id:"pru",nome:"Prudente",desc:"Quote 1,40–1,50 · la più probabile del giorno",cassa0:50,n:5,def:0.64,giorni:[
+  {g:1,data:"Gio 10/12",desc:"AZ Alkmaar – Sturm Graz · vince l'AZ (1)",q:1.42,p:0.63,esito:"wait"}]},
+ {id:"ris",nome:"Rischiosa",desc:"Quote 1,50–1,70 · cresce più in fretta",cassa0:50,n:5,def:0.58,giorni:[
+  {g:1,data:"Gio 10/12",desc:"Celje – Olympiacos · vince l'Olympiacos (2)",q:1.53,p:0.58,esito:"wait"}]},
+ {id:"tri",nome:"Tris",desc:"Tre partite insieme · quota minima 3",cassa0:50,n:3,def:0.22,giorni:[
+  {g:1,data:"Gio 10/12",desc:"AZ (1) + Leverkusen (1) + Olympiacos (2)",q:3.15,p:0.22,esito:"wait"}]}
 ];
 /* Registro delle consigliate */
 const REG=[
- {data:"10/12",sez:"Rischiosa",desc:"AZ Alkmaar – Sturm Graz · 1",q:1.42,p:0.63,esito:"wait"}
+ {data:"10/12",desc:"AZ Alkmaar – Sturm Graz · 1",q:1.42,p:0.63,esito:"wait"}
 ];
 const $=id=>document.getElementById(id);
 const f2=n=>n.toFixed(2).replace(".",",");
 const pc=n=>Math.round(n*100)+"%";
 const eur=n=>n.toLocaleString("it-IT",{style:"currency",currency:"EUR"});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let st={sez:"sicura",over:{},tab:"sel",mie:[],dest:0};
-try{const v=JSON.parse(localStorage.getItem("scalata-v1")||"null");if(v){st=Object.assign(st,v);if(v.sc&&!(v.mie&&v.mie.length))st.mie=[{nome:"Scalata 1",cassa0:v.sc.cassa0,n:v.sc.n,h:v.sc.h}];delete st.sc;delete st.lega;delete st.tipo;if(!["sel","auto","mie","reg","info"].includes(st.tab))st.tab="sel";if(!SOGLIA[st.sez])st.sez="sicura"}}catch(e){}
+let st={segui:{},over:{},tab:"sel",mie:[],dest:0};
+try{const v=JSON.parse(localStorage.getItem("scalata-v1")||"null");if(v){st=Object.assign(st,v);if(v.sc&&!(v.mie&&v.mie.length))st.mie=[{nome:"Scalata 1",cassa0:v.sc.cassa0,n:v.sc.n,h:v.sc.h}];delete st.sc;delete st.lega;delete st.tipo;if(!["sel","auto","mie","reg","info"].includes(st.tab))st.tab="sel"}}catch(e){}
 const save=()=>{try{localStorage.setItem("scalata-v1",JSON.stringify(st))}catch(e){}};
 const quota=c=>st.over[c.id]||c.q;
 const sem=p=>p>=0.72?`<span class="sem g"><i></i>Alta</span>`:p>=0.62?`<span class="sem y"><i></i>Media</span>`:`<span class="sem r"><i></i>Bassa</span>`;
@@ -257,34 +256,35 @@ function item(c){
   </article>`;
 }
 function renderSel(){
-  document.querySelectorAll("#seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.sez===st.sez));
+  const F=AUTO.filter(a=>st.segui[a.id]);
+  $("oggi").innerHTML=F.length?`<div class="lbl">Oggi nelle scalate che segui</div><div class="list">${F.map(a=>{let cassa=a.cassa0;a.giorni.forEach(d=>{if(d.esito==="ok")cassa*=d.q});const d=a.giorni[a.giorni.length-1];const lost=a.giorni.some(x=>x.esito==="ko");return `<article class="it"><div class="top"><b>${esc(a.nome)}</b><span class="tag ${d?d.esito:"wait"}">${!d?"Nessuno step":d.esito==="ok"?"Centrata":d.esito==="ko"?"Non centrata":"Giorno "+d.g}</span></div><div class="row2"><div class="gp">${d?esc(d.desc):"Oggi nessuno step"}</div><div><div class="q num">${d?f2(d.q):"—"}</div><div class="qs">all-in ${eur(lost?0:cassa)}</div></div></div></article>`}).join("")}</div>`:"";
   $("addto").innerHTML=st.mie.length?st.mie.map((m,i)=>`<option value="${i}" ${i==st.dest?"selected":""}>${esc(m.nome)}</option>`).join(""):`<option value="0">Nuova «Scalata 1»</option>`;
-  const L=C.filter(c=>c.sez===st.sez).sort((a,b)=>b.p-a.p),soglia=SOGLIA[st.sez];
-  $("soglia").textContent="soglia "+pc(soglia);
+  const L=C.filter(c=>c.q>=QMIN).sort((a,b)=>b.p-a.p),soglia=SOGLIA;
+  $("soglia").textContent="soglia "+pc(soglia)+" · quota min 1,40";
   const top=L[0]&&L[0].p>=soglia?L[0]:null;
-  $("hero").innerHTML=top?hero(top):`<div class="none"><b>Oggi nessuna consigliata ${st.sez}</b>Nessuna partita arriva al ${pc(soglia)}. La migliore è ${L[0]?esc(L[0].gioco)+" al "+pc(L[0].p):"—"}: meglio non iniziare uno step oggi in questa sezione.</div>`;
+  $("hero").innerHTML=top?hero(top):`<div class="none"><b>Oggi nessuna consigliata</b>Nessuna partita arriva al ${pc(soglia)}. La migliore è ${L[0]?esc(L[0].gioco)+" al "+pc(L[0].p):"—"}: oggi meglio non giocare lo step.</div>`;
   const rest=L.filter(c=>c!==top);
-  $("prob").innerHTML=rest.length?rest.map(item).join(""):`<p class="empty">Nessun'altra giocata in questa fascia oggi.</p>`;
-  if(st.sez==="rischiosa"){
+  $("prob").innerHTML=rest.length?rest.map(item).join(""):`<p class="empty">Nessun'altra giocata da 1,40 in su oggi.</p>`;
+  {
     const legs=TRIS.legs.map(id=>C.find(c=>c.id===id)),q=legs.reduce((a,c)=>a*quota(c),1),p=legs.reduce((a,c)=>a*c.p,1);
     $("tris").innerHTML=`<div class="lbl">Tris del giorno <small>quota minima 3</small></div><article class="it"><div class="row2"><div>${legs.map(c=>`<div class="gp"><span class="lega">${esc(c.lega)}</span> ${esc(c.casa)} – ${esc(c.osp)}: <b>${esc(c.segno)}</b></div>`).join("")}</div><div><div class="q num">${f2(q)}</div><div class="qs">${pc(p)} ${sem(p)}</div></div></div><p class="prob">Devono riuscire tutte e tre: la probabilità scende molto. Non adatto come step di scalata.</p><button class="use" data-use="${TRIS.id}">Usa nella scalata</button></article>`;
-  } else $("tris").innerHTML="";
+  }
 }
 function ladder(sc,steps){
   let cassa=sc.cassa0,done=0,lost=false;
   steps.forEach(h=>{if(h.esito==="ok"){cassa*=h.q;done++}if(h.esito==="ko")lost=true});
   const cur=steps.length,last=steps[cur-1],wait=last&&last.esito==="wait";
-  const def=sc.sez==="sicura"?0.72:0.63;
+  const def=sc.def||0.63;
   let pr=1;for(let i=0;i<sc.n;i++){const h=steps[i];pr*=h?(h.esito==="ok"?1:h.esito==="ko"?0:h.p):def}
   const sub=lost?`Non centrata allo step ${cur}`:done===sc.n?"Scalata completata":`Step ${done} di ${sc.n} · partita da ${eur(sc.cassa0)}`;
   const bars=Array.from({length:sc.n},(_,i)=>{const h=steps[i];const c=h?(h.esito==="ok"?"ok":h.esito==="ko"?"ko":"cur"):"";return `<div class="st ${c}" style="height:${Math.round(25+i*(75/(sc.n-1||1)))}%"><span class="num">${i+1}</span></div>`}).join("");
-  const hist=steps.map((h,i)=>`<div class="h"><span class="n num">${esc(h.lab||"Step "+(i+1))}</span><div>${esc(h.desc)}<small>Quota ${f2(h.q)} · prob. ${pc(h.p)}</small></div><span class="tag ${h.esito}">${h.esito==="ok"?"Centrata":h.esito==="ko"?"Non centrata":"In attesa"}</span></div>`).join("");
+  let bank=sc.cassa0;const hist=steps.map((h,i)=>{const punt=bank,vin=bank*h.q;if(h.esito==="ok")bank=vin;return `<div class="h"><span class="n num">${esc(h.lab||"Step "+(i+1))}</span><div>${esc(h.desc)}<small>Quota ${f2(h.q)} · prob. ${pc(h.p)} · all-in ${eur(punt)} → ${h.esito==="ko"?"persi":eur(vin)}</small></div><span class="tag ${h.esito}">${h.esito==="ok"?"Centrata":h.esito==="ko"?"Non centrata":"In attesa"}</span></div>`}).join("");
   return {html:`<div class="ladder"><div><div class="k">Cassa</div><div class="big num">${eur(lost?0:cassa)}</div><div class="k">${sub}</div></div><div class="steps">${bars}</div></div>
    ${lost||done===sc.n?"":`<p class="prob">Probabilità di chiudere tutta la scalata: <b>${pc(pr)}</b>${steps.length<sc.n?` (step futuri calcolati al ${pc(def)})`:""}</p>`}
-   ${hist||`<p class="empty">Ancora nessuno step: parte con la prima consigliata della sezione.</p>`}`,cassa,wait,lost,done};
+   ${hist||`<p class="empty">Ancora nessuno step: parte con la prima consigliata.</p>`}`,cassa,wait,lost,done};
 }
 function renderAuto(){
-  $("auto").innerHTML=AUTO.map(a=>{const r=ladder(a,a.giorni.map(d=>Object.assign({lab:"Giorno "+d.g},d)));return `<div class="panel"><h2><span>${esc(a.nome)}</span><span class="num" style="font-size:16px;color:var(--mut)">${a.n} step</span></h2>${r.html}</div>`}).join("");
+  $("auto").innerHTML=AUTO.map(a=>{const on=!!st.segui[a.id];const r=ladder(a,a.giorni.map(d=>Object.assign({lab:"Giorno "+d.g},d)));return `<div class="panel"><h2><span>${esc(a.nome)}</span><span class="num" style="font-size:16px;color:var(--mut)">base ${eur(a.cassa0)} · ${a.n} step · all-in</span></h2><p class="prob" style="margin:-4px 0 8px">${esc(a.desc)}</p><button class="sm ${on?"pri":""}" data-segui="${a.id}" style="width:100%;margin-bottom:8px">${on?"✓ La segui · tocca per non seguirla":"Segui questa scalata"}</button>${r.html}</div>`}).join("");
 }
 function renderMie(){
   $("mie").innerHTML=st.mie.length?st.mie.map((m,i)=>{
@@ -292,14 +292,14 @@ function renderMie(){
     const act=r.lost||r.done===m.n?`<div class="row"><button class="sm pri" data-again="${i}">Ricomincia</button><button class="sm" data-del="${i}">Elimina</button></div>`
      :r.wait?`<p class="prob">Se lo step ${m.h.length} è centrato la cassa diventa <b>${eur(r.cassa*last.q)}</b>.</p><div class="row"><button class="sm pri" data-esito="ok" data-i="${i}">Centrata</button><button class="sm" data-esito="ko" data-i="${i}">Non centrata</button><button class="sm" data-esito="undo" data-i="${i}">Annulla step</button></div>`
      :`<p class="prob">Step ${m.h.length+1}: scegli un consiglio e tocca «Usa nella scalata».</p><div class="row"><button class="sm" data-del="${i}">Elimina</button></div>`;
-    return `<div class="panel"><h2><span>${esc(m.nome)}</span><span class="num" style="font-size:16px;color:var(--mut)">${m.n} step</span></h2>${r.html.replace('Ancora nessuno step: parte con la prima consigliata della sezione.','Ancora nessuno step.')}${act}</div>`;
+    return `<div class="panel"><h2><span>${esc(m.nome)}</span><span class="num" style="font-size:16px;color:var(--mut)">${m.n} step</span></h2>${r.html.replace('Ancora nessuno step: parte con la prima consigliata.','Ancora nessuno step.')}${act}</div>`;
   }).join(""):`<p class="empty">Non hai ancora scalate. Creane una qui sopra, oppure tocca «Usa nella scalata» su un consiglio.</p>`;
 }
 function renderReg(){
   const fatte=REG.filter(r=>r.esito!=="wait");
-  const rate=s=>{const f=fatte.filter(r=>r.sez===s);if(!f.length)return["—","nessun esito ancora"];const ok=f.filter(r=>r.esito==="ok").length;const att=f.reduce((a,r)=>a+r.p,0)/f.length;return[pc(ok/f.length),`${ok} su ${f.length} · attesa ${pc(att)}`]};
-  $("rate").innerHTML=["Sicura","Rischiosa"].map(s=>{const[v,k]=rate(s);return `<div class="kpi"><div class="k">${s}: centrate</div><div class="v num">${v}</div><div class="k">${k}</div></div>`}).join("");
-  $("reg").innerHTML=REG.slice().reverse().map(r=>`<tr><td data-l="Data">${esc(r.data)}</td><td data-l="Sezione">${esc(r.sez)}</td><td data-l="Giocata">${esc(r.desc)}</td><td class="n num" data-l="Quota">${f2(r.q)}</td><td class="n num" data-l="Prob.">${pc(r.p)}</td><td data-l="Esito"><span class="tag ${r.esito}">${r.esito==="ok"?"Centrata":r.esito==="ko"?"Non centrata":"In attesa"}</span></td></tr>`).join("");
+  const rate=()=>{const f=fatte;if(!f.length)return["—","nessun esito ancora"];const ok=f.filter(r=>r.esito==="ok").length;const att=f.reduce((a,r)=>a+r.p,0)/f.length;return[pc(ok/f.length),`${ok} su ${f.length} · attesa ${pc(att)}`]};
+  const[v,k]=rate();const ok=fatte.filter(r=>r.esito==="ok").length;$("rate").innerHTML=`<div class="kpi"><div class="k">Consigliate centrate</div><div class="v num">${v}</div><div class="k">${k}</div></div><div class="kpi"><div class="k">Consigliate giocate</div><div class="v num">${REG.length}</div><div class="k">${REG.length-fatte.length} in attesa</div></div>`;
+  $("reg").innerHTML=REG.slice().reverse().map(r=>`<tr><td data-l="Data">${esc(r.data)}</td><td data-l="Giocata">${esc(r.desc)}</td><td class="n num" data-l="Quota">${f2(r.q)}</td><td class="n num" data-l="Prob.">${pc(r.p)}</td><td data-l="Esito"><span class="tag ${r.esito}">${r.esito==="ok"?"Centrata":r.esito==="ko"?"Non centrata":"In attesa"}</span></td></tr>`).join("");
 }
 function all(){renderSel();renderAuto();renderMie();renderReg()}
 function tab(t){st.tab=t;["sel","auto","mie","reg","info"].forEach(x=>{$("p-"+x).hidden=x!==t;$("t-"+x).setAttribute("aria-selected",x===t)});save()}
@@ -307,7 +307,7 @@ function tab(t){st.tab=t;["sel","auto","mie","reg","info"].forEach(x=>{$("p-"+x)
 document.addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;
   if(b.id&&b.id.startsWith("t-"))return tab(b.id.slice(2));
-  if(b.dataset.sez){st.sez=b.dataset.sez;save();return renderSel()}
+    if(b.dataset.segui){const k=b.dataset.segui;if(st.segui[k])delete st.segui[k];else st.segui[k]=1;save();return all()}
   if(b.id==="n-crea"){
     const nome=$("n-nome").value.trim()||"Scalata "+(st.mie.length+1);
     st.mie.push({nome,cassa0:Math.max(1,+$("n-cassa").value||10),n:Math.min(12,Math.max(2,+$("n-step").value||5)),h:[]});
@@ -336,6 +336,8 @@ document.addEventListener("change",e=>{
   save();const c=C.find(x=>x.id===id);const s=$("v-"+id);if(s&&c)s.innerHTML=verdict(c);
 });
 all();tab(st.tab);
+document.addEventListener("gesturestart",e=>e.preventDefault());
+document.addEventListener("dblclick",e=>e.preventDefault(),{passive:false});
 }
 </script>
 <script>if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
