@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Scalata</title>
+<meta name="claude:search" content="App di scalate sulle scommesse sportive con tre sezioni: selezioni consigliate del giorno (singole 1,40-1,70, quota 2, tris da quota 3), una scalata automatica portata avanti giorno per giorno con esito centrata o non centrata, e le proprie scalate, anche più di una. Ogni selezione mostra quota modificabile, probabilità stimata in un cerchio e descrizione. Stile tabellone sportivo scuro con accento lime.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='40 40 96 96'%3E%3CclipPath id='c'%3E%3Crect x='40' y='40' width='96' height='96' rx='22'/%3E%3C/clipPath%3E%3Cg clip-path='url%28%23c%29'%3E%3Crect x='40' y='40' width='96' height='96' rx='22' fill='%230b1f1c'/%3E%3Ccircle cx='108' cy='66' r='13' fill='%23c6f432'/%3E%3Cpath d='M44 132 L80 70 L96 94 L106 82 L132 132 Z' fill='%231f4a40'/%3E%3Cpath d='M58 132 L80 92 L92 112 L104 100 L122 132 Z' fill='%232e6b5c'/%3E%3Cpath d='M80 70 L80 50' stroke='%23eef5ec' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M80 50 L94 55 L80 60 Z' fill='%23c6f432'/%3E%3Cpath d='M66 126 H74 V118 H82 V110 H90' fill='none' stroke='%23c6f432' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Scalata">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0b1f1c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: asciutta, da tabellone; numeri chiari, niente promesse.
+   IDEA: la scalata come una scala di gradini, ogni gradino una giocata.
+   PICTURE: la scala di ogni scalata, con la cassa che sale gradino per gradino.
+   COLOUR and TYPE: verde notte, lime acceso, bianco; Barlow Condensed per quote e cifre, Inter per i testi.
+   LAYOUT: colonna da app, schede compatte, barra a schede in alto. */
+:root{color-scheme:light dark;--bg:light-dark(#f3f6ee,#0b1f1c);--card:light-dark(#ffffff,#122b27);--line:light-dark(#d9e0d2,#21423c);--ink:light-dark(#0b1f1c,#eef5ec);--mut:light-dark(#4f6460,#9db5ae);--acc:light-dark(#4d7a00,#c6f432);--accInk:light-dark(#ffffff,#0b1f1c);--bad:light-dark(#b3261e,#ff7a6b);--soft:light-dark(#e7f0d6,#1a3a2f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.num{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(4vw,16px)}
+button,input,select{font:inherit;font-size:16px;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 14px}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.pri{background:var(--acc);color:var(--accInk);border-color:var(--acc);font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding:calc(14px + env(safe-area-inset-top)) 0 4px}
+header h1{font:700 34px/1.05 "Barlow Condensed",sans-serif;margin:0}
+header p{margin:4px 0 0;color:var(--mut);font-size:14px}
+.tabs{display:flex;gap:6px;margin:10px 0 10px;overflow-x:auto;scrollbar-width:none}.tabs button{flex:none;min-height:40px}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+</style>
+<header class="wrap">
+  <h1 style="display:flex;align-items:center;gap:10px"><svg width="40" height="40" viewBox="40 40 96 96" aria-hidden="true"><clipPath id="lc"><rect x="40" y="40" width="96" height="96" rx="22"/></clipPath><g clip-path="url(#lc)"><rect x="40" y="40" width="96" height="96" rx="22" fill="#0b1f1c"/><circle cx="108" cy="66" r="13" fill="#c6f432"/><path d="M44 132 L80 70 L96 94 L106 82 L132 132 Z" fill="#1f4a40"/><path d="M58 132 L80 92 L92 112 L104 100 L122 132 Z" fill="#2e6b5c"/><path d="M80 70 L80 50" stroke="#eef5ec" stroke-width="3" stroke-linecap="round"/><path d="M80 50 L94 55 L80 60 Z" fill="#c6f432"/><path d="M66 126 H74 V118 H82 V110 H90" fill="none" stroke="#c6f432" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></svg>Scalata</h1>
+  <p id="h-date">Selezioni di giovedì 10 dicembre · quote indicative da verificare su Millennium</p>
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="t-sel" aria-selected="true">Selezioni consigliate</button>
+    <button role="tab" id="t-auto" aria-selected="false">Scalata automatica</button>
+    <button role="tab" id="t-mie" aria-selected="false">Le mie scalate</button>
+    <button role="tab" id="t-info" aria-selected="false">Come leggere</button>
+  </nav>
+</header>
+
+<style>
+.filters{display:flex;gap:6px;overflow-x:auto;margin-bottom:8px;padding-bottom:2px;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.chip{min-height:38px;border-radius:999px;font-size:14px;flex:none;padding:0 12px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.addto{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mut);margin:0 0 8px;flex-wrap:wrap}
+.addto select{min-height:40px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 8px}
+.grid{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));padding-bottom:30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.sum{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center}
+.ring{width:52px;height:52px;border-radius:50%;background:conic-gradient(var(--acc) calc(var(--p)*1%),var(--line) 0);display:grid;place-items:center;position:relative}
+.ring::after{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--card)}
+.ring span{position:relative;z-index:1;font-size:17px}
+.ring i{position:absolute;inset:0;border-radius:50%;background:conic-gradient(transparent calc(var(--m)*1% - .6%),var(--ink) 0 calc(var(--m)*1% + .6%),transparent 0);z-index:0}
+.mid .l{font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mid .m{font-weight:600;font-size:15px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mid .g{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rt{text-align:right}.rt .q{font-size:28px;line-height:1;color:var(--acc)}
+.chipv{font-size:12px;font-weight:600;white-space:nowrap}.chipv.si{color:var(--acc)}.chipv.no{color:var(--mut)}
+.card details{margin-top:6px}
+.card summary{font-size:13px;color:var(--mut);cursor:pointer;min-height:32px;display:flex;align-items:center}
+.det{display:grid;gap:10px;padding-top:6px}
+.leg{font-size:14px;display:flex;justify-content:space-between;gap:10px;border-top:1px dashed var(--line);padding-top:6px}
+.bars{display:grid;gap:6px;font-size:13px}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3em;gap:8px;align-items:center}
+.bar i{display:block;height:8px;border-radius:4px;background:var(--line)}.bar i b{display:block;height:100%;border-radius:4px;background:var(--acc)}
+.bar.imp i b{background:var(--mut)}
+.bar span:last-child{text-align:right}
+.why{font-size:14px;color:var(--mut);margin:0}
+.qrow{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mut);flex-wrap:wrap}
+.qrow input{width:5.5em;min-height:40px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 8px;font-size:16px}
+.empty{color:var(--mut);padding:20px 0}
+</style>
+<section class="wrap" id="p-sel">
+  <div class="filters" id="f-tipo"></div>
+  <div class="addto"><label for="addto">«Usa» aggiunge lo step a:</label><select id="addto"></select></div>
+  <p class="why" style="margin:0 0 8px;font-size:13px">Cerchio verde: probabilità stimata · tacca scura: probabilità della quota. Oggi ci sono solo partite di Europa League.</p>
+  <div class="grid" id="list"></div>
+</section>
+
+<style>
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
+.panel h2{font:700 24px/1.1 "Barlow Condensed",sans-serif;margin:0 0 8px;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.ladder{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:end;background:var(--soft);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.ladder .k{color:var(--mut);font-size:13px}.ladder .big{font-size:32px;line-height:1}
+.steps{display:flex;align-items:flex-end;gap:5px;height:60px}
+.st{flex:1;border-radius:6px 6px 2px 2px;background:var(--line);display:flex;align-items:flex-start;justify-content:center;padding-top:3px;font-size:13px}
+.st.ok{background:var(--acc);color:var(--accInk)}.st.cur{outline:2px dashed var(--acc);outline-offset:2px}.st.ko{background:var(--bad);color:#fff}
+.h{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;border-top:1px solid var(--line);padding:8px 0}
+.h .n{font-size:15px;color:var(--mut);min-width:3.6em}
+.h small{color:var(--mut);display:block}
+.tag{font-size:12px;font-weight:600;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.tag.ok{background:var(--acc);color:var(--accInk)}.tag.ko{background:var(--bad);color:#fff}.tag.wait{background:var(--soft)}
+.prob{font-size:13px;color:var(--mut);margin:6px 0 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px;align-items:end}
+.form label{display:grid;gap:4px;font-size:13px;color:var(--mut)}
+.form input{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 10px}
+.sm{min-height:40px;font-size:14px}
+</style>
+<section class="wrap" id="p-auto" hidden>
+  <div class="panel" id="auto"></div>
+  <p class="why" style="font-size:13px;padding-bottom:30px">La scalata automatica la porto avanti io: ogni giorno scelgo lo step, dopo le partite segno centrata o non centrata e preparo il giorno dopo. Se uno step non è centrato, la scalata riparte da capo.</p>
+</section>
+
+<section class="wrap" id="p-mie" hidden>
+  <div class="panel">
+    <h2>Nuova scalata</h2>
+    <div class="form">
+      <label>Nome<input id="n-nome" type="text" maxlength="30" placeholder="Es. Scalata weekend"></label>
+      <label>Cassa iniziale (€)<input id="n-cassa" type="number" min="1" step="1" inputmode="decimal" value="10"></label>
+      <label>Numero di step<input id="n-step" type="number" min="2" max="12" step="1" inputmode="numeric" value="5"></label>
+    </div>
+    <div class="row"><button class="pri" id="n-crea">Crea scalata</button></div>
+  </div>
+  <div id="mie" style="padding-bottom:30px"></div>
+</section>
+
+<style>
+.info{padding-bottom:30px}.info .panel p{margin:0 0 10px}.info ul{margin:0;padding-left:1.2em}
+</style>
+<section class="wrap info" id="p-info" hidden>
+  <div class="panel">
+    <h2>Le due probabilità</h2>
+    <p><b>Probabilità stimata</b> (cerchio verde): media tra la probabilità reale del mercato, cioè le quote senza il margine del bookmaker, e le previsioni statistiche di Forebet.</p>
+    <p><b>Probabilità della quota</b> (tacca scura): 1 ÷ quota. A 1,50 vale il 67%. Contiene il margine del bookmaker, quindi di solito è un po' più alta di quella stimata.</p>
+    <p>Se la stimata supera quella della quota la selezione ha <b>valore</b>. Se inserisci la quota di Millennium, il conto si rifà.</p>
+  </div>
+  <div class="panel">
+    <h2>Tipi di selezione</h2>
+    <ul>
+      <li><b>Singola</b>: una partita, quota tra 1,40 e 1,70.</li>
+      <li><b>Quota 2</b>: una partita, quota più alta e meno sicura.</li>
+      <li><b>Tris</b>: tre partite, quota minima 3. La probabilità è il prodotto delle tre.</li>
+    </ul>
+  </div>
+  <div class="panel">
+    <h2>Le scalate</h2>
+    <p>Ogni step rigioca tutta la cassa e devono riuscire tutti. Con 5 step al 62% la probabilità di chiudere è circa il 9%. Ogni scalata mostra sempre questo numero.</p>
+  </div>
+</section>
+
+<script>
+{
+/* Selezioni del giorno: quote lette su Forebet il 10/12 mattina; probabilità = 70% mercato senza margine + 30% Forebet */
+const S=[
+ {id:"d1-az",tipo:"Singola",lega:"Europa League",ora:"Gio 18:45",match:"AZ Alkmaar – Sturm Graz",gioc:"AZ vincente",q:1.42,p:0.62,why:"La più probabile di giornata nella fascia 1,40–1,70. AZ in casa, Forebet prevede 3-0 e dà l'AZ al 54%; il mercato senza margine al 66%."},
+ {id:"d1-lev",tipo:"Singola",lega:"Europa League",ora:"Gio 21:00",match:"Bayer Leverkusen – Besiktas",gioc:"Leverkusen vincente",q:1.45,p:0.62,why:"Mercato al 65% senza margine, Forebet al 55% con 3-0 previsto e quasi 3 gol attesi. Rischio: il Besiktas segna spesso in trasferta."},
+ {id:"d1-nij",tipo:"Singola",lega:"Europa League",ora:"Gio 18:45",match:"Ararat-Armenia – Nijmegen",gioc:"Nijmegen vincente",q:1.45,p:0.58,why:"Il mercato è sicuro (65%), Forebet meno (41%): partita da più di 3 gol attesi, quindi aperta. Meglio dell'AZ solo come alternativa."},
+ {id:"d1-oly",tipo:"Singola",lega:"Europa League",ora:"Gio 18:45",match:"Celje – Olympiacos",gioc:"Olympiacos vincente",q:1.53,p:0.57,why:"Olympiacos favorito in trasferta: 62% per il mercato, 47% per Forebet, che prevede 0-1. Vittoria probabile ma di misura."},
+ {id:"d1-mil",tipo:"Quota 2",lega:"Europa League",ora:"Gio 21:00",match:"Milan – Sunderland",gioc:"Milan vincente",q:1.75,p:0.52,why:"Milan in casa, Forebet prevede 3-1. Quota sopra 1,70: più alta ma vicina al 50%."},
+ {id:"d1-om",tipo:"Quota 2",lega:"Europa League",ora:"Gio 18:45",match:"Olympique Marseille – Celta Vigo",gioc:"Marsiglia vincente",q:2.25,p:0.46,why:"L'unica selezione di oggi con valore: Forebet dà il Marsiglia al 56%, molto più di quanto dice la quota (44%). Resta sotto il 50%."},
+ {id:"d1-tris",tipo:"Tris",lega:"Europa League",ora:"Gio 18:45–21:00",legs:[
+   {match:"AZ Alkmaar – Sturm Graz",gioc:"AZ vincente",q:1.42,p:0.62},
+   {match:"Bayer Leverkusen – Besiktas",gioc:"Leverkusen vincente",q:1.45,p:0.62},
+   {match:"Celje – Olympiacos",gioc:"Olympiacos vincente",q:1.53,p:0.57}],
+   why:"Le tre favorite più solide di giornata. Quota sopra 3, ma devono vincere tutte e tre: la probabilità scende intorno al 22%."}
+];
+/* Scalata automatica: aggiornata da Claude ogni giorno. esito: wait | ok | ko */
+const AUTO={nome:"Scalata automatica",cassa0:10,n:5,giorni:[
+ {g:1,data:"Gio 10/12",desc:"AZ Alkmaar – Sturm Graz · AZ vincente",q:1.42,p:0.62,esito:"wait"}
+]};
+const TIPI=["Tutti","Singola","Quota 2","Tris"];
+const $=id=>document.getElementById(id);
+const f2=n=>n.toFixed(2).replace(".",",");
+const pc=n=>Math.round(n*100)+"%";
+const eur=n=>n.toLocaleString("it-IT",{style:"currency",currency:"EUR"});
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let st={tipo:"Tutti",over:{},tab:"sel",mie:[],dest:0};
+try{const v=JSON.parse(localStorage.getItem("scalata-v1")||"null");if(v){st=Object.assign(st,v);if(v.sc&&!(v.mie&&v.mie.length))st.mie=[{nome:"Scalata 1",cassa0:v.sc.cassa0,n:v.sc.n,h:v.sc.h}];delete st.sc;delete st.lega;if(!["sel","auto","mie","info"].includes(st.tab))st.tab="sel"}}catch(e){}
+const save=()=>{try{localStorage.setItem("scalata-v1",JSON.stringify(st))}catch(e){}};
+const quota=s=>st.over[s.id]||(s.legs?s.legs.reduce((a,l)=>a*l.q,1):s.q);
+const prob=s=>s.legs?s.legs.reduce((a,l)=>a*l.p,1):s.p;
+
+function bar(lab,v,cls){return `<div class="bar ${cls||""}"><span>${lab}</span><i><b style="width:${Math.round(v*100)}%"></b></i><span class="num">${pc(v)}</span></div>`}
+function card(s){
+  const q=quota(s),p=prob(s),imp=1/q,val=p-imp;
+  const legs=s.legs?s.legs.map(l=>`<div class="leg"><span>${esc(l.match)} · ${esc(l.gioc)}</span><span class="num">${f2(l.q)}</span></div>`).join(""):"";
+  const m=s.legs?s.legs.map(l=>l.match.split(" – ")[0]).join(" · "):s.match;
+  return `<article class="card">
+   <div class="sum">
+    <div class="ring" style="--p:${Math.round(p*100)};--m:${Math.round(imp*100)}"><i></i><span class="num">${pc(p)}</span></div>
+    <div class="mid"><div class="l">${esc(s.tipo)} · ${esc(s.lega)} · ${esc(s.ora)}</div><div class="m">${esc(m)}</div><div class="g">${esc(s.legs?"Tris · 3 partite":s.gioc)}</div></div>
+    <div class="rt"><div class="q num">${f2(q)}</div><div class="chipv ${val>0?"si":"no"}">${val>0?"+"+pc(val)+" valore":"senza valore"}</div></div>
+   </div>
+   <details><summary>Dettagli e quota Millennium</summary><div class="det">
+    ${legs}
+    <div class="bars">${bar("Prob. stimata",p)}${bar("Prob. quota",imp,"imp")}</div>
+    <p class="why">${esc(s.why)}</p>
+    <div class="qrow"><label for="q-${s.id}">Quota su Millennium</label><input id="q-${s.id}" data-q="${s.id}" type="number" step="0.01" min="1.01" inputmode="decimal" value="${q.toFixed(2)}"></div>
+   </div></details>
+   <button class="pri" data-use="${s.id}" style="width:100%;margin-top:6px;min-height:40px">Usa nella scalata</button>
+  </article>`;
+}
+function renderSel(){
+  $("f-tipo").innerHTML=TIPI.map(x=>`<button class="chip" aria-pressed="${st.tipo===x}" data-tipo="${esc(x)}">${esc(x)}</button>`).join("");
+  $("addto").innerHTML=st.mie.length?st.mie.map((m,i)=>`<option value="${i}" ${i==st.dest?"selected":""}>${esc(m.nome)}</option>`).join(""):`<option value="0">Nuova «Scalata 1»</option>`;
+  const L=S.filter(s=>st.tipo==="Tutti"||s.tipo===st.tipo);
+  $("list").innerHTML=L.length?L.map(card).join(""):`<p class="empty">Nessuna selezione di questo tipo oggi.</p>`;
+}
+/* Una scalata: steps = [{desc,q,p,esito,lab}] */
+function ladder(sc,steps){
+  let cassa=sc.cassa0,done=0,lost=false;
+  steps.forEach(h=>{if(h.esito==="ok"){cassa*=h.q;done++}if(h.esito==="ko")lost=true});
+  const cur=steps.length,last=steps[cur-1],wait=last&&last.esito==="wait";
+  let pr=1;for(let i=0;i<sc.n;i++){const h=steps[i];pr*=h?(h.esito==="ok"?1:h.esito==="ko"?0:h.p):0.62}
+  const sub=lost?`Non centrata allo step ${cur}`:done===sc.n?"Scalata completata":`Step ${done} di ${sc.n} · partita da ${eur(sc.cassa0)}`;
+  const bars=Array.from({length:sc.n},(_,i)=>{const h=steps[i];const c=h?(h.esito==="ok"?"ok":h.esito==="ko"?"ko":"cur"):"";return `<div class="st ${c}" style="height:${Math.round(25+i*(75/(sc.n-1||1)))}%"><span class="num">${i+1}</span></div>`}).join("");
+  const hist=steps.map((h,i)=>`<div class="h"><span class="n num">${esc(h.lab||"Step "+(i+1))}</span><div>${esc(h.desc)}<small>Quota ${f2(h.q)} · prob. ${pc(h.p)}</small></div><span class="tag ${h.esito}">${h.esito==="ok"?"Centrata":h.esito==="ko"?"Non centrata":"In attesa"}</span></div>`).join("");
+  return {html:`<div class="ladder"><div><div class="k">Cassa</div><div class="big num">${eur(lost?0:cassa)}</div><div class="k">${sub}</div></div><div class="steps">${bars}</div></div>
+   ${lost||done===sc.n?"":`<p class="prob">Probabilità di chiudere tutta la scalata: <b>${pc(pr)}</b>${steps.length<sc.n?" (step futuri calcolati al 62%)":""}</p>`}
+   ${hist}`,cassa,wait,lost,done};
+}
+function renderAuto(){
+  const r=ladder(AUTO,AUTO.giorni.map(d=>Object.assign({lab:"Giorno "+d.g},d)));
+  $("auto").innerHTML=`<h2><span>Scalata automatica</span><span class="num" style="font-size:16px;color:var(--mut)">${AUTO.n} step</span></h2>${r.html}`;
+}
+function renderMie(){
+  $("mie").innerHTML=st.mie.length?st.mie.map((m,i)=>{
+    const r=ladder(m,m.h);const last=m.h[m.h.length-1];
+    const act=r.lost||r.done===m.n?`<div class="row"><button class="sm pri" data-again="${i}">Ricomincia</button><button class="sm" data-del="${i}">Elimina</button></div>`
+     :r.wait?`<p class="prob">Se lo step ${m.h.length} è centrato la cassa diventa <b>${eur(r.cassa*last.q)}</b>.</p><div class="row"><button class="sm pri" data-esito="ok" data-i="${i}">Centrata</button><button class="sm" data-esito="ko" data-i="${i}">Non centrata</button><button class="sm" data-esito="undo" data-i="${i}">Annulla step</button></div>`
+     :`<p class="prob">Step ${m.h.length+1}: scegli una selezione e tocca «Usa nella scalata».</p><div class="row"><button class="sm" data-del="${i}">Elimina</button></div>`;
+    return `<div class="panel"><h2><span>${esc(m.nome)}</span><span class="num" style="font-size:16px;color:var(--mut)">${m.n} step</span></h2>${r.html}${act}</div>`;
+  }).join(""):`<p class="empty">Non hai ancora scalate. Creane una qui sopra, oppure tocca «Usa nella scalata» su una selezione.</p>`;
+}
+function all(){renderSel();renderAuto();renderMie()}
+function tab(t){st.tab=t;["sel","auto","mie","info"].forEach(x=>{$("p-"+x).hidden=x!==t;$("t-"+x).setAttribute("aria-selected",x===t)});save()}
+
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.id&&b.id.startsWith("t-"))return tab(b.id.slice(2));
+  if(b.dataset.tipo){st.tipo=b.dataset.tipo;save();return renderSel()}
+  if(b.id==="n-crea"){
+    const nome=$("n-nome").value.trim()||"Scalata "+(st.mie.length+1);
+    st.mie.push({nome,cassa0:Math.max(1,+$("n-cassa").value||10),n:Math.min(12,Math.max(2,+$("n-step").value||5)),h:[]});
+    st.dest=st.mie.length-1;$("n-nome").value="";save();return all();
+  }
+  if(b.dataset.use){
+    const s=S.find(x=>x.id===b.dataset.use);
+    if(!st.mie.length){st.mie.push({nome:"Scalata 1",cassa0:10,n:5,h:[]});st.dest=0}
+    const m=st.mie[st.dest]||st.mie[0],last=m.h[m.h.length-1];
+    if(last&&last.esito==="wait"){b.textContent="«"+m.nome+"» ha uno step in attesa";return}
+    if(m.h.some(h=>h.esito==="ko")||m.h.filter(h=>h.esito==="ok").length===m.n){b.textContent="«"+m.nome+"» è chiusa: ricominciala";return}
+    m.h.push({desc:s.legs?"Tris: "+s.legs.map(l=>l.gioc).join(" + "):s.match+" · "+s.gioc,q:quota(s),p:prob(s),esito:"wait"});
+    save();all();tab("mie");window.scrollTo({top:0});return;
+  }
+  if(b.dataset.esito){const m=st.mie[+b.dataset.i];if(b.dataset.esito==="undo")m.h.pop();else m.h[m.h.length-1].esito=b.dataset.esito;save();return renderMie()}
+  if(b.dataset.again){st.mie[+b.dataset.again].h=[];save();return renderMie()}
+  if(b.dataset.del){const i=+b.dataset.del;if(b.dataset.sure){st.mie.splice(i,1);st.dest=0;save();return all()}b.dataset.sure="1";b.textContent="Tocca ancora per eliminare";return}
+});
+document.addEventListener("change",e=>{
+  if(e.target.id==="addto"){st.dest=+e.target.value;return save()}
+  const id=e.target.dataset.q;if(!id)return;
+  const v=parseFloat(String(e.target.value).replace(",","."));
+  if(v>1)st.over[id]=v;else delete st.over[id];
+  save();renderSel();const n=$("q-"+id);if(n)n.closest("details").open=true;
+});
+all();tab(st.tab);
+}
+</script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
+</body>
+</html>
