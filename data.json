@@ -1,0 +1,255 @@
+{
+ "versione": 1,
+ "aggiornato": "2026-12-10T18:05:00+01:00",
+ "giorno": "2026-12-10",
+ "titolo": "Consigli di giovedì 10 dicembre",
+ "consigli": [
+  {
+   "id": "d1-az",
+   "lega": "Europa League",
+   "fase": "6ª giornata",
+   "data": "Gio 10/12",
+   "ora": "18:45",
+   "casa": "AZ Alkmaar",
+   "osp": "Sturm Graz",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince l'AZ Alkmaar",
+   "segno": "1",
+   "q": 1.42,
+   "p": 0.63,
+   "pros": [
+    "AZ in casa, Forebet prevede 3-0",
+    "Mercato senza margine al 66%, Forebet al 54%",
+    "La più probabile della fascia 1,40–1,70"
+   ],
+   "stato": "confermato",
+   "giorno": "2026-12-10"
+  },
+  {
+   "id": "d1-lev",
+   "lega": "Europa League",
+   "fase": "6ª giornata",
+   "data": "Gio 10/12",
+   "ora": "21:00",
+   "casa": "Bayer Leverkusen",
+   "osp": "Besiktas",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince il Leverkusen",
+   "segno": "1",
+   "q": 1.45,
+   "p": 0.62,
+   "pros": [
+    "Forebet prevede 3-0 con quasi 3 gol attesi",
+    "Mercato al 65%, Forebet al 55%",
+    "Rischio: il Besiktas segna spesso"
+   ],
+   "stato": "confermato",
+   "giorno": "2026-12-10"
+  },
+  {
+   "id": "d1-nij",
+   "lega": "Europa League",
+   "fase": "6ª giornata",
+   "data": "Gio 10/12",
+   "ora": "18:45",
+   "casa": "Ararat-Armenia",
+   "osp": "Nijmegen",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince il Nijmegen",
+   "segno": "2",
+   "q": 1.45,
+   "p": 0.59,
+   "pros": [
+    "Mercato sicuro (65%), Forebet molto meno (41%)",
+    "Partita aperta: più di 3 gol attesi"
+   ],
+   "stato": "provvisorio",
+   "giorno": "2026-12-10"
+  },
+  {
+   "id": "d1-oly",
+   "lega": "Europa League",
+   "fase": "6ª giornata",
+   "data": "Gio 10/12",
+   "ora": "18:45",
+   "casa": "Celje",
+   "osp": "Olympiacos",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince l'Olympiacos",
+   "segno": "2",
+   "q": 1.53,
+   "p": 0.58,
+   "pros": [
+    "Favorito in trasferta: mercato al 62%, Forebet al 47%",
+    "Forebet prevede 0-1, vittoria di misura"
+   ],
+   "stato": "confermato",
+   "giorno": "2026-12-10"
+  },
+  {
+   "id": "d1-mil",
+   "lega": "Europa League",
+   "fase": "6ª giornata",
+   "data": "Gio 10/12",
+   "ora": "21:00",
+   "casa": "Milan",
+   "osp": "Sunderland",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince il Milan",
+   "segno": "1",
+   "q": 1.75,
+   "p": 0.52,
+   "pros": [
+    "Milan in casa, Forebet prevede 3-1",
+    "Mercato al 54%, Forebet al 48%: quasi una moneta"
+   ],
+   "stato": "provvisorio",
+   "giorno": "2026-12-10"
+  },
+  {
+   "id": "d1-om",
+   "lega": "Europa League",
+   "fase": "6ª giornata",
+   "data": "Gio 10/12",
+   "ora": "18:45",
+   "casa": "Olympique Marseille",
+   "osp": "Celta Vigo",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince il Marsiglia",
+   "segno": "1",
+   "q": 2.25,
+   "p": 0.45,
+   "pros": [
+    "Forebet dà il Marsiglia al 56%, più di quanto dice la quota (44%)",
+    "L'unica di oggi che paga più della quota giusta, ma sotto il 50%"
+   ],
+   "stato": "provvisorio",
+   "giorno": "2026-12-10"
+  },
+  {
+   "id": "d1-cpa",
+   "lega": "Europa League",
+   "fase": "6ª giornata",
+   "data": "Gio 10/12",
+   "ora": "18:45",
+   "casa": "Jagiellonia",
+   "osp": "Crystal Palace",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince il Crystal Palace",
+   "segno": "2",
+   "q": 1.66,
+   "p": 0.51,
+   "pros": [
+    "Mercato al 57%, ma Forebet dà favorito lo Jagiellonia (2-1)",
+    "Da evitare in scalata"
+   ],
+   "stato": "provvisorio",
+   "giorno": "2026-12-10"
+  }
+ ],
+ "tris": {
+  "id": "tris",
+  "legs": [
+   "d1-az",
+   "d1-lev",
+   "d1-oly"
+  ]
+ },
+ "scalate": [
+  {
+   "id": "pru",
+   "nome": "Prudente",
+   "desc": "Quote 1,40–1,50 · la più probabile del giorno",
+   "base": 50,
+   "n": 5,
+   "def": 0.64,
+   "cicli": [
+    {
+     "inizio": "2026-12-10",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-10",
+       "data": "Gio 10/12",
+       "ora": "18:45",
+       "desc": "AZ Alkmaar – Sturm Graz · vince l'AZ (1)",
+       "q": 1.42,
+       "p": 0.63,
+       "stato": "confermato",
+       "esito": "wait",
+       "risultato": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ris",
+   "nome": "Rischiosa",
+   "desc": "Quote 1,50–1,70 · cresce più in fretta",
+   "base": 50,
+   "n": 5,
+   "def": 0.58,
+   "cicli": [
+    {
+     "inizio": "2026-12-10",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-10",
+       "data": "Gio 10/12",
+       "ora": "18:45",
+       "desc": "Celje – Olympiacos · vince l'Olympiacos (2)",
+       "q": 1.53,
+       "p": 0.58,
+       "stato": "confermato",
+       "esito": "wait",
+       "risultato": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tri",
+   "nome": "Tris",
+   "desc": "Tre partite insieme · quota minima 3",
+   "base": 50,
+   "n": 3,
+   "def": 0.22,
+   "cicli": [
+    {
+     "inizio": "2026-12-10",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-10",
+       "data": "Gio 10/12",
+       "ora": "18:45–21:00",
+       "desc": "AZ (1) + Leverkusen (1) + Olympiacos (2)",
+       "q": 3.15,
+       "p": 0.22,
+       "stato": "confermato",
+       "esito": "wait",
+       "risultato": null
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "registro": [
+  {
+   "giorno": "2026-12-10",
+   "data": "10/12",
+   "desc": "AZ Alkmaar – Sturm Graz · 1",
+   "q": 1.42,
+   "p": 0.63,
+   "esito": "wait",
+   "risultato": null
+  }
+ ]
+}

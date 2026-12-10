@@ -1,0 +1,30 @@
+# Aggiornamento automatico di Scalata
+
+Questa procedura la segue l'attività programmata che gira ogni ora dalle 8 alle 2 di notte (ora italiana). Si modifica **solo `data.json`**. Tutti gli orari sono Europe/Rome.
+
+## Regole fisse
+
+- Campionati: NBA, Serie A, Serie B, Liga, Segunda División, Premier League, Championship, Ligue 1, Ligue 2, Saudi Pro League, Liga 1 Romania, Champions League, Europa League.
+- Si consigliano **solo quote da 1,40 in su**. Tutte le scalate sono **all-in** (tutta la cassa su ogni step) e partono da **50 €**.
+- Probabilità `p` = 75% probabilità di mercato senza margine (quote 1X2 o del mercato scelto, normalizzate) + 25% modello statistico (Forebet o simile). Mai inventare quote, risultati o statistiche: se un dato non si trova da fonti affidabili, non si usa.
+- Soglie: consigliata del giorno `p ≥ 0.62`. Prudente: quota 1,40–1,50, `p ≥ 0.62`. Rischiosa: quota 1,50–1,70, `p ≥ 0.55`. Tris: tre partite diverse con quota ≥ 1,40 ciascuna, quota totale ≥ 3,00, scelte tra le più probabili.
+- Una scalata gioca **un solo step al giorno** e solo se lo step precedente ha già l'esito. Se nessuna partita rispetta la soglia, quel giorno la scalata non gioca.
+
+## Cosa fare a ogni esecuzione
+
+1. **Esiti.** Per ogni step o consiglio con `esito: "wait"` la cui partita è finita (calcio: 2 ore dopo il calcio d'inizio; NBA: 3 ore), cerca il risultato finale da almeno una fonte affidabile (sito della lega, UEFA, Flashscore/Diretta, ESPN). Scrivi `risultato` (es. "3-0") e `esito`: `"ok"` se la giocata è vinta, `"ko"` se persa. Per il tris: `"ok"` solo se vincono tutte e tre. Se il risultato non è ancora certo, lascia `"wait"`.
+   - Aggiorna anche la riga corrispondente in `registro`.
+   - Step `"ko"` → il ciclo finisce: `fine: "sbagliata"`, `fine_data` = giorno dello step.
+   - Ultimo step (`n`) `"ok"` → `fine: "riuscita"`, `fine_data` = giorno dello step.
+2. **Dalle 8 in poi, una volta al giorno (se `giorno` in data.json non è oggi):**
+   - Imposta `giorno` = oggi, `titolo` = "Consigli di <giorno della settimana> <numero> <mese>".
+   - Sostituisci `consigli` con le giocate di oggi da 1,40 in su (6–10, ordinate per probabilità), tutte con `stato: "provvisorio"`. Ogni consiglio ha: id, giorno, lega, fase, data, ora, casa, osp, mercato, gioco (in chiaro), segno, q, p, pros (2–3 motivi brevi), stato.
+   - Imposta `tris` con i tre id scelti (quota totale ≥ 3), oppure `null`.
+   - Per ogni scalata: se l'ultimo ciclo ha `fine` valorizzato e `fine_data` è prima di oggi, aggiungi un ciclo nuovo `{inizio: oggi, fine: null, fine_data: null, steps: []}`. Se il ciclo è aperto e l'ultimo step ha l'esito (o non ci sono step), aggiungi lo step di oggi con `stato: "provvisorio"`, `esito: "wait"`.
+   - Aggiungi a `registro` la consigliata del giorno (la più probabile, se `p ≥ 0.62`).
+3. **Conferme.** Per ogni consiglio o step `"provvisorio"` che inizia entro 3 ore: controlla formazioni, infortuni e quote. Se va ancora bene → `stato: "confermato"`. Se no → sostituiscilo con la migliore alternativa non ancora iniziata che rispetta le stesse regole e mettila `"confermato"`.
+4. Aggiorna `aggiornato` con l'ora attuale (ISO con +01:00). Fai commit e push di `data.json` **solo se è cambiato qualcosa**. Non toccare altri file.
+
+## Formato
+
+Vedi `data.json`: `consigli[]`, `tris`, `scalate[]` (id, nome, desc, base, n, def, cicli[] con inizio, fine, fine_data, steps[] con giorno, data, ora, desc, q, p, stato, esito, risultato) e `registro[]`.
