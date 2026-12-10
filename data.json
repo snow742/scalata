@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-10T20:06:00+01:00",
+ "aggiornato": "2026-12-10T21:10:00+01:00",
  "giorno": "2026-12-10",
  "titolo": "Consigli di giovedì 10 dicembre",
  "consigli": [
@@ -177,8 +177,8 @@
        "q": 1.42,
        "p": 0.63,
        "stato": "confermato",
-       "esito": "wait",
-       "risultato": null
+       "esito": "ok",
+       "risultato": "1-0"
       }
      ]
     }
@@ -194,8 +194,8 @@
    "cicli": [
     {
      "inizio": "2026-12-10",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-10",
      "steps": [
       {
        "giorno": "2026-12-10",
@@ -205,8 +205,8 @@
        "q": 1.53,
        "p": 0.58,
        "stato": "confermato",
-       "esito": "wait",
-       "risultato": null
+       "esito": "ko",
+       "risultato": "1-1"
       }
      ]
     }
@@ -222,8 +222,8 @@
    "cicli": [
     {
      "inizio": "2026-12-10",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-10",
      "steps": [
       {
        "giorno": "2026-12-10",
@@ -233,8 +233,8 @@
        "q": 3.15,
        "p": 0.22,
        "stato": "confermato",
-       "esito": "wait",
-       "risultato": null
+       "esito": "ko",
+       "risultato": "Celje-Olympiacos 1-1"
       }
      ]
     }
@@ -248,8 +248,8 @@
    "desc": "AZ Alkmaar – Sturm Graz · 1",
    "q": 1.42,
    "p": 0.63,
-   "esito": "wait",
-   "risultato": null
+   "esito": "ok",
+   "risultato": "1-0"
   }
  ]
 }
