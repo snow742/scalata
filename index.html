@@ -112,7 +112,7 @@ h2.h small{font:500 12px Inter,sans-serif;color:var(--mut)}
 .dest select{min-height:40px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 8px}
 </style>
 <main class="wrap" id="p-cons" hidden>
-  <h2 class="h" id="cons-t">Consigli <small>quote da 1,40</small></h2>
+  <h2 class="h" id="cons-t">Consigli da scalata <small>solo le più sicure, da 1,40</small></h2>
   <div class="chips" id="fm"></div>
   <div id="cons"></div>
   <div id="tris"></div>
@@ -189,7 +189,7 @@ tr.mh td{background:var(--card2);font-weight:700}
   <div class="sc">
     <p><b>Tre scalate automatiche</b>, tutte da 50 € e all-in: <b>Prudente</b> (quote 1,40–1,50), <b>Rischiosa</b> (1,50–1,70) e <b>Tris</b> (tre partite, quota minima 3). Un solo step al giorno.</p>
     <p><b>Ogni giorno</b>: alle 8 arrivano gli step provvisori, qualche ora prima della partita vengono confermati o cambiati, a fine partita segnati centrati o sbagliati. Se una scalata riesce o salta, riparte il giorno dopo da 50 €.</p>
-    <p><b>Mercati</b>: 1X2, doppia chance, GG/NG, over/under, multigol e per l'NBA vincente, handicap e punti. Sempre quote da 1,40 in su.</p>
+    <p><b>Mercati</b>: 1X2, doppia chance, GG/NG, over/under, multigol e per l'NBA vincente, handicap e punti. Sempre quote da 1,40 in su.</p><p><b>Solo giocate da scalata</b>: nei Consigli compaiono solo quelle che superano i controlli (almeno 62%, 65% per i gol, e mercato e statistiche d'accordo). Le altre vengono scartate.</p>
     <p><b>Probabilità</b>: 75% dal mercato senza margine e 25% dai modelli statistici. <b>Quota giusta</b> = 1 ÷ probabilità: se Millennium paga meno, la giocata non conviene.</p>
     <p>Se nessuna giocata è abbastanza sicura, quel giorno la scalata non gioca.</p>
   </div>
@@ -230,7 +230,14 @@ function parse(x){
   const d=String(x.desc||"");const parts=d.split(" · ");const m=d.match(/\(([^)]+)\)\s*$/);
   return{lega:x.lega||"",ora:x.ora,data:x.data,partita:x.partita||(parts.length>1?parts[0]:d),pick:x.pick||(m&&parts.length>1?m[1]:""),mk:x.mercato||(parts[1]||"").replace(/\s*\([^)]*\)\s*$/,""),q:x.q,p:x.p};
 }
-const mtype=c=>{const s=((c.mercato||"")+" "+(c.pick||"")+" "+(c.gioco||"")).toLowerCase();if(c.lega==="NBA")return"NBA";if(/gg|ng|entrambe/.test(s))return"GG/NG";if(/over|under|multigol/.test(s))return"Gol";if(/1x|x2|12|doppia/.test(s))return"Doppia chance";return"1X2"};
+const mtype=c=>{if(c.lega==="NBA")return"NBA";const m=(c.mercato||"").toLowerCase(),k=String(c.pick||c.segno||"").toLowerCase().trim();
+  if(/gg|ng|entrambe/.test(m)||k==="gg"||k==="ng")return"GG/NG";
+  if(/over|under|multigol|gol/.test(m)||/^(over|under|multigol)/.test(k))return"Gol";
+  if(/doppia/.test(m)||["1x","x2","12"].includes(k))return"Doppia chance";
+  return"1X2"};
+const isGol=c=>["GG/NG","Gol"].includes(mtype(c));
+/* Da scalata: lo decide l'aggiornamento (campo scalata); se manca, soglia 62% (65% per i gol) */
+const okScalata=c=>c.q>=1.4&&(c.scalata===true||(c.scalata===undefined&&c.p>=(isGol(c)?0.65:0.62)));
 const stTag=x=>x.esito==="ok"?`<span class="st ok">Centrata</span>`:x.esito==="ko"?`<span class="st ko">Sbagliata</span>`:x.stato==="confermato"?`<span class="st conf">Confermata</span>`:`<span class="st wait">Provvisoria</span>`;
 
 function cycles(s){return s.cicli||[]}
@@ -290,11 +297,12 @@ function slipC(c,best){
    </div></details></div>`;
 }
 function renderCons(){
-  const C=(D.consigli||[]).filter(c=>c.q>=1.4).sort((a,b)=>b.p-a.p);
+  const C=(D.consigli||[]).filter(okScalata).sort((a,b)=>b.p-a.p);
   const types=["Tutti",...new Set(C.map(mtype))];if(!types.includes(st.fm))st.fm="Tutti";
   $("fm").innerHTML=types.map(t=>`<button class="chip" data-fm="${esc(t)}" aria-pressed="${st.fm===t}">${esc(t)}</button>`).join("");
   const L=C.filter(c=>st.fm==="Tutti"||mtype(c)===st.fm);
-  $("cons").innerHTML=L.length?L.map((c,i)=>slipC(c,i===0&&st.fm==="Tutti"&&c.p>=0.62)).join(""):`<div class="box none">Nessun consiglio oggi.</div>`;
+  const scartate=(D.consigli||[]).length-C.length;
+  $("cons").innerHTML=L.length?L.map((c,i)=>slipC(c,i===0&&st.fm==="Tutti")).join(""):`<div class="box none"><b style="color:var(--ink);display:block;font-size:16px;margin-bottom:4px">Oggi niente giocate da scalata${st.fm!=="Tutti"?" in "+esc(st.fm):""}</b>L'app ha controllato ${(D.consigli||[]).length} giocate da 1,40 in su: nessuna è abbastanza sicura per una scalata. Meglio aspettare domani.</div>`;
   const T=D.tris&&D.tris.legs?D.tris.legs.map(id=>(D.consigli||[]).find(c=>c.id===id)).filter(Boolean):[];
   $("tris").innerHTML=T.length===3?(()=>{const q=T.reduce((a,c)=>a*c.q,1),p=T.reduce((a,c)=>a*c.p,1);return `<h2 class="h">Tris del giorno <small>tutte e tre devono riuscire</small></h2><div class="slip"><div class="bd"><div>${T.map(c=>{const g=parse(c);return `<div style="display:flex;gap:8px;align-items:center;margin:3px 0"><span class="pill" style="font-size:15px;padding:4px 8px">${esc(g.pick)}</span><span class="mt" style="font-size:14px">${esc(g.partita)}</span></div>`}).join("")}</div><div class="qc">${f2(q)}<small>${pc(p)}</small></div></div><div class="ft"><span class="mk">Probabilità bassa: meglio come giocata a parte.</span><button data-use="tris" style="min-height:36px;font-size:13px">Usa</button></div></div>`})():"";
   $("addto").innerHTML=st.mie.length?st.mie.map((m,i)=>`<option value="${i}" ${i==st.dest?"selected":""}>${esc(m.nome)}</option>`).join(""):`<option value="0">Nuova «Scalata 1»</option>`;
