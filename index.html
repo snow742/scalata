@@ -75,6 +75,13 @@ h2.h small{font:500 12px Inter,sans-serif;color:var(--mut)}
 .st{font-size:12px;font-weight:700;border-radius:999px;padding:3px 9px;white-space:nowrap}
 .st.ok{background:var(--acc);color:var(--accInk)}.st.ko{background:var(--bad);color:#fff}.st.wait{border:1px solid var(--wait);color:var(--wait)}.st.conf{background:var(--ink);color:var(--bg)}
 .none{padding:12px;color:var(--mut);font-size:14px}
+.live{display:flex;align-items:center;gap:8px;padding:7px 12px;border-top:1px solid var(--line);font-size:13px;font-weight:600}
+.live .lv{display:inline-flex;align-items:center;gap:5px;font-size:11px;letter-spacing:.3px;color:var(--bad)}
+.live .lv::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--bad);animation:pul 1.2s infinite}
+@keyframes pul{50%{opacity:.25}}
+.live .sc2{font:700 18px/1 "Barlow Condensed",sans-serif}
+.live .ok{color:var(--acc)}.live .ko{color:var(--bad)}.live .mt2{color:var(--mut);font-weight:500;margin-left:auto;text-align:right}
+.live.fin .lv{color:var(--mut)}.live.fin .lv::before{background:var(--mut);animation:none}
 .res{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 12px;border-top:1px solid var(--line)}
 .res:first-child{border-top:0}.res>b{font-size:15px!important;text-align:right;white-space:normal;max-width:9em;line-height:1.15}
 .ic{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px}
@@ -191,7 +198,7 @@ tr.mh td{background:var(--card2);font-weight:700}
     <p><b>Ogni giorno</b>: alle 8 arrivano gli step provvisori, qualche ora prima della partita vengono confermati o cambiati, a fine partita segnati centrati o sbagliati. Se una scalata riesce o salta, riparte il giorno dopo da 50 €.</p>
     <p><b>Mercati</b>: 1X2, doppia chance, GG/NG, over/under, multigol e per l'NBA vincente, handicap e punti. Sempre quote da 1,40 in su.</p><p><b>Solo giocate da scalata</b>: nei Consigli compaiono solo quelle che superano i controlli (almeno 62%, 65% per i gol, e mercato e statistiche d'accordo). Le altre vengono scartate.</p>
     <p><b>Probabilità</b>: 75% dal mercato senza margine e 25% dai modelli statistici. <b>Quota giusta</b> = 1 ÷ probabilità: se Millennium paga meno, la giocata non conviene.</p>
-    <p>Se nessuna giocata è abbastanza sicura, quel giorno la scalata non gioca.</p>
+    <p>Se nessuna giocata è abbastanza sicura, quel giorno la scalata non gioca.</p><p><b>Live</b>: con l'app aperta, ogni 45 secondi vedi punteggio, minuto e se la giocata per ora è presa o no. L'esito ufficiale lo segna poi l'aggiornamento orario.</p>
   </div>
 </main>
 
@@ -240,6 +247,74 @@ const isGol=c=>["GG/NG","Gol"].includes(mtype(c));
 const okScalata=c=>c.q>=1.4&&(c.scalata===true||(c.scalata===undefined&&c.p>=(isGol(c)?0.65:0.62)));
 const stTag=x=>x.esito==="ok"?`<span class="st ok">Centrata</span>`:x.esito==="ko"?`<span class="st ko">Sbagliata</span>`:x.stato==="confermato"?`<span class="st conf">Confermata</span>`:`<span class="st wait">Provvisoria</span>`;
 
+/* ---- Live: punteggi da ESPN mentre l'app è aperta ---- */
+const SLUG={"NBA":"basketball/nba","Serie A":"soccer/ita.1","Serie B":"soccer/ita.2","Liga":"soccer/esp.1","LaLiga":"soccer/esp.1","Segunda División":"soccer/esp.2","Premier League":"soccer/eng.1","Championship":"soccer/eng.2","Ligue 1":"soccer/fra.1","Ligue 2":"soccer/fra.2","Saudi Pro League":"soccer/ksa.1","Romania":"soccer/rou.1","Liga 1 Romania":"soccer/rou.1","Superliga":"soccer/rou.1","Champions League":"soccer/uefa.champions","Europa League":"soccer/uefa.europa","Conference League":"soccer/uefa.europa.conf"};
+const STOP=new Set(["fc","cf","ac","as","sc","afc","ssc","us","sv","de","la","el","al","club","the","calcio","real","sporting","athletic","olympique","city","united"]);
+const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\s+/).filter(w=>w.length>2&&!STOP.has(w));
+const same=(a,b)=>{const A=norm(a),B=norm(b).join(" ");return A.some(w=>B.includes(w))};
+let LIVE={},EV={},liveBusy=false;
+const keyOf=s=>norm(s).join(" ");
+function teamsOf(x){
+  const g=parse(x);let lega=g.lega;const pt=String(g.partita||"").replace(/\s*\([^)]*\)/g,"");const ab=pt.split(/\s+[–-]\s+/);
+  if(ab.length!==2)return null;
+  if(!lega){const c=(D.consigli||[]).find(c=>same(c.casa,ab[0])&&same(c.osp,ab[1]));if(c)lega=c.lega}
+  return{lega,home:ab[0],away:ab[1],pick:g.pick,mk:g.mk,giorno:x.giorno||(D.giorno)};
+}
+function legsOf(x){
+  if(x.legs)return x.legs.map(l=>teamsOf(l)).filter(Boolean);
+  if(/\+/.test(x.desc||x.partita||"")&&D.tris&&D.tris.legs&&(x.giorno===D.giorno))return D.tris.legs.map(id=>(D.consigli||[]).find(c=>c.id===id)).filter(Boolean).map(c=>teamsOf(c)).filter(Boolean);
+  return null;
+}
+function findEv(t){const L=EV[t.lega]||[];return L.find(e=>{const c=e.competitions[0].competitors;return c.some(x=>same(t.home,x.team.displayName+" "+x.team.shortDisplayName))&&c.some(x=>same(t.away,x.team.displayName+" "+x.team.shortDisplayName))})}
+function judge(t,sH,sA,done){
+  const p=String(t.pick||"").toLowerCase().replace(",",".").trim(),tot=sH+sA;let m;
+  const R=(ok,final)=>({st:ok?"ok":"ko",final:done||final});
+  if(p==="1")return R(sH>sA);if(p==="2")return R(sA>sH);if(p==="x")return R(sH===sA);
+  if(p==="1x")return R(sH>=sA);if(p==="x2")return R(sA>=sH);if(p==="12")return R(sH!==sA);
+  if(p==="gg")return R(sH>0&&sA>0,sH>0&&sA>0);if(p==="ng")return R(!(sH>0&&sA>0),sH>0&&sA>0);
+  if(m=p.match(/^over\s*([\d.]+)/))return R(tot>+m[1],tot>+m[1]);
+  if(m=p.match(/^under\s*([\d.]+)/))return R(tot<+m[1],tot>+m[1]);
+  if(m=p.match(/multigol\s*(\d+)\s*-\s*(\d+)/))return R(tot>=+m[1]&&tot<=+m[2],tot>+m[2]);
+  if(m=p.match(/^(.+?)\s*([+-][\d.]+)$/)){const hcap=+m[2];const isH=same(m[1],t.home);return R(isH?sH+hcap>sA:sA+hcap>sH)}
+  if(/vinc/.test(p+" "+t.mk)&&t.lega==="NBA")return R(same(t.mk,t.home)?sH>sA:sA>sH);
+  return null;
+}
+function liveOne(t){
+  const e=findEv(t);if(!e)return null;const c=e.competitions[0].competitors,s=e.status.type;
+  const H=c.find(x=>same(t.home,x.team.displayName+" "+x.team.shortDisplayName)),A=c.find(x=>x!==H);
+  const sH=+H.score||0,sA=+A.score||0;
+  if(s.state==="pre")return{pre:true,txt:"Inizia alle "+new Date(e.date).toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit"})};
+  const j=judge(t,sH,sA,s.completed);
+  return{pre:false,done:s.completed,clock:s.completed?"Finale":(t.lega==="NBA"?s.shortDetail:(e.status.displayClock||s.shortDetail)),score:sH+" - "+sA,j};
+}
+function liveOf(x){
+  const L=legsOf(x);
+  if(L&&L.length){const R=L.map(liveOne);if(R.some(r=>!r))return null;if(R.every(r=>r.pre))return R[0];
+    const ko=R.some(r=>r.j&&r.j.st==="ko"&&r.j.final),ok=R.every(r=>r.j&&r.j.st==="ok"&&r.j.final),now=R.every(r=>r.pre||(r.j&&r.j.st==="ok"));
+    return{pre:false,done:ok||ko,clock:R.filter(r=>!r.pre).length+" di 3 iniziate",score:R.map(r=>r.pre?"–":r.score).join(" · "),j:{st:ko?"ko":ok?"ok":now?"ok":"ko",final:ok||ko}}}
+  const t=teamsOf(x);return t?liveOne(t):null;
+}
+function liveRow(x){
+  if(x.esito&&x.esito!=="wait")return"";const l=liveOf(x);if(!l)return"";
+  if(l.pre)return `<div class="live fin"><span class="mt2" style="margin-left:0">${esc(l.txt)}</span></div>`;
+  const j=l.j,lab=!j?"":l.done||j.final?(j.st==="ok"?"Presa ✓":"Persa ✗"):(j.st==="ok"?"Per ora presa":"Per ora no");
+  return `<div class="live ${l.done?"fin":""}"><span class="lv">${l.done?"FINALE":"LIVE"}</span><span class="sc2">${esc(l.score)}</span>${j?`<span class="${j.st}">${lab}</span>`:""}<span class="mt2">${l.done?"":esc(l.clock||"")}</span></div>`;
+}
+function liveTargets(){
+  const T=[];(D.scalate||[]).forEach(s=>{const cy=cur(s),x=cy.steps[cy.steps.length-1];if(x&&x.esito==="wait")T.push(x)});
+  (D.consigli||[]).forEach(c=>T.push(c));st.mie.forEach(m=>{const l=m.h[m.h.length-1];if(l&&l.esito==="wait")T.push(l)});return T;
+}
+function ymd(iso,n){return addDays(iso,n).replace(/-/g,"")}
+async function pullLive(){
+  if(liveBusy||document.hidden)return;liveBusy=true;
+  try{
+    const need={};liveTargets().forEach(x=>{(legsOf(x)||[teamsOf(x)]).forEach(t=>{if(t&&SLUG[t.lega]){need[t.lega]=need[t.lega]||new Set();const g=t.giorno||D.giorno||todayISO();need[t.lega].add(ymd(g,0));if(t.lega==="NBA")need[t.lega].add(ymd(g,-1))}})});
+    const out={};
+    await Promise.all(Object.entries(need).map(async([lega,days])=>{out[lega]=[];for(const d of days){try{const r=await fetch(`https://site.api.espn.com/apis/site/v2/sports/${SLUG[lega]}/scoreboard?dates=${d}`);if(r.ok){const j=await r.json();out[lega].push(...(j.events||[]))}}catch(e){}}}));
+    EV=out;renderOggi();renderCons();renderScal();
+  }finally{liveBusy=false}
+}
+
 function cycles(s){return s.cicli||[]}
 function cur(s){const c=cycles(s);return c[c.length-1]||{steps:[]}}
 function cashOf(s,cy){let c=s.base;for(const x of cy.steps){if(x.esito==="ok")c*=x.q;if(x.esito==="ko")return 0}return c}
@@ -276,7 +351,7 @@ function renderOggi(){
     }
     const g=parse(x);
     return `<div class="slip">${head}<div class="bd"><div><div class="lg">${esc([g.lega,g.data,g.ora].filter(Boolean).join(" · "))}</div><div class="mt">${esc(g.partita)}</div><div class="pk">${g.pick?`<span class="pill">${esc(g.pick)}</span>`:""}<span class="mk">${esc(g.mk)}</span></div></div><div class="qc">${f2(g.q)}<small>${pc(g.p)}</small></div></div>
-     <div class="ft"><span>Step ${steps.length} di ${s.n} · punti <b>${eur(cash)}</b> → <b>${eur(cash*x.q)}</b></span>${stTag(x)}</div></div>`;
+     ${liveRow(x)}<div class="ft"><span>Step ${steps.length} di ${s.n} · punti <b>${eur(cash)}</b> → <b>${eur(cash*x.q)}</b></span>${stTag(x)}</div></div>`;
   }).join("");
   const ieri=addDays(today,-1),Y=[];
   (D.scalate||[]).forEach(s=>cycles(s).forEach(cy=>cy.steps.forEach(x=>{if(x.giorno===ieri&&x.esito!=="wait")Y.push([s,x])})));
@@ -289,7 +364,7 @@ function slipC(c,best){
   return `<div class="slip ${best?"best":""}">${best?`<div class="hd"><b>La più sicura di oggi</b>${stTag(c)}</div>`:""}
    <div class="bd"><div><div class="lg">${esc([c.lega,c.data,c.ora].filter(Boolean).join(" · "))}</div><div class="mt">${esc(g.partita)}</div><div class="pk"><span class="pill">${esc(g.pick)}</span><span class="mk">${esc(g.mk)}</span></div></div>
    <div style="display:grid;gap:6px;justify-items:end"><div class="qc">${f2(st.over[c.id]||c.q)}</div><div class="ring" style="--p:${Math.round(c.p*100)}"><span>${pc(c.p)}</span></div></div></div>
-   <details><summary>Perché e quota Millennium ›</summary><div class="more">
+   ${liveRow(c)}<details><summary>Perché e quota Millennium ›</summary><div class="more">
     ${best?"":`<div>${stTag(c)}</div>`}
     <ul>${(c.pros||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
     <div class="ck"><label for="q-${c.id}">Quota Millennium</label><input id="q-${c.id}" data-q="${c.id}" type="number" step="0.01" min="1.01" inputmode="decimal" value="${(st.over[c.id]||c.q).toFixed(2)}"><span id="v-${c.id}">${verdict(c)}</span></div>
@@ -318,7 +393,7 @@ function renderScal(){
      <div class="road" style="grid-template-columns:repeat(${s.n},minmax(0,1fr))">${road}</div>
      <div class="cash"><div><small style="text-align:left;display:block">Cassa ora</small><span class="num">${eur(cy.fine==="sbagliata"?0:live)}</span></div><small>${pot?`Se centra lo step: <b>${eur(pot)}</b>`:cy.fine?"Riparte domani da 50 €":"In attesa del prossimo step"}</small></div>
      ${cy.fine?`<div class="banner ${cy.fine==="riuscita"?"ok":"ko"}">${cy.fine==="riuscita"?"Scalata riuscita! Incasso "+eur(live):"Scalata sbagliata: riproviamo domani"}</div>`:""}
-     <div class="hist">${steps.map((y,i)=>{const g=parse(y);return `<div><em>${i+1}</em><span>${esc(g.partita)} · <b>${esc(g.pick)}</b></span>${stTag(y)}</div>`}).join("")}</div>
+     <div class="hist">${steps.map((y,i)=>{const g=parse(y);return `<div><em>${i+1}</em><span>${esc(g.partita)} · <b>${esc(g.pick)}</b></span>${stTag(y)}</div>`}).join("")}</div>${last&&last.esito==="wait"?`<div style="margin:8px -14px 0">${liveRow(last)}</div>`:""}
      <button class="fl ${on?"pri":""}" data-segui="${s.id}">${on?"★ La segui":"Segui questa scalata"}</button></div>`;
   }).join("");
 }
@@ -378,8 +453,8 @@ document.addEventListener("change",e=>{
 document.addEventListener("gesturestart",e=>e.preventDefault());
 
 D=EMBED;all();go(st.pg);
-function pull(){if(!/github\.io$/.test(location.hostname))return;fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.scalate){D=d;all()}}).catch(()=>{})}
-pull();setInterval(pull,300000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pull()});
+function pull(){if(!/github\.io$/.test(location.hostname))return;fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.scalate){D=d;all();pullLive()}}).catch(()=>{})}
+pull();setInterval(pull,300000);setTimeout(pullLive,800);setInterval(pullLive,45000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pullLive()});document.addEventListener("visibilitychange",()=>{if(!document.hidden)pull()});
 }
 </script>
 <script>if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
