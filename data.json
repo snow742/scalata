@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-11T08:45:00+01:00",
+ "aggiornato": "2026-12-11T17:15:00+01:00",
  "giorno": "2026-12-11",
  "titolo": "Consigli di venerdì 11 dicembre",
  "consigli": [
@@ -23,7 +23,9 @@
     "Da controllare Dylan Harper, uscito in semifinale"
    ],
    "stato": "provvisorio",
-   "giorno": "2026-12-11"
+   "giorno": "2026-12-11",
+   "pick": "1",
+   "scalata": false
   },
   {
    "id": "d2-alm",
@@ -44,7 +46,9 @@
     "Quota sopra 1,70: fuori dalle scalate"
    ],
    "stato": "provvisorio",
-   "giorno": "2026-12-11"
+   "giorno": "2026-12-11",
+   "pick": "1",
+   "scalata": false
   },
   {
    "id": "d2-nan",
@@ -57,15 +61,17 @@
    "mercato": "Esito finale 1X2",
    "gioco": "Vince il Nantes",
    "segno": "1",
-   "q": 1.58,
+   "q": 1.57,
    "p": 0.54,
    "pros": [
     "Mercato senza margine al 59%",
     "Modelli molto più prudenti (35–42%), prevedono 1-1",
     "Sotto la soglia della rischiosa (55%)"
    ],
-   "stato": "provvisorio",
-   "giorno": "2026-12-11"
+   "stato": "confermato",
+   "giorno": "2026-12-11",
+   "pick": "1",
+   "scalata": false
   },
   {
    "id": "d2-sev",
@@ -85,7 +91,9 @@
     "Modello Oddspedia al 50%, risultato più probabile 1-1"
    ],
    "stato": "provvisorio",
-   "giorno": "2026-12-11"
+   "giorno": "2026-12-11",
+   "pick": "2",
+   "scalata": false
   },
   {
    "id": "d2-fro",
@@ -105,7 +113,9 @@
     "Modelli al 42%, risultato più probabile 1-1"
    ],
    "stato": "provvisorio",
-   "giorno": "2026-12-11"
+   "giorno": "2026-12-11",
+   "pick": "2",
+   "scalata": false
   },
   {
    "id": "d2-gui",
@@ -124,18 +134,13 @@
     "Mercato al 44%, modello Oddspedia al 41%",
     "Partita da tripla: meglio evitarla"
    ],
-   "stato": "provvisorio",
-   "giorno": "2026-12-11"
+   "stato": "confermato",
+   "giorno": "2026-12-11",
+   "pick": "1",
+   "scalata": false
   }
  ],
- "tris": {
-  "id": "tris",
-  "legs": [
-   "d2-sas",
-   "d2-alm",
-   "d2-nan"
-  ]
- },
+ "tris": null,
  "scalate": [
   {
    "id": "pru",
@@ -205,7 +210,11 @@
        "p": 0.56,
        "stato": "provvisorio",
        "esito": "wait",
-       "risultato": null
+       "risultato": null,
+       "lega": "NBA",
+       "partita": "San Antonio Spurs – Boston Celtics",
+       "pick": "1",
+       "mercato": "Testa a testa"
       }
      ]
     }
@@ -241,19 +250,7 @@
      "inizio": "2026-12-11",
      "fine": null,
      "fine_data": null,
-     "steps": [
-      {
-       "giorno": "2026-12-11",
-       "data": "Ven 11/12",
-       "ora": "20:00–02:00",
-       "desc": "Spurs (1) + Almería (1) + Nantes (1)",
-       "q": 4.7,
-       "p": 0.17,
-       "stato": "provvisorio",
-       "esito": "wait",
-       "risultato": null
-      }
-     ]
+     "steps": []
     }
    ]
   }
