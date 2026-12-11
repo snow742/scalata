@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>Scalata</title>
-<meta name="claude:search" content="App di scalate sulle scommesse sportive. I consigli del giorno sono divisi in con sola quota minima 1,40: una consigliata grande in alto e le probabili sotto, con campionato, orario, giocata in chiaro, quota giusta e semaforo di affidabilità. Ci sono due scalate automatiche giorno per giorno, le proprie scalate e un registro dei risultati. Stile tabellone sportivo scuro con accento lime e logo a vetta.">
+<meta name="claude:search" content="App di scalate sulle scommesse sportive in stile schedina: la schermata Oggi riassume gli step da giocare delle scalate automatiche prudente, rischiosa e tris, gli esiti di ieri e il saldo del mese. I consigli coprono 1X2, GG/NG, over/under, doppia chance, multigol e NBA con quote da 1,40 in su. Tema scuro con verde brillante, quote su gettoni gialli e barra di navigazione in basso.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='40 40 96 96'%3E%3CclipPath id='c'%3E%3Crect x='40' y='40' width='96' height='96' rx='22'/%3E%3C/clipPath%3E%3Cg clip-path='url%28%23c%29'%3E%3Crect x='40' y='40' width='96' height='96' rx='22' fill='%230b1f1c'/%3E%3Ccircle cx='108' cy='66' r='13' fill='%23c6f432'/%3E%3Cpath d='M44 132 L80 70 L96 94 L106 82 L132 132 Z' fill='%231f4a40'/%3E%3Cpath d='M58 132 L80 92 L92 112 L104 100 L122 132 Z' fill='%232e6b5c'/%3E%3Cpath d='M80 70 L80 50' stroke='%23eef5ec' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M80 50 L94 55 L80 60 Z' fill='%23c6f432'/%3E%3Cpath d='M66 126 H74 V118 H82 V110 H90' fill='none' stroke='%23c6f432' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -12,335 +12,366 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Scalata">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="theme-color" content="#0b1f1c">
+<meta name="theme-color" content="#0e0f12">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: asciutta, da tabellone; numeri chiari, niente promesse.
-   IDEA: la scalata come una scala di gradini, ogni gradino una giocata.
-   PICTURE: la scala di ogni scalata, con la cassa che sale gradino per gradino.
-   COLOUR and TYPE: verde notte, lime acceso, bianco; Barlow Condensed per quote e cifre, Inter per i testi.
-   LAYOUT: colonna da app, schede compatte, barra a schede in alto. */
-:root{color-scheme:light dark;--bg:light-dark(#f3f6ee,#0b1f1c);--card:light-dark(#ffffff,#122b27);--line:light-dark(#d9e0d2,#21423c);--ink:light-dark(#0b1f1c,#eef5ec);--mut:light-dark(#4f6460,#9db5ae);--acc:light-dark(#4d7a00,#c6f432);--accInk:light-dark(#ffffff,#0b1f1c);--bad:light-dark(#b3261e,#ff7a6b);--soft:light-dark(#e7f0d6,#1a3a2f)}
+/* VOICE: da app di scommesse: secca, numeri grandi, poche parole.
+   IDEA: la schedina: ogni giocata è un tagliando con il segno in un gettone e la quota su un gettone giallo.
+   PICTURE: la schermata Oggi con il saldo del mese e i tagliandi degli step da giocare.
+   COLOUR and TYPE: quasi nero, verde brillante per vinto e azioni, giallo per le quote, rosso per perso; Barlow Condensed per numeri e segni, Inter per il resto.
+   LAYOUT: colonna da telefono, barra di navigazione fissa in basso, una schermata per volta. */
+:root{color-scheme:light dark;--bg:light-dark(#f2f3f5,#0e0f12);--card:light-dark(#ffffff,#181a1f);--card2:light-dark(#f6f7f9,#20232a);--line:light-dark(#e3e5e9,#2a2d35);--ink:light-dark(#111318,#f3f4f6);--mut:light-dark(#5d6470,#9aa1ad);--acc:light-dark(#00a456,#00d26a);--accInk:#03130a;--qy:#ffd400;--bad:light-dark(#d92d20,#ff5a4f);--wait:light-dark(#8a6d00,#ffd400)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%;touch-action:manipulation}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html{-webkit-text-size-adjust:100%;touch-action:manipulation}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
 .num{font-family:"Barlow Condensed",Inter,sans-serif;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
-.wrap{max-width:1040px;margin:0 auto;padding:0 max(4vw,16px)}
+.wrap{max-width:640px;margin:0 auto;padding:0 14px}
 button,input,select{font:inherit;font-size:16px;color:inherit}
 button{cursor:pointer;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 14px}
 button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.pri{background:var(--acc);color:var(--accInk);border-color:var(--acc);font-weight:600}
+.pri{background:var(--acc);color:var(--accInk);border-color:var(--acc);font-weight:700}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-header{padding:calc(14px + env(safe-area-inset-top)) 0 4px}
-header h1{font:700 34px/1.05 "Barlow Condensed",sans-serif;margin:0}
-header p{margin:4px 0 0;color:var(--mut);font-size:14px}
-.tabs{display:flex;gap:6px;margin:10px 0 10px;overflow-x:auto;scrollbar-width:none}.tabs button{flex:none;min-height:40px}
-.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.top{display:flex;align-items:center;gap:10px;padding:calc(12px + env(safe-area-inset-top)) 0 8px}
+.top svg{flex:none}.top b{font:700 26px/1 "Barlow Condensed",sans-serif;letter-spacing:.2px}
+.top small{display:block;color:var(--mut);font-size:12px;margin-top:2px}
+h2.h{font:700 20px/1.1 "Barlow Condensed",sans-serif;margin:18px 0 8px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+h2.h small{font:500 12px Inter,sans-serif;color:var(--mut)}
 </style>
-<header class="wrap">
-  <h1 style="display:flex;align-items:center;gap:10px"><svg width="40" height="40" viewBox="40 40 96 96" aria-hidden="true"><clipPath id="lc"><rect x="40" y="40" width="96" height="96" rx="22"/></clipPath><g clip-path="url(#lc)"><rect x="40" y="40" width="96" height="96" rx="22" fill="#0b1f1c"/><circle cx="108" cy="66" r="13" fill="#c6f432"/><path d="M44 132 L80 70 L96 94 L106 82 L132 132 Z" fill="#1f4a40"/><path d="M58 132 L80 92 L92 112 L104 100 L122 132 Z" fill="#2e6b5c"/><path d="M80 70 L80 50" stroke="#eef5ec" stroke-width="3" stroke-linecap="round"/><path d="M80 50 L94 55 L80 60 Z" fill="#c6f432"/><path d="M66 126 H74 V118 H82 V110 H90" fill="none" stroke="#c6f432" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></svg>Scalata</h1>
-  <p id="h-date">Consigli di giovedì 10 dicembre · solo quote da 1,40 in su</p>
-  <nav class="tabs" role="tablist">
-    <button role="tab" id="t-sel" aria-selected="true">Consigli</button>
-    <button role="tab" id="t-auto" aria-selected="false">Scalate automatiche</button>
-    <button role="tab" id="t-mie" aria-selected="false">Le mie scalate</button>
-    <button role="tab" id="t-reg" aria-selected="false">Registro</button>
-    <button role="tab" id="t-info" aria-selected="false">Come leggere</button>
-  </nav>
-</header>
+<header class="wrap top"><svg width="38" height="38" viewBox="40 40 96 96" aria-hidden="true"><clipPath id="lc"><rect x="40" y="40" width="96" height="96" rx="22"/></clipPath><g clip-path="url(#lc)"><rect x="40" y="40" width="96" height="96" rx="22" fill="#0b1f1c"/><circle cx="108" cy="66" r="13" fill="#c6f432"/><path d="M44 132 L80 70 L96 94 L106 82 L132 132 Z" fill="#1f4a40"/><path d="M58 132 L80 92 L92 112 L104 100 L122 132 Z" fill="#2e6b5c"/><path d="M80 70 L80 50" stroke="#eef5ec" stroke-width="3" stroke-linecap="round"/><path d="M80 50 L94 55 L80 60 Z" fill="#c6f432"/><path d="M66 126 H74 V118 H82 V110 H90" fill="none" stroke="#c6f432" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+<div><b>Scalata</b><small id="upd"></small></div></header>
 
 <style>
-.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;margin-bottom:12px}
-.seg button{border:0;min-height:48px;border-radius:10px;display:grid;line-height:1.2;padding:6px}
-.seg button small{font-size:12px;color:var(--mut);font-weight:400}
-.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
-.seg button[aria-pressed=true] small{color:var(--bg);opacity:.8}
-.lbl{font:700 20px/1.1 "Barlow Condensed",sans-serif;margin:14px 0 8px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
-.lbl small{font:400 13px Inter,sans-serif;color:var(--mut)}
-.hero{background:var(--card);border:2px solid var(--acc);border-radius:18px;padding:14px;display:grid;gap:12px}
-.meta{display:flex;gap:6px;flex-wrap:wrap;font-size:13px;color:var(--mut);align-items:center}
-.lega{background:var(--soft);color:var(--ink);border-radius:999px;padding:3px 10px;font-weight:600;font-size:12px;white-space:nowrap}
-.teams{font-weight:600;font-size:19px;line-height:1.25}
-.play{background:var(--soft);border-radius:12px;padding:10px 12px}
-.play .k{font-size:12px;color:var(--mut)}
-.play .v{font-size:20px;font-weight:600;line-height:1.25}
-.play .mk{font-size:13px;color:var(--mut)}
-.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center}
-.kpi{border:1px solid var(--line);border-radius:12px;padding:8px 4px}
-.kpi .k{font-size:12px;color:var(--mut)}.kpi .v{font-size:26px;line-height:1.1}
-.sem{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;white-space:nowrap}
-.sem i{width:12px;height:12px;border-radius:50%;display:inline-block}
-.g i{background:#3fbf5a}.y i{background:#f2b705}.r i{background:var(--bad)}
-.pros{margin:0;padding-left:1.1em;font-size:14px;color:var(--mut)}
-.pros li{margin:2px 0}
-.check{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--mut)}
-.check input{width:5.5em;min-height:40px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 8px;font-size:16px}
-.verd{font-weight:600}.verd.ok{color:var(--acc)}.verd.no{color:var(--bad)}
-.none{background:var(--card);border:1px dashed var(--line);border-radius:18px;padding:16px;color:var(--mut)}
-.none b{color:var(--ink);display:block;font-size:17px;margin-bottom:4px}
-.list{display:grid;gap:8px;padding-bottom:8px}
-.it{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
-.it .top{display:flex;justify-content:space-between;gap:8px;align-items:center}
-.it .row2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;margin-top:6px}
-.it .teams{font-size:15px}
-.it .gp{font-size:15px}.it .gp b{font-weight:600}
-.it .q{font-size:26px;line-height:1;color:var(--acc);text-align:right}
-.it .qs{font-size:12px;color:var(--mut);text-align:right;white-space:nowrap}
-.it details{margin-top:6px}.it summary{font-size:13px;color:var(--mut);cursor:pointer;min-height:32px;display:flex;align-items:center}
-.it .det{display:grid;gap:8px;padding-top:4px}
-.use{width:100%;min-height:40px;margin-top:4px}
-.addto{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mut);margin:0 0 4px;flex-wrap:wrap}
-.addto select{min-height:40px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 8px}
+.bal{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}
+.bal .k{font-size:12px;color:var(--mut)}
+.bal .big{font-size:44px;line-height:1}
+.bal .sub{display:flex;gap:14px;font-size:13px;color:var(--mut);margin-top:4px;flex-wrap:wrap}
+.bal .sub b{color:var(--ink)}
+.minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:12px}
+.mini{background:var(--card2);border-radius:10px;padding:6px 8px;font-size:12px;color:var(--mut)}
+.mini .num{display:block;font-size:20px;color:var(--ink)}
+.pos{color:var(--acc)!important}.neg{color:var(--bad)!important}
+.slip{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:10px}
+.slip .hd{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 12px;background:var(--card2);font-size:13px}
+.slip .hd b{font-size:14px}
+.dots{display:flex;gap:4px;align-items:center}
+.dots i{width:16px;height:6px;border-radius:3px;background:var(--line)}
+.dots i.ok{background:var(--acc)}.dots i.ko{background:var(--bad)}.dots i.cur{background:var(--qy)}
+.slip .bd{padding:10px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center}
+.lg{font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mt{font-weight:600;font-size:15px;line-height:1.25}
+.pk{display:flex;align-items:center;gap:8px;margin-top:4px;flex-wrap:wrap}
+.pill{background:var(--ink);color:var(--bg);font:700 18px/1 "Barlow Condensed",sans-serif;padding:6px 10px;border-radius:8px;white-space:nowrap}
+.mk{font-size:12px;color:var(--mut)}
+.qc{background:var(--qy);color:#111;font:700 24px/1 "Barlow Condensed",sans-serif;padding:8px 10px;border-radius:10px;text-align:center;min-width:64px}
+.qc small{display:block;font:600 10px Inter,sans-serif;opacity:.7;margin-top:2px}
+.slip .ft{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px;border-top:1px dashed var(--line);font-size:13px;flex-wrap:wrap}
+.st{font-size:12px;font-weight:700;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.st.ok{background:var(--acc);color:var(--accInk)}.st.ko{background:var(--bad);color:#fff}.st.wait{border:1px solid var(--wait);color:var(--wait)}.st.conf{background:var(--ink);color:var(--bg)}
+.none{padding:12px;color:var(--mut);font-size:14px}
+.res{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 12px;border-top:1px solid var(--line)}
+.res:first-child{border-top:0}.res>b{font-size:15px!important;text-align:right;white-space:normal;max-width:9em;line-height:1.15}
+.ic{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px}
+.ic.ok{background:var(--acc);color:var(--accInk)}.ic.ko{background:var(--bad);color:#fff}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px}
+.link{display:block;text-align:center;color:var(--mut);font-size:13px;margin:18px 0 4px;background:none;border:0;width:100%}
 </style>
-<section class="wrap" id="p-sel" style="padding-bottom:30px">
-    <div id="oggi"></div>
-  <div class="addto"><label for="addto">«Usa» aggiunge lo step a:</label><select id="addto"></select></div>
-  <div class="lbl">La consigliata <small id="soglia"></small></div>
-  <div id="hero"></div>
-  <div class="lbl">Le probabili <small>dalla più sicura</small></div>
-  <div class="list" id="prob"></div>
+<main class="wrap" id="p-oggi">
+  <div class="bal" id="bal"></div>
+  <h2 class="h">Da giocare oggi <small>tutte all-in</small></h2>
+  <div id="today"></div>
+  <h2 class="h">Esiti di ieri</h2>
+  <div class="box" id="ieri"></div>
+  <button class="link" data-go="info">Come funziona Scalata</button>
+</main>
+
+<style>
+.chips{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:36px;border-radius:999px;font-size:13px;padding:0 12px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.best{border:2px solid var(--acc)}
+.best .hd{background:var(--acc);color:var(--accInk)}
+.ring{--p:0;width:40px;height:40px;border-radius:50%;background:conic-gradient(var(--acc) calc(var(--p)*1%),var(--line) 0);display:grid;place-items:center;position:relative;flex:none}
+.ring::after{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--card)}
+.ring span{position:relative;z-index:1;font:700 13px "Barlow Condensed",sans-serif}
+.slip details summary{list-style:none;cursor:pointer;color:var(--mut);font-size:13px;padding:0 12px 10px}
+.slip details summary::-webkit-details-marker{display:none}
+.more{padding:0 12px 12px;display:grid;gap:8px;font-size:14px}
+.more ul{margin:0;padding-left:1.1em;color:var(--mut)}
+.ck{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--mut)}
+.ck input{width:5.5em;min-height:40px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 8px}
+.v.ok{color:var(--acc);font-weight:700}.v.no{color:var(--bad);font-weight:700}
+.dest{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mut);flex-wrap:wrap}
+.dest select{min-height:40px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 8px}
+</style>
+<main class="wrap" id="p-cons" hidden>
+  <h2 class="h" id="cons-t">Consigli <small>quote da 1,40</small></h2>
+  <div class="chips" id="fm"></div>
+  <div id="cons"></div>
   <div id="tris"></div>
-</section>
+  <div class="dest"><label for="addto">«Usa» aggiunge a</label><select id="addto"></select></div>
+</main>
 
 <style>
-.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
-.panel h2{font:700 24px/1.1 "Barlow Condensed",sans-serif;margin:0 0 8px;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
-.ladder{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:end;background:var(--soft);border-radius:12px;padding:10px 12px;margin-bottom:8px}
-.ladder .k{color:var(--mut);font-size:13px}.ladder .big{font-size:32px;line-height:1}
-.steps{display:flex;align-items:flex-end;gap:5px;height:60px}
-.st{flex:1;border-radius:6px 6px 2px 2px;background:var(--line);display:flex;align-items:flex-start;justify-content:center;padding-top:3px;font-size:13px}
-.st.ok{background:var(--acc);color:var(--accInk)}.st.cur{outline:2px dashed var(--acc);outline-offset:2px}.st.ko{background:var(--bad);color:#fff}
-.h{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;border-top:1px solid var(--line);padding:8px 0}
-.h .n{font-size:15px;color:var(--mut);min-width:3.6em}
-.h small{color:var(--mut);display:block}
-.tag{font-size:12px;font-weight:600;border-radius:999px;padding:2px 10px;white-space:nowrap}
-.tag.ok{background:var(--acc);color:var(--accInk)}.tag.ko{background:var(--bad);color:#fff}.tag.wait{background:var(--soft)}
-.prob{font-size:13px;color:var(--mut);margin:6px 0 0}
-.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px;align-items:end}
-.form label{display:grid;gap:4px;font-size:13px;color:var(--mut)}
-.form input{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 10px}
-.sm{min-height:40px;font-size:14px}
-.empty{color:var(--mut);padding:12px 0}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:12px}
+.sc .t{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.sc .t b{font:700 22px/1 "Barlow Condensed",sans-serif}
+.sc .t small{color:var(--mut);font-size:12px}
+.road{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;margin:12px 0 8px}
+.rs{border-radius:10px;background:var(--card2);padding:6px 4px;text-align:center;font-size:11px;color:var(--mut);border:1px solid transparent}
+.rs .num{display:block;font-size:17px;color:var(--ink)}
+.rs.ok{background:var(--acc);color:var(--accInk)}.rs.ok .num{color:var(--accInk)}
+.rs.ko{background:var(--bad);color:#fff}.rs.ko .num{color:#fff}
+.rs.cur{border-color:var(--qy)}
+.cash{display:flex;justify-content:space-between;align-items:end;gap:8px}
+.cash .num{font-size:34px;line-height:1}
+.cash small{color:var(--mut);font-size:12px;text-align:right}
+.fl{width:100%;min-height:40px;margin-top:10px;font-size:14px}
+.hist{margin-top:8px;font-size:13px}
+.hist div{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;padding:6px 0;border-top:1px solid var(--line);align-items:center}
+.hist em{font-style:normal;color:var(--mut)}
+.banner{border-radius:12px;padding:10px 12px;margin-top:10px;font-weight:600}
+.banner.ok{background:var(--acc);color:var(--accInk)}.banner.ko{background:var(--bad);color:#fff}
 </style>
-<section class="wrap" id="p-auto" hidden>
+<main class="wrap" id="p-scal" hidden>
+  <h2 class="h">Scalate automatiche <small>50 € · all-in</small></h2>
   <div id="auto"></div>
-  <p class="prob" style="padding-bottom:30px">Le tre scalate vanno avanti da sole: alle 8 scelgono gli step provvisori, qualche ora prima della partita li confermano (o li cambiano), e appena le partite finiscono segnano centrata o sbagliata. Ogni step è all-in, cioè tutta la cassa. Se uno step è sbagliato, la scalata riparte il giorno dopo da 50 €; lo stesso quando riesce. Tu scegli quali seguire: quelle che segui compaiono in cima ai Consigli.</p>
-</section>
-
-<section class="wrap" id="p-mie" hidden>
-  <div class="panel">
-    <h2>Nuova scalata</h2>
-    <div class="form">
-      <label>Nome<input id="n-nome" type="text" maxlength="30" placeholder="Es. Scalata weekend"></label>
-      <label>Cassa iniziale (€)<input id="n-cassa" type="number" min="1" step="1" inputmode="decimal" value="10"></label>
-      <label>Numero di step<input id="n-step" type="number" min="2" max="12" step="1" inputmode="numeric" value="5"></label>
-    </div>
-    <div class="row"><button class="pri" id="n-crea">Crea scalata</button></div>
-  </div>
-  <div id="mie" style="padding-bottom:30px"></div>
-</section>
+</main>
 
 <style>
-.rate{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}
-.rate .kpi{background:var(--card)}
-table.rg{width:100%;border-collapse:collapse;font-size:14px}
-.rg th{text-align:left;font-size:12px;color:var(--mut);font-weight:500;padding:6px 4px;border-bottom:1px solid var(--line)}
-.rg td{padding:8px 4px;border-bottom:1px solid var(--line);vertical-align:top}
-.rg td.n,.rg th.n{text-align:right;white-space:nowrap}.mz{font-size:13px}.mz th,.mz td{padding:6px 3px}.mz tr.mh td{background:var(--soft);font-weight:600}
-@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:2px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mut);font-size:12px}.rg td.n{text-align:start}}
+.form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:end}
+.form label{display:grid;gap:4px;font-size:12px;color:var(--mut)}
+.form input{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:0 8px;width:100%}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.row button{flex:1;min-height:42px;font-size:14px}
+@media(max-width:420px){.form{grid-template-columns:1fr 1fr}.form label:first-child{grid-column:1/-1}}
 </style>
-<section class="wrap" id="p-reg" hidden style="padding-bottom:30px">
-  <div class="rate" id="rate"></div>
-  <div class="panel"><h2>Ogni mese</h2><p class="prob" style="margin:-4px 0 6px">Scalate automatiche: 50 € a ogni partenza, incasso quando riescono. Quelle in corso contano già come spesa.</p>
-    <table class="rg mz"><thead><tr><th>Scalata</th><th class="n">Riuscite</th><th class="n">Spesi</th><th class="n">Vinti</th><th class="n">Saldo</th></tr></thead><tbody id="mesi"></tbody></table>
-  </div>
-  <div class="panel"><h2>Tutte le consigliate</h2>
-    <table class="rg stack"><thead><tr><th>Data</th><th>Giocata</th><th>Quota</th><th>Prob.</th><th>Esito</th></tr></thead><tbody id="reg"></tbody></table>
-  </div>
-  <p class="prob">Dopo 50–100 consigliate questa pagina dirà se le probabilità dell'app sono vere: se la percentuale reale di centrate è vicina a quella stimata, ci si può fidare.</p>
-</section>
+<main class="wrap" id="p-mie" hidden>
+  <h2 class="h">Le mie scalate</h2>
+  <div class="sc"><div class="form">
+    <label>Nome<input id="n-nome" type="text" maxlength="30" placeholder="Es. Weekend"></label>
+    <label>Cassa €<input id="n-cassa" type="number" min="1" step="1" inputmode="decimal" value="10"></label>
+    <label>Step<input id="n-step" type="number" min="2" max="12" step="1" inputmode="numeric" value="5"></label>
+  </div><div class="row"><button class="pri" id="n-crea">Crea scalata</button></div></div>
+  <div id="mie"></div>
+</main>
 
 <style>
-.info{padding-bottom:30px}.info .panel p{margin:0 0 10px}.info ul{margin:0;padding-left:1.2em}
+.kp{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.kp div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:12px;color:var(--mut)}
+.kp .num{display:block;font-size:30px;color:var(--ink);line-height:1.1}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;font-size:11px;color:var(--mut);font-weight:500;padding:8px 6px;border-bottom:1px solid var(--line)}
+td{padding:8px 6px;border-bottom:1px solid var(--line)}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr.mh td{background:var(--card2);font-weight:700}
 </style>
-<section class="wrap info" id="p-info" hidden>
-  <div class="panel">
-    <h2>Quali giocate</h2>
-    <p>L'app consiglia solo quote da <b>1,40 in su</b>. La consigliata del giorno è la più probabile e deve arrivare almeno al 62%; le altre sono le probabili.</p>
-    <p>Se nessuna partita supera la soglia, l'app non dà la consigliata: anche «oggi niente step» è un consiglio.</p>
+<main class="wrap" id="p-reg" hidden>
+  <h2 class="h">Registro</h2>
+  <div class="kp" id="kp"></div>
+  <h2 class="h">Ogni mese <small>50 € a partenza, incasso se riesce</small></h2>
+  <div class="box" style="overflow-x:auto"><table><thead><tr><th>Scalata</th><th class="n">Riuscite</th><th class="n">Spesi</th><th class="n">Vinti</th><th class="n">Saldo</th></tr></thead><tbody id="mesi"></tbody></table></div>
+  <h2 class="h">Tutti gli step</h2>
+  <div class="box" id="all"></div>
+</main>
+
+<style>
+.info p,.info li{color:var(--mut);font-size:14px}.info b{color:var(--ink)}
+</style>
+<main class="wrap info" id="p-info" hidden>
+  <h2 class="h">Come funziona</h2>
+  <div class="sc">
+    <p><b>Tre scalate automatiche</b>, tutte da 50 € e all-in: <b>Prudente</b> (quote 1,40–1,50), <b>Rischiosa</b> (1,50–1,70) e <b>Tris</b> (tre partite, quota minima 3). Un solo step al giorno.</p>
+    <p><b>Ogni giorno</b>: alle 8 arrivano gli step provvisori, qualche ora prima della partita vengono confermati o cambiati, a fine partita segnati centrati o sbagliati. Se una scalata riesce o salta, riparte il giorno dopo da 50 €.</p>
+    <p><b>Mercati</b>: 1X2, doppia chance, GG/NG, over/under, multigol e per l'NBA vincente, handicap e punti. Sempre quote da 1,40 in su.</p>
+    <p><b>Probabilità</b>: 75% dal mercato senza margine e 25% dai modelli statistici. <b>Quota giusta</b> = 1 ÷ probabilità: se Millennium paga meno, la giocata non conviene.</p>
+    <p>Se nessuna giocata è abbastanza sicura, quel giorno la scalata non gioca.</p>
   </div>
-  <div class="panel">
-    <h2>I numeri di ogni giocata</h2>
-    <ul>
-      <li><b>Probabilità</b>: 75% dal mercato (quote senza il margine del bookmaker) e 25% dalle previsioni statistiche di Forebet.</li>
-      <li><b>Quota giusta</b>: 1 ÷ probabilità. Se Millennium paga meno di questa quota la giocata non conviene, anche se è probabile.</li>
-      <li><b>Semaforo</b>: verde sopra il 72%, giallo tra 62% e 72%, rosso sotto il 62%.</li>
-    </ul>
-  </div>
-  <div class="panel">
-    <h2>Le scalate</h2>
-    <p>Ogni step rigioca tutta la cassa e devono riuscire tutti. Le scalate automatiche (prudente, rischiosa e tris) partono da 50 € e vanno sempre all-in: tutta la cassa su ogni step. Con 5 step al 63% la probabilità di chiuderla è circa il 10%. Ogni scalata mostra sempre questo numero.</p>
-  </div>
-</section>
+</main>
+
+<style>
+nav.bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:4px 4px calc(4px + env(safe-area-inset-bottom));z-index:5}
+nav.bar button{border:0;background:none;min-height:54px;display:grid;justify-items:center;align-content:center;gap:2px;font-size:11px;color:var(--mut);padding:0}
+nav.bar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav.bar button[aria-current=page]{color:var(--acc);font-weight:700}
+</style>
+<nav class="bar" aria-label="Sezioni">
+  <button data-go="oggi" aria-current="page"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Oggi</button>
+  <button data-go="cons"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Consigli</button>
+  <button data-go="scal"><svg viewBox="0 0 24 24"><path d="M3 20h5v-5h5v-5h5V5h3"/></svg>Scalate</button>
+  <button data-go="mie"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>Le mie</button>
+  <button data-go="reg"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Registro</button>
+</nav>
 
 <script>
 {
-/* I dati arrivano da data.json, aggiornato ogni ora dall'attività programmata */
-const EMBED={"versione": 1, "aggiornato": "2026-12-10T18:05:00+01:00", "giorno": "2026-12-10", "titolo": "Consigli di giovedì 10 dicembre", "consigli": [{"id": "d1-az", "lega": "Europa League", "fase": "6ª giornata", "data": "Gio 10/12", "ora": "18:45", "casa": "AZ Alkmaar", "osp": "Sturm Graz", "mercato": "Esito finale 1X2", "gioco": "Vince l'AZ Alkmaar", "segno": "1", "q": 1.42, "p": 0.63, "pros": ["AZ in casa, Forebet prevede 3-0", "Mercato senza margine al 66%, Forebet al 54%", "La più probabile della fascia 1,40–1,70"], "stato": "confermato", "giorno": "2026-12-10"}, {"id": "d1-lev", "lega": "Europa League", "fase": "6ª giornata", "data": "Gio 10/12", "ora": "21:00", "casa": "Bayer Leverkusen", "osp": "Besiktas", "mercato": "Esito finale 1X2", "gioco": "Vince il Leverkusen", "segno": "1", "q": 1.45, "p": 0.62, "pros": ["Forebet prevede 3-0 con quasi 3 gol attesi", "Mercato al 65%, Forebet al 55%", "Rischio: il Besiktas segna spesso"], "stato": "confermato", "giorno": "2026-12-10"}, {"id": "d1-nij", "lega": "Europa League", "fase": "6ª giornata", "data": "Gio 10/12", "ora": "18:45", "casa": "Ararat-Armenia", "osp": "Nijmegen", "mercato": "Esito finale 1X2", "gioco": "Vince il Nijmegen", "segno": "2", "q": 1.45, "p": 0.59, "pros": ["Mercato sicuro (65%), Forebet molto meno (41%)", "Partita aperta: più di 3 gol attesi"], "stato": "provvisorio", "giorno": "2026-12-10"}, {"id": "d1-oly", "lega": "Europa League", "fase": "6ª giornata", "data": "Gio 10/12", "ora": "18:45", "casa": "Celje", "osp": "Olympiacos", "mercato": "Esito finale 1X2", "gioco": "Vince l'Olympiacos", "segno": "2", "q": 1.53, "p": 0.58, "pros": ["Favorito in trasferta: mercato al 62%, Forebet al 47%", "Forebet prevede 0-1, vittoria di misura"], "stato": "confermato", "giorno": "2026-12-10"}, {"id": "d1-mil", "lega": "Europa League", "fase": "6ª giornata", "data": "Gio 10/12", "ora": "21:00", "casa": "Milan", "osp": "Sunderland", "mercato": "Esito finale 1X2", "gioco": "Vince il Milan", "segno": "1", "q": 1.75, "p": 0.52, "pros": ["Milan in casa, Forebet prevede 3-1", "Mercato al 54%, Forebet al 48%: quasi una moneta"], "stato": "provvisorio", "giorno": "2026-12-10"}, {"id": "d1-om", "lega": "Europa League", "fase": "6ª giornata", "data": "Gio 10/12", "ora": "18:45", "casa": "Olympique Marseille", "osp": "Celta Vigo", "mercato": "Esito finale 1X2", "gioco": "Vince il Marsiglia", "segno": "1", "q": 2.25, "p": 0.45, "pros": ["Forebet dà il Marsiglia al 56%, più di quanto dice la quota (44%)", "L'unica di oggi che paga più della quota giusta, ma sotto il 50%"], "stato": "provvisorio", "giorno": "2026-12-10"}, {"id": "d1-cpa", "lega": "Europa League", "fase": "6ª giornata", "data": "Gio 10/12", "ora": "18:45", "casa": "Jagiellonia", "osp": "Crystal Palace", "mercato": "Esito finale 1X2", "gioco": "Vince il Crystal Palace", "segno": "2", "q": 1.66, "p": 0.51, "pros": ["Mercato al 57%, ma Forebet dà favorito lo Jagiellonia (2-1)", "Da evitare in scalata"], "stato": "provvisorio", "giorno": "2026-12-10"}], "tris": {"id": "tris", "legs": ["d1-az", "d1-lev", "d1-oly"]}, "scalate": [{"id": "pru", "nome": "Prudente", "desc": "Quote 1,40–1,50 · la più probabile del giorno", "base": 50, "n": 5, "def": 0.64, "cicli": [{"inizio": "2026-12-10", "fine": null, "fine_data": null, "steps": [{"giorno": "2026-12-10", "data": "Gio 10/12", "ora": "18:45", "desc": "AZ Alkmaar – Sturm Graz · vince l'AZ (1)", "q": 1.42, "p": 0.63, "stato": "confermato", "esito": "wait", "risultato": null}]}]}, {"id": "ris", "nome": "Rischiosa", "desc": "Quote 1,50–1,70 · cresce più in fretta", "base": 50, "n": 5, "def": 0.58, "cicli": [{"inizio": "2026-12-10", "fine": null, "fine_data": null, "steps": [{"giorno": "2026-12-10", "data": "Gio 10/12", "ora": "18:45", "desc": "Celje – Olympiacos · vince l'Olympiacos (2)", "q": 1.53, "p": 0.58, "stato": "confermato", "esito": "wait", "risultato": null}]}]}, {"id": "tri", "nome": "Tris", "desc": "Tre partite insieme · quota minima 3", "base": 50, "n": 3, "def": 0.22, "cicli": [{"inizio": "2026-12-10", "fine": null, "fine_data": null, "steps": [{"giorno": "2026-12-10", "data": "Gio 10/12", "ora": "18:45–21:00", "desc": "AZ (1) + Leverkusen (1) + Olympiacos (2)", "q": 3.15, "p": 0.22, "stato": "confermato", "esito": "wait", "risultato": null}]}]}], "registro": [{"giorno": "2026-12-10", "data": "10/12", "desc": "AZ Alkmaar – Sturm Graz · 1", "q": 1.42, "p": 0.63, "esito": "wait", "risultato": null}]};
-let D,C,TRIS,AUTO,REG;
-function load(d){D=d;C=d.consigli||[];TRIS=d.tris&&d.tris.legs&&d.tris.legs.length===3?d.tris:null;REG=d.registro||[];
- AUTO=(d.scalate||[]).map(s=>{const cy=s.cicli[s.cicli.length-1]||{steps:[]};return {id:s.id,nome:s.nome,desc:s.desc,cassa0:s.base,n:s.n,def:s.def,fine:cy.fine,cicli:s.cicli,giorni:cy.steps.map((x,i)=>Object.assign({g:i+1},x))}})}
-load(EMBED);
-const SOGLIA=0.62,QMIN=1.40;
+const EMBED={"versione": 1, "aggiornato": "2026-12-11T08:45:00+01:00", "giorno": "2026-12-11", "titolo": "Consigli di venerdì 11 dicembre", "consigli": [{"id": "d2-sas", "lega": "NBA", "fase": "NBA Cup, finale", "data": "Sab 12/12", "ora": "02:00", "casa": "San Antonio Spurs", "osp": "Boston Celtics", "mercato": "Testa a testa (supplementari inclusi)", "gioco": "Vincono gli Spurs", "segno": "1", "q": 1.68, "p": 0.56, "pros": ["Spurs favoriti: mercato senza margine al 58%", "DRatings dà i Celtics avanti (52%): partita equilibrata", "Da controllare Dylan Harper, uscito in semifinale"], "stato": "provvisorio", "giorno": "2026-12-11"}, {"id": "d2-alm", "lega": "Segunda División", "fase": "18ª giornata", "data": "Ven 11/12", "ora": "20:30", "casa": "Almería", "osp": "Albacete", "mercato": "Esito finale 1X2", "gioco": "Vince l'Almería", "segno": "1", "q": 1.77, "p": 0.55, "pros": ["Mercato senza margine 51–55%", "Modelli statistici al 56–64%, risultato più probabile 1-0", "Quota sopra 1,70: fuori dalle scalate"], "stato": "provvisorio", "giorno": "2026-12-11"}, {"id": "d2-nan", "lega": "Ligue 2", "fase": "15ª giornata", "data": "Ven 11/12", "ora": "20:00", "casa": "Nantes", "osp": "Annecy", "mercato": "Esito finale 1X2", "gioco": "Vince il Nantes", "segno": "1", "q": 1.58, "p": 0.54, "pros": ["Mercato senza margine al 59%", "Modelli molto più prudenti (35–42%), prevedono 1-1", "Sotto la soglia della rischiosa (55%)"], "stato": "provvisorio", "giorno": "2026-12-11"}, {"id": "d2-sev", "lega": "Liga", "fase": "Anticipo del venerdì", "data": "Ven 11/12", "ora": "21:00", "casa": "Elche", "osp": "Sevilla", "mercato": "Esito finale 1X2", "gioco": "Vince il Sevilla", "segno": "2", "q": 2.3, "p": 0.45, "pros": ["Favorito in trasferta: mercato al 43%", "Modello Oddspedia al 50%, risultato più probabile 1-1"], "stato": "provvisorio", "giorno": "2026-12-11"}, {"id": "d2-fro", "lega": "Serie A", "fase": "15ª giornata", "data": "Ven 11/12", "ora": "20:45", "casa": "Udinese", "osp": "Frosinone", "mercato": "Esito finale 1X2", "gioco": "Vince il Frosinone", "segno": "2", "q": 2.15, "p": 0.44, "pros": ["Frosinone favorito in trasferta: mercato al 45%", "Modelli al 42%, risultato più probabile 1-1"], "stato": "provvisorio", "giorno": "2026-12-11"}, {"id": "d2-gui", "lega": "Ligue 2", "fase": "15ª giornata", "data": "Ven 11/12", "ora": "20:00", "casa": "Guingamp", "osp": "Dijon", "mercato": "Esito finale 1X2", "gioco": "Vince il Guingamp", "segno": "1", "q": 2.2, "p": 0.43, "pros": ["Mercato al 44%, modello Oddspedia al 41%", "Partita da tripla: meglio evitarla"], "stato": "provvisorio", "giorno": "2026-12-11"}], "tris": {"id": "tris", "legs": ["d2-sas", "d2-alm", "d2-nan"]}, "scalate": [{"id": "pru", "nome": "Prudente", "desc": "Quote 1,40–1,50 · la più probabile del giorno", "base": 50, "n": 5, "def": 0.64, "cicli": [{"inizio": "2026-12-10", "fine": null, "fine_data": null, "steps": [{"giorno": "2026-12-10", "data": "Gio 10/12", "ora": "18:45", "desc": "AZ Alkmaar – Sturm Graz · vince l'AZ (1)", "q": 1.42, "p": 0.63, "stato": "confermato", "esito": "ok", "risultato": "1-0"}]}]}, {"id": "ris", "nome": "Rischiosa", "desc": "Quote 1,50–1,70 · cresce più in fretta", "base": 50, "n": 5, "def": 0.58, "cicli": [{"inizio": "2026-12-10", "fine": "sbagliata", "fine_data": "2026-12-10", "steps": [{"giorno": "2026-12-10", "data": "Gio 10/12", "ora": "18:45", "desc": "Celje – Olympiacos · vince l'Olympiacos (2)", "q": 1.53, "p": 0.58, "stato": "confermato", "esito": "ko", "risultato": "1-1"}]}, {"inizio": "2026-12-11", "fine": null, "fine_data": null, "steps": [{"giorno": "2026-12-11", "data": "Sab 12/12", "ora": "02:00", "desc": "Spurs – Celtics (NBA Cup, finale) · vincono gli Spurs (1)", "q": 1.68, "p": 0.56, "stato": "provvisorio", "esito": "wait", "risultato": null}]}]}, {"id": "tri", "nome": "Tris", "desc": "Tre partite insieme · quota minima 3", "base": 50, "n": 3, "def": 0.22, "cicli": [{"inizio": "2026-12-10", "fine": "sbagliata", "fine_data": "2026-12-10", "steps": [{"giorno": "2026-12-10", "data": "Gio 10/12", "ora": "18:45–21:00", "desc": "AZ (1) + Leverkusen (1) + Olympiacos (2)", "q": 3.15, "p": 0.22, "stato": "confermato", "esito": "ko", "risultato": "Celje-Olympiacos 1-1"}]}, {"inizio": "2026-12-11", "fine": null, "fine_data": null, "steps": [{"giorno": "2026-12-11", "data": "Ven 11/12", "ora": "20:00–02:00", "desc": "Spurs (1) + Almería (1) + Nantes (1)", "q": 4.7, "p": 0.17, "stato": "provvisorio", "esito": "wait", "risultato": null}]}]}], "registro": [{"giorno": "2026-12-10", "data": "10/12", "desc": "AZ Alkmaar – Sturm Graz · 1", "q": 1.42, "p": 0.63, "esito": "ok", "risultato": "1-0"}]};
 const $=id=>document.getElementById(id);
-const f2=n=>n.toFixed(2).replace(".",",");
+const f2=n=>Number(n).toFixed(2).replace(".",",");
 const pc=n=>Math.round(n*100)+"%";
 const eur=n=>n.toLocaleString("it-IT",{style:"currency",currency:"EUR"});
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let st={segui:{},over:{},tab:"sel",mie:[],dest:0};
-try{const v=JSON.parse(localStorage.getItem("scalata-v1")||"null");if(v){st=Object.assign(st,v);if(v.sc&&!(v.mie&&v.mie.length))st.mie=[{nome:"Scalata 1",cassa0:v.sc.cassa0,n:v.sc.n,h:v.sc.h}];delete st.sc;delete st.lega;delete st.tipo;if(!["sel","auto","mie","reg","info"].includes(st.tab))st.tab="sel"}}catch(e){}
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const sg=v=>`<span class="${v>=0?"pos":"neg"}">${v>=0?"+":""}${eur(v)}</span>`;
+const PAGES=["oggi","cons","scal","mie","reg","info"];
+let D,st={segui:{},over:{},pg:"oggi",mie:[],dest:0,fm:"Tutti"};
+try{const v=JSON.parse(localStorage.getItem("scalata-v1")||"null");if(v){st.segui=v.segui||{};st.over=v.over||{};st.mie=v.mie||[];st.dest=v.dest||0;st.fm=v.fm||"Tutti";st.pg=PAGES.includes(v.pg)?v.pg:"oggi"}}catch(e){}
 const save=()=>{try{localStorage.setItem("scalata-v1",JSON.stringify(st))}catch(e){}};
-const quota=c=>st.over[c.id]||c.q;
-const stb=c=>c.stato==="confermato"?`<span class="tag ok">Confermato</span>`:`<span class="tag wait">Provvisorio · si conferma prima della partita</span>`;
-const sem=p=>p>=0.72?`<span class="sem g"><i></i>Alta</span>`:p>=0.62?`<span class="sem y"><i></i>Media</span>`:`<span class="sem r"><i></i>Bassa</span>`;
-const verdict=c=>{const q=quota(c),g=1/c.p;return q>=g?`<span class="verd ok">Conviene: paga più della quota giusta</span>`:`<span class="verd no">Paga meno della quota giusta (${f2(g)})</span>`};
-const check=c=>`<div class="check"><label for="q-${c.id}">Quota su Millennium</label><input id="q-${c.id}" data-q="${c.id}" type="number" step="0.01" min="1.01" inputmode="decimal" value="${quota(c).toFixed(2)}"><span id="v-${c.id}">${verdict(c)}</span></div>`;
+const todayISO=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const addDays=(iso,n)=>{const[y,m,d]=iso.split("-").map(Number);const t=new Date(y,m-1,d+n);return t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0")};
+/* Da una giocata (consiglio o step) ricava partita, segno corto e mercato */
+function parse(x){
+  if(x.casa)return{lega:x.lega,ora:x.ora,data:x.data,partita:x.casa+" – "+x.osp,pick:x.pick||x.segno||x.gioco,mk:x.pick?x.gioco:(x.mercato||"").replace(/ \(.*\)/,""),q:x.q,p:x.p};
+  const d=String(x.desc||"");const parts=d.split(" · ");const m=d.match(/\(([^)]+)\)\s*$/);
+  return{lega:x.lega||"",ora:x.ora,data:x.data,partita:x.partita||(parts.length>1?parts[0]:d),pick:x.pick||(m&&parts.length>1?m[1]:""),mk:x.mercato||(parts[1]||"").replace(/\s*\([^)]*\)\s*$/,""),q:x.q,p:x.p};
+}
+const mtype=c=>{const s=((c.mercato||"")+" "+(c.pick||"")+" "+(c.gioco||"")).toLowerCase();if(c.lega==="NBA")return"NBA";if(/gg|ng|entrambe/.test(s))return"GG/NG";if(/over|under|multigol/.test(s))return"Gol";if(/1x|x2|12|doppia/.test(s))return"Doppia chance";return"1X2"};
+const stTag=x=>x.esito==="ok"?`<span class="st ok">Centrata</span>`:x.esito==="ko"?`<span class="st ko">Sbagliata</span>`:x.stato==="confermato"?`<span class="st conf">Confermata</span>`:`<span class="st wait">Provvisoria</span>`;
 
-function hero(c){
-  return `<article class="hero">
-   <div class="meta"><span class="lega">${esc(c.lega)}</span><span>${esc(c.fase)}</span><span>· ${esc(c.data)} ore ${esc(c.ora)}</span></div><div>${stb(c)}</div>
-   <div class="teams">${esc(c.casa)} – ${esc(c.osp)}</div>
-   <div class="play"><div class="k">Cosa giocare</div><div class="v">${esc(c.gioco)} · segno ${esc(c.segno)}</div><div class="mk">Mercato: ${esc(c.mercato)}</div></div>
-   <div class="kpis">
-    <div class="kpi"><div class="k">Quota</div><div class="v num" style="color:var(--acc)">${f2(quota(c))}</div></div>
-    <div class="kpi"><div class="k">Probabilità</div><div class="v num">${pc(c.p)}</div></div>
-    <div class="kpi"><div class="k">Quota giusta</div><div class="v num">${f2(1/c.p)}</div></div>
-   </div>
-   <div class="meta">Affidabilità ${sem(c.p)}</div>
-   <ul class="pros">${c.pros.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
-   ${check(c)}
-   <button class="pri use" data-use="${c.id}">Usa nella scalata</button>
-  </article>`;
+function cycles(s){return s.cicli||[]}
+function cur(s){const c=cycles(s);return c[c.length-1]||{steps:[]}}
+function cashOf(s,cy){let c=s.base;for(const x of cy.steps){if(x.esito==="ok")c*=x.q;if(x.esito==="ko")return 0}return c}
+
+function renderTop(){
+  const t=new Date(D.aggiornato);$("upd").textContent=(D.titolo||"")+(isNaN(t)?"":" · agg. "+t.toLocaleTimeString("it-IT",{hour:"2-digit",minute:"2-digit"}));
 }
-function item(c){
-  return `<article class="it">
-   <div class="top"><div class="meta"><span class="lega">${esc(c.lega)}</span><span>${esc(c.data)} · ${esc(c.ora)}</span></div>${sem(c.p)}</div>
-   <div class="row2"><div><div class="teams">${esc(c.casa)} – ${esc(c.osp)}</div><div class="gp">Gioca: <b>${esc(c.gioco)}</b> (${esc(c.segno)})</div></div>
-   <div><div class="q num">${f2(quota(c))}</div><div class="qs">${pc(c.p)} · giusta ${f2(1/c.p)}</div></div></div>
-   <details><summary>Motivi e quota Millennium</summary><div class="det">
-    <div class="meta">Mercato: ${esc(c.mercato)} · ${esc(c.fase)}</div><div>${stb(c)}</div>
-    <ul class="pros">${c.pros.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${check(c)}
-    <button class="use" data-use="${c.id}">Usa nella scalata</button>
-   </div></details>
-  </article>`;
-}
-function renderSel(){
-  const F=AUTO.filter(a=>st.segui[a.id]);
-  $("oggi").innerHTML=F.length?`<div class="lbl">Oggi nelle scalate che segui</div><div class="list">${F.map(a=>{let cassa=a.cassa0;a.giorni.forEach(d=>{if(d.esito==="ok")cassa*=d.q});const d=a.giorni[a.giorni.length-1];const lost=a.giorni.some(x=>x.esito==="ko");return `<article class="it"><div class="top"><b>${esc(a.nome)}</b><span class="tag ${d?d.esito:"wait"}">${!d?"Nessuno step":d.esito==="ok"?"Centrata":d.esito==="ko"?"Sbagliata":(d.stato==="provvisorio"?"Provvisorio":"Confermato")+" · giorno "+d.g}</span></div><div class="row2"><div class="gp">${d?esc(d.desc):"Oggi nessuno step"}</div><div><div class="q num">${d?f2(d.q):"—"}</div><div class="qs">all-in ${eur(lost?0:cassa)}</div></div></div></article>`}).join("")}</div>`:"";
-  $("addto").innerHTML=st.mie.length?st.mie.map((m,i)=>`<option value="${i}" ${i==st.dest?"selected":""}>${esc(m.nome)}</option>`).join(""):`<option value="0">Nuova «Scalata 1»</option>`;
-  const L=C.filter(c=>c.q>=QMIN).sort((a,b)=>b.p-a.p),soglia=SOGLIA;
-  $("soglia").textContent="soglia "+pc(soglia)+" · quota min 1,40";
-  const top=L[0]&&L[0].p>=soglia?L[0]:null;
-  $("hero").innerHTML=top?hero(top):`<div class="none"><b>Oggi nessuna consigliata</b>Nessuna partita arriva al ${pc(soglia)}. La migliore è ${L[0]?esc(L[0].gioco)+" al "+pc(L[0].p):"—"}: oggi meglio non giocare lo step.</div>`;
-  const rest=L.filter(c=>c!==top);
-  $("prob").innerHTML=rest.length?rest.map(item).join(""):`<p class="empty">Nessun'altra giocata da 1,40 in su oggi.</p>`;
-  if(!TRIS){$("tris").innerHTML="";}else{
-    const legs=TRIS.legs.map(id=>C.find(c=>c.id===id)),q=legs.reduce((a,c)=>a*quota(c),1),p=legs.reduce((a,c)=>a*c.p,1);
-    $("tris").innerHTML=`<div class="lbl">Tris del giorno <small>quota minima 3</small></div><article class="it"><div class="row2"><div>${legs.map(c=>`<div class="gp"><span class="lega">${esc(c.lega)}</span> ${esc(c.casa)} – ${esc(c.osp)}: <b>${esc(c.segno)}</b></div>`).join("")}</div><div><div class="q num">${f2(q)}</div><div class="qs">${pc(p)} ${sem(p)}</div></div></div><p class="prob">Devono riuscire tutte e tre: la probabilità scende molto. Non adatto come step di scalata.</p><button class="use" data-use="${TRIS.id}">Usa nella scalata</button></article>`;
-  }
-}
-function ladder(sc,steps){
-  let cassa=sc.cassa0,done=0,lost=false;
-  steps.forEach(h=>{if(h.esito==="ok"){cassa*=h.q;done++}if(h.esito==="ko")lost=true});
-  const cur=steps.length,last=steps[cur-1],wait=last&&last.esito==="wait";
-  const def=sc.def||0.63;
-  let pr=1;for(let i=0;i<sc.n;i++){const h=steps[i];pr*=h?(h.esito==="ok"?1:h.esito==="ko"?0:h.p):def}
-  const sub=lost?`Sbagliata allo step ${cur}`:done===sc.n?"Scalata riuscita":`Step ${done} di ${sc.n} · partita da ${eur(sc.cassa0)}`;
-  const bars=Array.from({length:sc.n},(_,i)=>{const h=steps[i];const c=h?(h.esito==="ok"?"ok":h.esito==="ko"?"ko":"cur"):"";return `<div class="st ${c}" style="height:${Math.round(25+i*(75/(sc.n-1||1)))}%"><span class="num">${i+1}</span></div>`}).join("");
-  let bank=sc.cassa0;const hist=steps.map((h,i)=>{const punt=bank,vin=bank*h.q;if(h.esito==="ok")bank=vin;return `<div class="h"><span class="n num">${esc(h.lab||"Step "+(i+1))}</span><div>${esc(h.desc)}<small>Quota ${f2(h.q)} · prob. ${pc(h.p)} · all-in ${eur(punt)} → ${h.esito==="ko"?"persi":eur(vin)}${h.risultato?" · finale "+esc(h.risultato):""}</small></div><span class="tag ${h.esito}">${h.esito==="ok"?"Centrata":h.esito==="ko"?"Sbagliata":h.stato==="provvisorio"?"Provvisorio":h.stato==="confermato"?"Confermato":"In attesa"}</span></div>`}).join("");
-  return {html:`<div class="ladder"><div><div class="k">Cassa</div><div class="big num">${eur(lost?0:cassa)}</div><div class="k">${sub}</div></div><div class="steps">${bars}</div></div>
-   ${lost||done===sc.n?"":`<p class="prob">Probabilità di chiudere tutta la scalata: <b>${pc(pr)}</b>${steps.length<sc.n?` (step futuri calcolati al ${pc(def)})`:""}</p>`}
-   ${hist||`<p class="empty">Ancora nessuno step: parte con la prima consigliata.</p>`}`,cassa,wait,lost,done};
-}
-function renderAuto(){
-  $("auto").innerHTML=AUTO.map(a=>{const on=!!st.segui[a.id];const r=ladder(a,a.giorni.map(d=>Object.assign({lab:"Giorno "+d.g},d)));return `<div class="panel"><h2><span>${esc(a.nome)}</span><span class="num" style="font-size:16px;color:var(--mut)">base ${eur(a.cassa0)} · ${a.n} step · all-in</span></h2><p class="prob" style="margin:-4px 0 8px">${esc(a.desc)} · ${(()=>{const ok=a.cicli.filter(c=>c.fine==="riuscita").length,ko=a.cicli.filter(c=>c.fine==="sbagliata").length;return `${ok} riuscite, ${ko} sbagliate`})()}</p>${a.fine==="riuscita"?`<p class="none" style="padding:10px;margin:0 0 8px"><b>Scalata riuscita!</b>Domani si riparte da ${eur(a.cassa0)}.</p>`:a.fine==="sbagliata"?`<p class="none" style="padding:10px;margin:0 0 8px"><b>Scalata sbagliata</b>Riproviamo domani da ${eur(a.cassa0)}.</p>`:""}<button class="sm ${on?"pri":""}" data-segui="${a.id}" style="width:100%;margin-bottom:8px">${on?"✓ La segui · tocca per non seguirla":"Segui questa scalata"}</button>${r.html}</div>`}).join("");
-}
-function renderMie(){
-  $("mie").innerHTML=st.mie.length?st.mie.map((m,i)=>{
-    const r=ladder(m,m.h);const last=m.h[m.h.length-1];
-    const act=r.lost||r.done===m.n?`<div class="row"><button class="sm pri" data-again="${i}">Ricomincia</button><button class="sm" data-del="${i}">Elimina</button></div>`
-     :r.wait?`<p class="prob">Se lo step ${m.h.length} è centrato la cassa diventa <b>${eur(r.cassa*last.q)}</b>.</p><div class="row"><button class="sm pri" data-esito="ok" data-i="${i}">Centrata</button><button class="sm" data-esito="ko" data-i="${i}">Sbagliata</button><button class="sm" data-esito="undo" data-i="${i}">Annulla step</button></div>`
-     :`<p class="prob">Step ${m.h.length+1}: scegli un consiglio e tocca «Usa nella scalata».</p><div class="row"><button class="sm" data-del="${i}">Elimina</button></div>`;
-    return `<div class="panel"><h2><span>${esc(m.nome)}</span><span class="num" style="font-size:16px;color:var(--mut)">${m.n} step</span></h2>${r.html.replace('Ancora nessuno step: parte con la prima consigliata.','Ancora nessuno step.')}${act}</div>`;
-  }).join(""):`<p class="empty">Non hai ancora scalate. Creane una qui sopra, oppure tocca «Usa nella scalata» su un consiglio.</p>`;
+function monthRows(){
+  const rows={};
+  (D.scalate||[]).forEach(s=>cycles(s).forEach(cy=>{
+    const a=cy.inizio.slice(0,7),k=a+"|"+s.nome;rows[k]=rows[k]||{m:a,n:s.nome,part:0,ok:0,spesi:0,vinti:0};rows[k].part++;rows[k].spesi+=s.base;
+    if(cy.fine==="riuscita"){const b=(cy.fine_data||cy.inizio).slice(0,7),k2=b+"|"+s.nome;rows[k2]=rows[k2]||{m:b,n:s.nome,part:0,ok:0,spesi:0,vinti:0};rows[k2].ok++;rows[k2].vinti+=cy.steps.reduce((x,y)=>x*y.q,s.base)}
+  }));return Object.values(rows);
 }
 const MESI=["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
-function mese(iso){const[y,m]=iso.split("-");return MESI[+m-1]+" "+y}
-function renderMesi(){
-  const rows={};
-  (D.scalate||[]).forEach(s=>s.cicli.forEach(cy=>{
-    const k1=cy.inizio.slice(0,7)+"|"+s.nome;rows[k1]=rows[k1]||{m:cy.inizio.slice(0,7),n:s.nome,part:0,ok:0,spesi:0,vinti:0};
-    rows[k1].part++;rows[k1].spesi+=s.base;
-    if(cy.fine==="riuscita"){const d=(cy.fine_data||cy.inizio).slice(0,7),k2=d+"|"+s.nome;rows[k2]=rows[k2]||{m:d,n:s.nome,part:0,ok:0,spesi:0,vinti:0};rows[k2].ok++;rows[k2].vinti+=cy.steps.reduce((a,x)=>a*x.q,s.base)}
-  }));
-  const L=Object.values(rows).sort((a,b)=>b.m.localeCompare(a.m)||a.n.localeCompare(b.n));
-  const tot={};L.forEach(r=>{tot[r.m]=tot[r.m]||{spesi:0,vinti:0};tot[r.m].spesi+=r.spesi;tot[r.m].vinti+=r.vinti});
-  const sg=v=>`<span style="color:${v>=0?"var(--acc)":"var(--bad)"}">${v>=0?"+":""}${eur(v)}</span>`;
-  const ms=[...new Set(L.map(r=>r.m))];
-  $("mesi").innerHTML=ms.length?ms.map(m=>{const t=tot[m];return `<tr class="mh"><td colspan="4">${mese(m)}</td><td class="n num">${sg(t.vinti-t.spesi)}</td></tr>`+L.filter(r=>r.m===m).map(r=>`<tr><td>${esc(r.n)}</td><td class="n num">${r.ok} su ${r.part}</td><td class="n num">${eur(r.spesi)}</td><td class="n num">${eur(r.vinti)}</td><td class="n num">${sg(r.vinti-r.spesi)}</td></tr>`).join("")}).join(""):`<tr><td colspan="5">Ancora nessuna scalata.</td></tr>`;
+const mese=m=>{const[y,n]=m.split("-");return MESI[+n-1]+" "+y};
+
+function renderOggi(){
+  const m=todayISO().slice(0,7),R=monthRows().filter(r=>r.m===m);
+  const sp=R.reduce((a,r)=>a+r.spesi,0),vi=R.reduce((a,r)=>a+r.vinti,0);
+  const inGioco=(D.scalate||[]).reduce((a,s)=>{const cy=cur(s);return a+(cy.fine?0:cashOf(s,cy))},0);
+  $("bal").innerHTML=`<div class="k">Saldo di ${mese(m).split(" ")[0]}</div><div class="big num">${sg(vi-sp)}</div>
+   <div class="sub"><span>Spesi <b>${eur(sp)}</b></span><span>Vinti <b>${eur(vi)}</b></span><span>In gioco <b>${eur(inGioco)}</b></span></div><div class="sub" style="margin-top:2px">Ogni partenza conta 50 € spesi; le scalate ancora aperte sono «in gioco».</div>
+   <div class="minis">${(D.scalate||[]).map(s=>{const r=R.find(x=>x.n===s.nome)||{spesi:0,vinti:0,ok:0,part:0};return `<div class="mini">${esc(s.nome)}<span class="num">${sg(r.vinti-r.spesi)}</span>${r.ok} riuscite su ${r.part}</div>`}).join("")}</div>`;
+  const today=todayISO();
+  const list=(D.scalate||[]).slice().sort((a,b)=>(st.segui[b.id]?1:0)-(st.segui[a.id]?1:0));
+  $("today").innerHTML=list.map(s=>{
+    const cy=cur(s),steps=cy.steps,x=steps[steps.length-1],cash=cashOf(s,{steps:steps.filter(y=>y!==x)});
+    const dots=Array.from({length:s.n},(_,i)=>{const y=steps[i];return `<i class="${y?(y.esito==="ok"?"ok":y.esito==="ko"?"ko":"cur"):""}"></i>`}).join("");
+    const head=`<div class="hd"><b>${st.segui[s.id]?"★ ":""}${esc(s.nome)}</b><span class="dots" aria-label="step">${dots}</span></div>`;
+    if(!x||x.giorno!==today&&x.esito!=="wait"){
+      const msg=cy.fine==="riuscita"?"Scalata riuscita! Domani riparte da 50 €.":cy.fine==="sbagliata"?"Scalata sbagliata. Domani riparte da 50 €.":"Oggi nessuna giocata abbastanza sicura: la scalata resta ferma.";
+      return `<div class="slip">${head}<div class="none">${msg}</div></div>`;
+    }
+    const g=parse(x);
+    return `<div class="slip">${head}<div class="bd"><div><div class="lg">${esc([g.lega,g.data,g.ora].filter(Boolean).join(" · "))}</div><div class="mt">${esc(g.partita)}</div><div class="pk">${g.pick?`<span class="pill">${esc(g.pick)}</span>`:""}<span class="mk">${esc(g.mk)}</span></div></div><div class="qc">${f2(g.q)}<small>${pc(g.p)}</small></div></div>
+     <div class="ft"><span>Step ${steps.length} di ${s.n} · punti <b>${eur(cash)}</b> → <b>${eur(cash*x.q)}</b></span>${stTag(x)}</div></div>`;
+  }).join("");
+  const ieri=addDays(today,-1),Y=[];
+  (D.scalate||[]).forEach(s=>cycles(s).forEach(cy=>cy.steps.forEach(x=>{if(x.giorno===ieri&&x.esito!=="wait")Y.push([s,x])})));
+  $("ieri").innerHTML=Y.length?Y.map(([s,x])=>{const g=parse(x);return `<div class="res"><span class="ic ${x.esito}">${x.esito==="ok"?"✓":"✗"}</span><div><div class="mt" style="font-size:14px">${esc(g.partita)}</div><div class="lg">${esc(s.nome)} · ${esc(g.pick||g.mk)} a ${f2(x.q)}</div></div><b class="num" style="font-size:18px">${esc(x.risultato||"")}</b></div>`}).join(""):`<div class="none">Nessun esito ieri.</div>`;
 }
-function renderReg(){renderMesi();
-  const fatte=REG.filter(r=>r.esito!=="wait");
-  const rate=()=>{const f=fatte;if(!f.length)return["—","nessun esito ancora"];const ok=f.filter(r=>r.esito==="ok").length;const att=f.reduce((a,r)=>a+r.p,0)/f.length;return[pc(ok/f.length),`${ok} su ${f.length} · attesa ${pc(att)}`]};
-  const[v,k]=rate();const ok=fatte.filter(r=>r.esito==="ok").length;$("rate").innerHTML=`<div class="kpi"><div class="k">Consigliate centrate</div><div class="v num">${v}</div><div class="k">${k}</div></div><div class="kpi"><div class="k">Consigliate giocate</div><div class="v num">${REG.length}</div><div class="k">${REG.length-fatte.length} in attesa</div></div>`;
-  $("reg").innerHTML=REG.slice().reverse().map(r=>`<tr><td data-l="Data">${esc(r.data)}</td><td data-l="Giocata">${esc(r.desc)}</td><td class="n num" data-l="Quota">${f2(r.q)}</td><td class="n num" data-l="Prob.">${pc(r.p)}</td><td data-l="Esito"><span class="tag ${r.esito}">${r.esito==="ok"?"Centrata":r.esito==="ko"?"Sbagliata":"In attesa"}</span></td></tr>`).join("");
+
+function verdict(c){const q=st.over[c.id]||c.q,g=1/c.p;return q>=g?`<span class="v ok">Conviene</span>`:`<span class="v no">Non conviene: serve almeno ${f2(g)}</span>`}
+function slipC(c,best){
+  const g=parse(c);
+  return `<div class="slip ${best?"best":""}">${best?`<div class="hd"><b>La più sicura di oggi</b>${stTag(c)}</div>`:""}
+   <div class="bd"><div><div class="lg">${esc([c.lega,c.data,c.ora].filter(Boolean).join(" · "))}</div><div class="mt">${esc(g.partita)}</div><div class="pk"><span class="pill">${esc(g.pick)}</span><span class="mk">${esc(g.mk)}</span></div></div>
+   <div style="display:grid;gap:6px;justify-items:end"><div class="qc">${f2(st.over[c.id]||c.q)}</div><div class="ring" style="--p:${Math.round(c.p*100)}"><span>${pc(c.p)}</span></div></div></div>
+   <details><summary>Perché e quota Millennium ›</summary><div class="more">
+    ${best?"":`<div>${stTag(c)}</div>`}
+    <ul>${(c.pros||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
+    <div class="ck"><label for="q-${c.id}">Quota Millennium</label><input id="q-${c.id}" data-q="${c.id}" type="number" step="0.01" min="1.01" inputmode="decimal" value="${(st.over[c.id]||c.q).toFixed(2)}"><span id="v-${c.id}">${verdict(c)}</span></div>
+    <button data-use="${c.id}">Usa nella mia scalata</button>
+   </div></details></div>`;
 }
-function all(){const hd=$("h-date");if(hd&&D.titolo){const t=new Date(D.aggiornato);hd.textContent=D.titolo+" · aggiornato "+(isNaN(t)?"":t.toLocaleString("it-IT",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}))+" · solo quote da 1,40 in su"}renderSel();renderAuto();renderMie();renderReg()}
-function tab(t){st.tab=t;["sel","auto","mie","reg","info"].forEach(x=>{$("p-"+x).hidden=x!==t;$("t-"+x).setAttribute("aria-selected",x===t)});save()}
+function renderCons(){
+  const C=(D.consigli||[]).filter(c=>c.q>=1.4).sort((a,b)=>b.p-a.p);
+  const types=["Tutti",...new Set(C.map(mtype))];if(!types.includes(st.fm))st.fm="Tutti";
+  $("fm").innerHTML=types.map(t=>`<button class="chip" data-fm="${esc(t)}" aria-pressed="${st.fm===t}">${esc(t)}</button>`).join("");
+  const L=C.filter(c=>st.fm==="Tutti"||mtype(c)===st.fm);
+  $("cons").innerHTML=L.length?L.map((c,i)=>slipC(c,i===0&&st.fm==="Tutti"&&c.p>=0.62)).join(""):`<div class="box none">Nessun consiglio oggi.</div>`;
+  const T=D.tris&&D.tris.legs?D.tris.legs.map(id=>(D.consigli||[]).find(c=>c.id===id)).filter(Boolean):[];
+  $("tris").innerHTML=T.length===3?(()=>{const q=T.reduce((a,c)=>a*c.q,1),p=T.reduce((a,c)=>a*c.p,1);return `<h2 class="h">Tris del giorno <small>tutte e tre devono riuscire</small></h2><div class="slip"><div class="bd"><div>${T.map(c=>{const g=parse(c);return `<div style="display:flex;gap:8px;align-items:center;margin:3px 0"><span class="pill" style="font-size:15px;padding:4px 8px">${esc(g.pick)}</span><span class="mt" style="font-size:14px">${esc(g.partita)}</span></div>`}).join("")}</div><div class="qc">${f2(q)}<small>${pc(p)}</small></div></div><div class="ft"><span class="mk">Probabilità bassa: meglio come giocata a parte.</span><button data-use="tris" style="min-height:36px;font-size:13px">Usa</button></div></div>`})():"";
+  $("addto").innerHTML=st.mie.length?st.mie.map((m,i)=>`<option value="${i}" ${i==st.dest?"selected":""}>${esc(m.nome)}</option>`).join(""):`<option value="0">Nuova «Scalata 1»</option>`;
+}
+
+function renderScal(){
+  $("auto").innerHTML=(D.scalate||[]).map(s=>{
+    const cy=cur(s),steps=cy.steps,on=!!st.segui[s.id];
+    const ok=cycles(s).filter(c=>c.fine==="riuscita").length,ko=cycles(s).filter(c=>c.fine==="sbagliata").length;
+    let cash=s.base;const road=Array.from({length:s.n},(_,i)=>{const y=steps[i];const cls=y?(y.esito==="ok"?"ok":y.esito==="ko"?"ko":"cur"):"";const v=y?(y.esito==="ko"?"✗":f2(y.q)):"–";return `<div class="rs ${cls}">Step ${i+1}<span class="num">${v}</span></div>`}).join("");
+    const live=cashOf(s,cy),last=steps[steps.length-1],pot=last&&last.esito==="wait"?live*last.q:null;
+    return `<div class="sc"><div class="t"><div><b>${esc(s.nome)}</b><br><small>${esc(s.desc)}</small></div><small>${ok} ✓ · ${ko} ✗</small></div>
+     <div class="road" style="grid-template-columns:repeat(${s.n},minmax(0,1fr))">${road}</div>
+     <div class="cash"><div><small style="text-align:left;display:block">Cassa ora</small><span class="num">${eur(cy.fine==="sbagliata"?0:live)}</span></div><small>${pot?`Se centra lo step: <b>${eur(pot)}</b>`:cy.fine?"Riparte domani da 50 €":"In attesa del prossimo step"}</small></div>
+     ${cy.fine?`<div class="banner ${cy.fine==="riuscita"?"ok":"ko"}">${cy.fine==="riuscita"?"Scalata riuscita! Incasso "+eur(live):"Scalata sbagliata: riproviamo domani"}</div>`:""}
+     <div class="hist">${steps.map((y,i)=>{const g=parse(y);return `<div><em>${i+1}</em><span>${esc(g.partita)} · <b>${esc(g.pick)}</b></span>${stTag(y)}</div>`}).join("")}</div>
+     <button class="fl ${on?"pri":""}" data-segui="${s.id}">${on?"★ La segui":"Segui questa scalata"}</button></div>`;
+  }).join("");
+}
+
+function renderMie(){
+  $("mie").innerHTML=st.mie.length?st.mie.map((m,i)=>{
+    let cash=m.cassa0,lost=false,done=0;m.h.forEach(h=>{if(h.esito==="ok"){cash*=h.q;done++}if(h.esito==="ko")lost=true});
+    const last=m.h[m.h.length-1],wait=last&&last.esito==="wait";
+    const road=Array.from({length:m.n},(_,j)=>{const y=m.h[j];const cls=y?(y.esito==="ok"?"ok":y.esito==="ko"?"ko":"cur"):"";return `<div class="rs ${cls}">Step ${j+1}<span class="num">${y?(y.esito==="ko"?"✗":f2(y.q)):"–"}</span></div>`}).join("");
+    const act=lost||done===m.n?`<div class="banner ${lost?"ko":"ok"}">${lost?"Sbagliata":"Riuscita! "+eur(cash)}</div><div class="row"><button class="pri" data-again="${i}">Ricomincia</button><button data-del="${i}">Elimina</button></div>`
+      :wait?`<div class="row"><button class="pri" data-esito="ok" data-i="${i}">Centrata</button><button data-esito="ko" data-i="${i}">Sbagliata</button><button data-esito="undo" data-i="${i}">Annulla</button></div>`
+      :`<p class="mk">Prossimo step: scegli un consiglio e tocca «Usa».</p><div class="row"><button data-del="${i}">Elimina</button></div>`;
+    return `<div class="sc"><div class="t"><b>${esc(m.nome)}</b><small>${m.n} step · all-in</small></div><div class="road" style="grid-template-columns:repeat(${m.n},minmax(0,1fr))">${road}</div>
+     <div class="cash"><div><small style="text-align:left;display:block">Cassa</small><span class="num">${eur(lost?0:cash)}</span></div><small>${wait?"Se centra: <b>"+eur(cash*last.q)+"</b>":""}</small></div>
+     <div class="hist">${m.h.map((y,j)=>`<div><em>${j+1}</em><span>${esc(y.desc)}</span>${stTag(y)}</div>`).join("")}</div>${act}</div>`;
+  }).join(""):`<div class="box none">Nessuna scalata tua. Creane una qui sopra.</div>`;
+}
+
+function renderReg(){
+  const all=[];(D.scalate||[]).forEach(s=>cycles(s).forEach(cy=>cy.steps.forEach(x=>all.push([s,x]))));
+  const done=all.filter(([,x])=>x.esito!=="wait"),ok=done.filter(([,x])=>x.esito==="ok").length;
+  const att=done.length?done.reduce((a,[,x])=>a+x.p,0)/done.length:0;
+  $("kp").innerHTML=`<div>Step centrati<span class="num">${done.length?pc(ok/done.length):"—"}</span>${ok} su ${done.length}${done.length?" · attesi "+pc(att):""}</div><div>Saldo totale<span class="num">${sg(monthRows().reduce((a,r)=>a+r.vinti-r.spesi,0))}</span>da quando è partita</div>`;
+  const R=monthRows(),ms=[...new Set(R.map(r=>r.m))].sort().reverse();
+  $("mesi").innerHTML=ms.length?ms.map(m=>{const L=R.filter(r=>r.m===m),s=L.reduce((a,r)=>a+r.vinti-r.spesi,0);return `<tr class="mh"><td colspan="4">${mese(m)}</td><td class="n num">${sg(s)}</td></tr>`+L.map(r=>`<tr><td>${esc(r.n)}</td><td class="n num">${r.ok} su ${r.part}</td><td class="n num">${eur(r.spesi)}</td><td class="n num">${eur(r.vinti)}</td><td class="n num">${sg(r.vinti-r.spesi)}</td></tr>`).join("")}).join(""):`<tr><td colspan="5">Ancora niente.</td></tr>`;
+  $("all").innerHTML=all.length?all.slice().reverse().map(([s,x])=>{const g=parse(x);return `<div class="res">${x.esito==="wait"?`<span class="ic" style="border:1px solid var(--line)">·</span>`:`<span class="ic ${x.esito}">${x.esito==="ok"?"✓":"✗"}</span>`}<div><div class="mt" style="font-size:14px">${esc(g.partita)}</div><div class="lg">${esc(s.nome)} · ${esc(x.data||x.giorno)} · ${esc(g.pick)} a ${f2(x.q)}</div></div><b class="num" style="font-size:16px">${esc(x.risultato||"")}</b></div>`}).join(""):`<div class="none">Ancora niente.</div>`;
+}
+
+function all(){renderTop();renderOggi();renderCons();renderScal();renderMie();renderReg()}
+function go(p){st.pg=p;PAGES.forEach(x=>$("p-"+x).hidden=x!==p);document.querySelectorAll("nav.bar button").forEach(b=>b.toggleAttribute("aria-current",b.dataset.go===p));if(document.querySelector("nav.bar button[aria-current]"))document.querySelector("nav.bar button[aria-current]").setAttribute("aria-current","page");window.scrollTo({top:0});save()}
 
 document.addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;
-  if(b.id&&b.id.startsWith("t-"))return tab(b.id.slice(2));
-    if(b.dataset.segui){const k=b.dataset.segui;if(st.segui[k])delete st.segui[k];else st.segui[k]=1;save();return all()}
-  if(b.id==="n-crea"){
-    const nome=$("n-nome").value.trim()||"Scalata "+(st.mie.length+1);
-    st.mie.push({nome,cassa0:Math.max(1,+$("n-cassa").value||10),n:Math.min(12,Math.max(2,+$("n-step").value||5)),h:[]});
-    st.dest=st.mie.length-1;$("n-nome").value="";save();return all();
-  }
+  if(b.dataset.go)return go(b.dataset.go);
+  if(b.dataset.fm){st.fm=b.dataset.fm;save();return renderCons()}
+  if(b.dataset.segui){const k=b.dataset.segui;if(st.segui[k])delete st.segui[k];else st.segui[k]=1;save();renderScal();return renderOggi()}
+  if(b.id==="n-crea"){st.mie.push({nome:$("n-nome").value.trim()||"Scalata "+(st.mie.length+1),cassa0:Math.max(1,+$("n-cassa").value||10),n:Math.min(12,Math.max(2,+$("n-step").value||5)),h:[]});st.dest=st.mie.length-1;$("n-nome").value="";save();renderMie();return renderCons()}
   if(b.dataset.use){
     let s;
-    if(TRIS&&b.dataset.use===TRIS.id){const legs=TRIS.legs.map(id=>C.find(c=>c.id===id));s={desc:"Tris: "+legs.map(c=>c.casa+" "+c.segno).join(" + "),q:legs.reduce((a,c)=>a*quota(c),1),p:legs.reduce((a,c)=>a*c.p,1)}}
-    else{const c=C.find(x=>x.id===b.dataset.use);s={desc:`${c.casa} – ${c.osp} · ${c.gioco.toLowerCase()} (${c.segno})`,q:quota(c),p:c.p}}
+    if(b.dataset.use==="tris"){const T=D.tris.legs.map(id=>D.consigli.find(c=>c.id===id));s={desc:"Tris: "+T.map(c=>parse(c).pick).join(" + "),q:T.reduce((a,c)=>a*c.q,1),p:T.reduce((a,c)=>a*c.p,1)}}
+    else{const c=D.consigli.find(x=>x.id===b.dataset.use),g=parse(c);s={desc:g.partita+" · "+g.pick,q:st.over[c.id]||c.q,p:c.p}}
     if(!st.mie.length){st.mie.push({nome:"Scalata 1",cassa0:10,n:5,h:[]});st.dest=0}
-    const m=st.mie[st.dest]||st.mie[0],last=m.h[m.h.length-1];
-    if(last&&last.esito==="wait"){b.textContent="«"+m.nome+"» ha uno step in attesa";return}
-    if(m.h.some(h=>h.esito==="ko")||m.h.filter(h=>h.esito==="ok").length===m.n){b.textContent="«"+m.nome+"» è chiusa: ricominciala";return}
-    m.h.push(Object.assign(s,{esito:"wait"}));
-    save();all();tab("mie");window.scrollTo({top:0});return;
+    const m=st.mie[st.dest]||st.mie[0],l=m.h[m.h.length-1];
+    if(l&&l.esito==="wait"){b.textContent="Ha già uno step in attesa";return}
+    if(m.h.some(h=>h.esito==="ko")||m.h.filter(h=>h.esito==="ok").length===m.n){b.textContent="Scalata chiusa: ricominciala";return}
+    m.h.push(Object.assign(s,{esito:"wait",stato:"confermato"}));save();renderMie();return go("mie");
   }
   if(b.dataset.esito){const m=st.mie[+b.dataset.i];if(b.dataset.esito==="undo")m.h.pop();else m.h[m.h.length-1].esito=b.dataset.esito;save();return renderMie()}
   if(b.dataset.again){st.mie[+b.dataset.again].h=[];save();return renderMie()}
-  if(b.dataset.del){const i=+b.dataset.del;if(b.dataset.sure){st.mie.splice(i,1);st.dest=0;save();return all()}b.dataset.sure="1";b.textContent="Tocca ancora per eliminare";return}
+  if(b.dataset.del){const i=+b.dataset.del;if(b.dataset.sure){st.mie.splice(i,1);st.dest=0;save();renderMie();return renderCons()}b.dataset.sure="1";b.textContent="Tocca ancora";return}
 });
 document.addEventListener("change",e=>{
   if(e.target.id==="addto"){st.dest=+e.target.value;return save()}
-  const id=e.target.dataset.q;if(!id)return;
-  const v=parseFloat(String(e.target.value).replace(",","."));
-  if(v>1)st.over[id]=v;else delete st.over[id];
-  save();const c=C.find(x=>x.id===id);const s=$("v-"+id);if(s&&c)s.innerHTML=verdict(c);
+  const id=e.target.dataset.q;if(!id)return;const v=parseFloat(String(e.target.value).replace(",","."));
+  if(v>1)st.over[id]=v;else delete st.over[id];save();const c=D.consigli.find(x=>x.id===id),s=$("v-"+id);if(c&&s)s.innerHTML=verdict(c);
 });
-all();tab(st.tab);
-function pull(){if(!/github\.io$/.test(location.hostname))return;fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.consigli){load(d);all()}}).catch(()=>{})}
-pull();setInterval(pull,300000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pull()});
 document.addEventListener("gesturestart",e=>e.preventDefault());
-document.addEventListener("dblclick",e=>e.preventDefault(),{passive:false});
+
+D=EMBED;all();go(st.pg);
+function pull(){if(!/github\.io$/.test(location.hostname))return;fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.scalate){D=d;all()}}).catch(()=>{})}
+pull();setInterval(pull,300000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)pull()});
 }
 </script>
 <script>if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
