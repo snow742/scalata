@@ -1,158 +1,139 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-10T21:10:00+01:00",
- "giorno": "2026-12-10",
- "titolo": "Consigli di giovedì 10 dicembre",
+ "aggiornato": "2026-12-11T08:45:00+01:00",
+ "giorno": "2026-12-11",
+ "titolo": "Consigli di venerdì 11 dicembre",
  "consigli": [
   {
-   "id": "d1-az",
-   "lega": "Europa League",
-   "fase": "6ª giornata",
-   "data": "Gio 10/12",
-   "ora": "18:45",
-   "casa": "AZ Alkmaar",
-   "osp": "Sturm Graz",
-   "mercato": "Esito finale 1X2",
-   "gioco": "Vince l'AZ Alkmaar",
+   "id": "d2-sas",
+   "lega": "NBA",
+   "fase": "NBA Cup, finale",
+   "data": "Sab 12/12",
+   "ora": "02:00",
+   "casa": "San Antonio Spurs",
+   "osp": "Boston Celtics",
+   "mercato": "Testa a testa (supplementari inclusi)",
+   "gioco": "Vincono gli Spurs",
    "segno": "1",
-   "q": 1.42,
-   "p": 0.63,
+   "q": 1.68,
+   "p": 0.56,
    "pros": [
-    "AZ in casa, Forebet prevede 3-0",
-    "Mercato senza margine al 66%, Forebet al 54%",
-    "La più probabile della fascia 1,40–1,70"
-   ],
-   "stato": "confermato",
-   "giorno": "2026-12-10"
-  },
-  {
-   "id": "d1-lev",
-   "lega": "Europa League",
-   "fase": "6ª giornata",
-   "data": "Gio 10/12",
-   "ora": "21:00",
-   "casa": "Bayer Leverkusen",
-   "osp": "Besiktas",
-   "mercato": "Esito finale 1X2",
-   "gioco": "Vince il Leverkusen",
-   "segno": "1",
-   "q": 1.45,
-   "p": 0.62,
-   "pros": [
-    "Forebet prevede 3-0 con quasi 3 gol attesi",
-    "Mercato al 65%, Forebet al 55%",
-    "Rischio: il Besiktas segna spesso"
-   ],
-   "stato": "confermato",
-   "giorno": "2026-12-10"
-  },
-  {
-   "id": "d1-nij",
-   "lega": "Europa League",
-   "fase": "6ª giornata",
-   "data": "Gio 10/12",
-   "ora": "18:45",
-   "casa": "Ararat-Armenia",
-   "osp": "Nijmegen",
-   "mercato": "Esito finale 1X2",
-   "gioco": "Vince il Nijmegen",
-   "segno": "2",
-   "q": 1.45,
-   "p": 0.59,
-   "pros": [
-    "Mercato sicuro (65%), Forebet molto meno (41%)",
-    "Partita aperta: più di 3 gol attesi"
+    "Spurs favoriti: mercato senza margine al 58%",
+    "DRatings dà i Celtics avanti (52%): partita equilibrata",
+    "Da controllare Dylan Harper, uscito in semifinale"
    ],
    "stato": "provvisorio",
-   "giorno": "2026-12-10"
+   "giorno": "2026-12-11"
   },
   {
-   "id": "d1-oly",
-   "lega": "Europa League",
-   "fase": "6ª giornata",
-   "data": "Gio 10/12",
-   "ora": "18:45",
-   "casa": "Celje",
-   "osp": "Olympiacos",
+   "id": "d2-alm",
+   "lega": "Segunda División",
+   "fase": "18ª giornata",
+   "data": "Ven 11/12",
+   "ora": "20:30",
+   "casa": "Almería",
+   "osp": "Albacete",
    "mercato": "Esito finale 1X2",
-   "gioco": "Vince l'Olympiacos",
-   "segno": "2",
-   "q": 1.53,
-   "p": 0.58,
+   "gioco": "Vince l'Almería",
+   "segno": "1",
+   "q": 1.77,
+   "p": 0.55,
    "pros": [
-    "Favorito in trasferta: mercato al 62%, Forebet al 47%",
-    "Forebet prevede 0-1, vittoria di misura"
+    "Mercato senza margine 51–55%",
+    "Modelli statistici al 56–64%, risultato più probabile 1-0",
+    "Quota sopra 1,70: fuori dalle scalate"
    ],
-   "stato": "confermato",
-   "giorno": "2026-12-10"
+   "stato": "provvisorio",
+   "giorno": "2026-12-11"
   },
   {
-   "id": "d1-mil",
-   "lega": "Europa League",
-   "fase": "6ª giornata",
-   "data": "Gio 10/12",
+   "id": "d2-nan",
+   "lega": "Ligue 2",
+   "fase": "15ª giornata",
+   "data": "Ven 11/12",
+   "ora": "20:00",
+   "casa": "Nantes",
+   "osp": "Annecy",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince il Nantes",
+   "segno": "1",
+   "q": 1.58,
+   "p": 0.54,
+   "pros": [
+    "Mercato senza margine al 59%",
+    "Modelli molto più prudenti (35–42%), prevedono 1-1",
+    "Sotto la soglia della rischiosa (55%)"
+   ],
+   "stato": "provvisorio",
+   "giorno": "2026-12-11"
+  },
+  {
+   "id": "d2-sev",
+   "lega": "Liga",
+   "fase": "Anticipo del venerdì",
+   "data": "Ven 11/12",
    "ora": "21:00",
-   "casa": "Milan",
-   "osp": "Sunderland",
+   "casa": "Elche",
+   "osp": "Sevilla",
    "mercato": "Esito finale 1X2",
-   "gioco": "Vince il Milan",
-   "segno": "1",
-   "q": 1.75,
-   "p": 0.52,
-   "pros": [
-    "Milan in casa, Forebet prevede 3-1",
-    "Mercato al 54%, Forebet al 48%: quasi una moneta"
-   ],
-   "stato": "confermato",
-   "giorno": "2026-12-10"
-  },
-  {
-   "id": "d1-om",
-   "lega": "Europa League",
-   "fase": "6ª giornata",
-   "data": "Gio 10/12",
-   "ora": "18:45",
-   "casa": "Olympique Marseille",
-   "osp": "Celta Vigo",
-   "mercato": "Esito finale 1X2",
-   "gioco": "Vince il Marsiglia",
-   "segno": "1",
-   "q": 2.25,
+   "gioco": "Vince il Sevilla",
+   "segno": "2",
+   "q": 2.3,
    "p": 0.45,
    "pros": [
-    "Forebet dà il Marsiglia al 56%, più di quanto dice la quota (44%)",
-    "L'unica di oggi che paga più della quota giusta, ma sotto il 50%"
+    "Favorito in trasferta: mercato al 43%",
+    "Modello Oddspedia al 50%, risultato più probabile 1-1"
    ],
    "stato": "provvisorio",
-   "giorno": "2026-12-10"
+   "giorno": "2026-12-11"
   },
   {
-   "id": "d1-cpa",
-   "lega": "Europa League",
-   "fase": "6ª giornata",
-   "data": "Gio 10/12",
-   "ora": "18:45",
-   "casa": "Jagiellonia",
-   "osp": "Crystal Palace",
+   "id": "d2-fro",
+   "lega": "Serie A",
+   "fase": "15ª giornata",
+   "data": "Ven 11/12",
+   "ora": "20:45",
+   "casa": "Udinese",
+   "osp": "Frosinone",
    "mercato": "Esito finale 1X2",
-   "gioco": "Vince il Crystal Palace",
+   "gioco": "Vince il Frosinone",
    "segno": "2",
-   "q": 1.66,
-   "p": 0.51,
+   "q": 2.15,
+   "p": 0.44,
    "pros": [
-    "Mercato al 57%, ma Forebet dà favorito lo Jagiellonia (2-1)",
-    "Da evitare in scalata"
+    "Frosinone favorito in trasferta: mercato al 45%",
+    "Modelli al 42%, risultato più probabile 1-1"
    ],
    "stato": "provvisorio",
-   "giorno": "2026-12-10"
+   "giorno": "2026-12-11"
+  },
+  {
+   "id": "d2-gui",
+   "lega": "Ligue 2",
+   "fase": "15ª giornata",
+   "data": "Ven 11/12",
+   "ora": "20:00",
+   "casa": "Guingamp",
+   "osp": "Dijon",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince il Guingamp",
+   "segno": "1",
+   "q": 2.2,
+   "p": 0.43,
+   "pros": [
+    "Mercato al 44%, modello Oddspedia al 41%",
+    "Partita da tripla: meglio evitarla"
+   ],
+   "stato": "provvisorio",
+   "giorno": "2026-12-11"
   }
  ],
  "tris": {
   "id": "tris",
   "legs": [
-   "d1-az",
-   "d1-lev",
-   "d1-oly"
+   "d2-sas",
+   "d2-alm",
+   "d2-nan"
   ]
  },
  "scalate": [
@@ -209,6 +190,24 @@
        "risultato": "1-1"
       }
      ]
+    },
+    {
+     "inizio": "2026-12-11",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-11",
+       "data": "Sab 12/12",
+       "ora": "02:00",
+       "desc": "Spurs – Celtics (NBA Cup, finale) · vincono gli Spurs (1)",
+       "q": 1.68,
+       "p": 0.56,
+       "stato": "provvisorio",
+       "esito": "wait",
+       "risultato": null
+      }
+     ]
     }
    ]
   },
@@ -235,6 +234,24 @@
        "stato": "confermato",
        "esito": "ko",
        "risultato": "Celje-Olympiacos 1-1"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-11",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-11",
+       "data": "Ven 11/12",
+       "ora": "20:00–02:00",
+       "desc": "Spurs (1) + Almería (1) + Nantes (1)",
+       "q": 4.7,
+       "p": 0.17,
+       "stato": "provvisorio",
+       "esito": "wait",
+       "risultato": null
       }
      ]
     }
