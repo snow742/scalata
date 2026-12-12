@@ -1,6 +1,6 @@
 # Aggiornamento automatico di Scalata
 
-Questa procedura la segue l'attività programmata che gira ogni ora dalle 8 alle 2 di notte (ora italiana). Si modifica **solo `data.json`**. Tutti gli orari sono Europe/Rome.
+Questa procedura la segue l'attività programmata che gira a mezzanotte (ora italiana) per preparare i consigli del giorno dopo, e poi ogni ora fino alle 2 per esiti e conferme. Si modifica **solo `data.json`**. Tutti gli orari sono Europe/Rome.
 
 ## Regole fisse
 
@@ -25,12 +25,13 @@ Questa procedura la segue l'attività programmata che gira ogni ora dalle 8 alle
    - Aggiorna anche la riga corrispondente in `registro`.
    - Step `"ko"` → il ciclo finisce: `fine: "sbagliata"`, `fine_data` = giorno dello step.
    - Ultimo step (`n`) `"ok"` → `fine: "riuscita"`, `fine_data` = giorno dello step.
-2. **Dalle 8 in poi, una volta al giorno (se `giorno` in data.json non è oggi):**
-   - Imposta `giorno` = oggi, `titolo` = "Consigli di <giorno della settimana> <numero> <mese>".
-   - Sostituisci `consigli` con le giocate di oggi da 1,40 in su (6–10, ordinate per probabilità), tutte con `stato: "provvisorio"`. Ogni consiglio ha: id, giorno, lega, fase, data, ora, casa, osp, mercato (es. "GG/NG", "Over/Under 2,5", "Doppia chance", "Esito finale 1X2", "Totale punti"), **pick** (segno cortissimo da mostrare nel gettone: "1", "X2", "GG", "NG", "Over 2,5", "Multigol 2-4", "Spurs -3,5", "Over 221,5"), gioco (frase in chiaro, es. "Segnano entrambe"), segno, q, p, pros (massimo 3 motivi brevissimi, meno di 70 caratteri ciascuno), stato.
+2. **A mezzanotte, una volta al giorno (se `giorno` in data.json non è già domani):** prepara i consigli del giorno successivo, così al mattino si vede subito cosa si può giocare e cosa no.
+   - Imposta `giorno` = domani, `titolo` = "Consigli di <giorno della settimana di domani> <numero> <mese>".
+   - Sostituisci `consigli` con le giocate di domani da 1,40 in su (6–10, ordinate per probabilità), tutte con `stato: "provvisorio"`. Ogni consiglio ha: id, giorno, lega, fase, data, ora, casa, osp, mercato (es. "GG/NG", "Over/Under 2,5", "Doppia chance", "Esito finale 1X2", "Totale punti"), **pick** (segno cortissimo da mostrare nel gettone: "1", "X2", "GG", "NG", "Over 2,5", "Multigol 2-4", "Spurs -3,5", "Over 221,5"), gioco (frase in chiaro, es. "Segnano entrambe"), segno, q, p, pros (massimo 3 motivi brevissimi, meno di 70 caratteri ciascuno), stato e `scalata`.
    - Imposta `tris` con i tre id scelti (quota totale ≥ 3), oppure `null`.
-   - Per ogni scalata: se l'ultimo ciclo ha `fine` valorizzato e `fine_data` è prima di oggi, aggiungi un ciclo nuovo `{inizio: oggi, fine: null, fine_data: null, steps: []}`. Se il ciclo è aperto e l'ultimo step ha l'esito (o non ci sono step), aggiungi lo step di oggi con `stato: "provvisorio"`, `esito: "wait"` e i campi `lega`, `partita` ("Casa – Ospite"), `pick` e `mercato` (per il tris: `partita` = "Squadra A + Squadra B + Squadra C", `pick` = "Tris" e `legs` = elenco delle tre giocate, ognuna con `lega`, `partita` "Casa – Ospite", `pick`, `mercato`), oltre a giorno, data, ora, desc, q, p.
+   - Per ogni scalata: se l'ultimo ciclo ha `fine` valorizzato e `fine_data` è prima di domani, aggiungi un ciclo nuovo `{inizio: domani, fine: null, fine_data: null, steps: []}`. Se il ciclo è aperto e l'ultimo step ha l'esito (o non ci sono step), aggiungi lo step di domani con `stato: "provvisorio"`, `esito: "wait"` e i campi `lega`, `partita` ("Casa – Ospite"), `pick` e `mercato` (per il tris: `partita` = "Squadra A + Squadra B + Squadra C", `pick` = "Tris" e `legs` = elenco delle tre giocate, ognuna con `lega`, `partita` "Casa – Ospite", `pick`, `mercato`), oltre a giorno, data, ora, desc, q, p.
    - Aggiungi a `registro` la consigliata del giorno (la più probabile con `scalata: true`).
+   - Le partite di domani che non rispettano le soglie non si consigliano: meglio nessuna giocata che una giocata sotto soglia.
 3. **Conferme.** Per ogni consiglio o step `"provvisorio"` che inizia entro 3 ore: controlla formazioni, infortuni e quote. Se va ancora bene → `stato: "confermato"`. Se no → sostituiscilo con la migliore alternativa non ancora iniziata che rispetta le stesse regole e mettila `"confermato"`.
 4. Aggiorna `aggiornato` con l'ora attuale (ISO con +01:00). Fai commit e push di `data.json` **solo se è cambiato qualcosa**. Non toccare altri file.
 
