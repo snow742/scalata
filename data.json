@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-12T14:20:00+01:00",
+ "aggiornato": "2026-12-12T16:10:00+01:00",
  "giorno": "2026-12-12",
  "titolo": "Consigli di sabato 12 dicembre",
  "consigli": [
@@ -84,14 +84,14 @@
    "mercato": "Esito finale 1X2",
    "gioco": "Vince il City",
    "segno": "1",
-   "q": 1.71,
+   "q": 1.6,
    "p": 0.59,
    "pros": [
-    "Quota stimata dalla probabilità del 59%: verifica su Millennium",
-    "Il pareggio pesa per circa il 21%",
-    "Sotto la soglia della scalata"
+    "Quote 1,60 · X 4,50 · 2 4,80: mercato senza margine al 59%",
+    "Modello Opta: City al 57%, pareggio 22,5%",
+    "Out Semenyo, Kovacic in dubbio: sotto soglia scalata"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "giorno": "2026-12-12",
    "pick": "1",
    "scalata": false
