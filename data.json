@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-12T12:15:00+01:00",
+ "aggiornato": "2026-12-12T14:20:00+01:00",
  "giorno": "2026-12-12",
  "titolo": "Consigli di sabato 12 dicembre",
  "consigli": [
@@ -15,14 +15,14 @@
    "mercato": "Esito finale 1X2",
    "gioco": "Vince il PSG",
    "segno": "1",
-   "q": 1.56,
-   "p": 0.64,
+   "q": 1.42,
+   "p": 0.67,
    "pros": [
-    "Quota stimata dalla probabilità del 64%: verifica su Millennium",
-    "PSG in casa contro una neopromossa, ma la prudenza è d'obbligo",
-    "Sotto la soglia della scalata: modelli non ancora verificati"
+    "Quote 1,42 · X 5,05 · 2 6,50: mercato senza margine al 67%",
+    "Out Doué, Kvaratskhelia (inf.) e Mayulu (squalificato)",
+    "Nessun modello statistico trovato: niente scalata"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "giorno": "2026-12-12",
    "pick": "1",
    "scalata": false
@@ -107,14 +107,14 @@
    "mercato": "Esito finale 1X2",
    "gioco": "Vince il Villarreal",
    "segno": "1",
-   "q": 1.75,
-   "p": 0.57,
+   "q": 1.62,
+   "p": 0.58,
    "pros": [
-    "Quota stimata dalla probabilità del 57%: verifica su Millennium",
-    "Villarreal favorito in casa",
-    "Sotto la soglia della scalata"
+    "Quote 1,62 · X 4,20 · 2 5,00: mercato senza margine al 58,5%",
+    "Modello Dimers: Villarreal al 55%, pareggio 22%",
+    "Sotto la soglia della scalata (62%)"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "giorno": "2026-12-12",
    "pick": "1",
    "scalata": false
@@ -201,8 +201,8 @@
     },
     {
      "inizio": "2026-12-11",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-11",
      "steps": [
       {
        "giorno": "2026-12-11",
@@ -212,8 +212,8 @@
        "q": 1.68,
        "p": 0.56,
        "stato": "provvisorio",
-       "esito": "wait",
-       "risultato": null,
+       "esito": "ko",
+       "risultato": "84-94",
        "lega": "NBA",
        "partita": "San Antonio Spurs – Boston Celtics",
        "pick": "1",
