@@ -1,179 +1,149 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-13T23:10:00+01:00",
- "giorno": "2026-12-13",
- "titolo": "Consigli di domenica 13 dicembre",
+ "aggiornato": "2026-12-14T00:20:00+01:00",
+ "giorno": "2026-12-14",
+ "titolo": "Consigli di lunedì 14 dicembre",
  "consigli": [
   {
-   "id": "s13-int",
+   "id": "s14-juv",
    "lega": "Serie A",
    "fase": "Giornata 15",
-   "data": "Dom 13/12",
-   "ora": "15:00",
-   "casa": "Inter",
-   "osp": "Torino",
+   "data": "Lun 14/12",
+   "ora": "20:45",
+   "casa": "Juventus",
+   "osp": "Monza",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince la Juventus",
+   "segno": "1",
+   "q": 1.4,
+   "p": 0.69,
+   "pros": [
+    "Quote 1,38–1,40 · X 5,00 · 2 7,50: mercato senza margine al 69%",
+    "Modello KickOff: Juventus al 72%",
+    "Monza in trasferta: 6 sconfitte su 7, 20 gol subiti"
+   ],
+   "stato": "provvisorio",
+   "giorno": "2026-12-14",
+   "pick": "1",
+   "scalata": true
+  },
+  {
+   "id": "s14-ata",
+   "lega": "Serie A",
+   "fase": "Giornata 15",
+   "data": "Lun 14/12",
+   "ora": "18:30",
+   "casa": "Atalanta",
+   "osp": "Genoa",
    "mercato": "Over/Under 2,5",
    "gioco": "Almeno 3 gol",
    "segno": "Over 2,5",
-   "q": 1.4,
-   "p": 0.68,
+   "q": 1.67,
+   "p": 0.58,
    "pros": [
-    "Over 1,40 · Under 3,00: mercato senza margine al 68%",
-    "Modello KickOff: Over 2,5 al 68%",
-    "Inter in casa segna tanto: Over spinto dal mercato"
+    "Over 1,67 · Under 2,20: mercato senza margine al 57%",
+    "Modello KickOff: Over 2,5 al 63%",
+    "Atalanta in casa: 30 gol in 7 partite, Over in 5 delle ultime 6"
    ],
-   "stato": "confermato",
-   "giorno": "2026-12-13",
+   "stato": "provvisorio",
+   "giorno": "2026-12-14",
    "pick": "Over 2,5",
    "scalata": true
   },
   {
-   "id": "s13-nap",
+   "id": "s14-atg",
    "lega": "Serie A",
    "fase": "Giornata 15",
-   "data": "Dom 13/12",
-   "ora": "20:45",
-   "casa": "Napoli",
-   "osp": "AC Milan",
-   "mercato": "Doppia chance",
-   "gioco": "Il Milan non perde",
-   "segno": "X2",
-   "q": 1.6,
-   "p": 0.59,
-   "pros": [
-    "X2 1,60 · quote 2,30 · 3,25 · 3,15: mercato al 57%",
-    "Modello KickOff: X2 al 64%",
-    "Rabiot fuori da una settimana: già nelle quote"
-   ],
-   "stato": "confermato",
-   "giorno": "2026-12-13",
-   "pick": "X2",
-   "scalata": true
-  },
-  {
-   "id": "s13-ars",
-   "lega": "Premier League",
-   "fase": "Giornata 15",
-   "data": "Dom 13/12",
-   "ora": "15:00",
-   "casa": "Arsenal",
-   "osp": "AFC Bournemouth",
-   "mercato": "Esito finale 1X2",
-   "gioco": "Vince l'Arsenal",
-   "segno": "1",
-   "q": 1.6,
-   "p": 0.59,
-   "pros": [
-    "Quote 1,60 · X 3,90 · 2 5,50: mercato senza margine al 59%",
-    "Modelli: Foresportia 58%, KickOff 55%",
-    "Arsenal in casa contro la Bournemouth"
-   ],
-   "stato": "confermato",
-   "giorno": "2026-12-13",
-   "pick": "1",
-   "scalata": true
-  },
-  {
-   "id": "s13-mod",
-   "lega": "Serie B",
-   "fase": "Giornata 17",
-   "data": "Dom 13/12",
-   "ora": "19:30",
-   "casa": "Modena",
-   "osp": "Catanzaro",
-   "mercato": "Esito finale 1X2",
-   "gioco": "Vince il Modena",
-   "segno": "1",
-   "q": 1.44,
-   "p": 0.59,
-   "pros": [
-    "Quote 1,44 · X 4,20 · 2 6,00: mercato senza margine al 63%",
-    "Modello Foresportia: Modena solo al 45,5%",
-    "Mercato e modello in disaccordo: niente scalata"
-   ],
-   "stato": "confermato",
-   "giorno": "2026-12-13",
-   "pick": "1",
-   "scalata": false
-  },
-  {
-   "id": "s13-bri",
-   "lega": "Premier League",
-   "fase": "Giornata 15",
-   "data": "Dom 13/12",
-   "ora": "15:00",
-   "casa": "Brighton & Hove Albion",
-   "osp": "Everton",
-   "mercato": "Esito finale 1X2",
-   "gioco": "Vince il Brighton",
-   "segno": "1",
-   "q": 1.73,
-   "p": 0.58,
-   "pros": [
-    "Quote 1,73 · X 3,80 · 2 4,75: mercato senza margine al 55%",
-    "Modello KickOff: Brighton al 67%",
-    "Mercato sotto il 58%: niente scalata"
-   ],
-   "stato": "confermato",
-   "giorno": "2026-12-13",
-   "pick": "1",
-   "scalata": false
-  },
-  {
-   "id": "s13-rso",
-   "lega": "Liga",
-   "fase": "Giornata 16",
-   "data": "Dom 13/12",
+   "data": "Lun 14/12",
    "ora": "18:30",
-   "casa": "Real Sociedad",
-   "osp": "Getafe",
-   "mercato": "Esito finale 1X2",
-   "gioco": "Vince la Real Sociedad",
-   "segno": "1",
-   "q": 1.53,
-   "p": 0.57,
+   "casa": "Atalanta",
+   "osp": "Genoa",
+   "mercato": "GG/NG",
+   "gioco": "Segnano entrambe",
+   "segno": "GG",
+   "q": 1.62,
+   "p": 0.59,
    "pros": [
-    "Quote 1,53 · X 4,20 · 2 6,00: mercato senza margine al 62%",
-    "Modello Foresportia: Real al 44%, pareggio 35%",
-    "Mercato e modello in disaccordo: niente scalata"
+    "GG 1,62 · NG 2,20: mercato senza margine al 58%",
+    "Modello KickOff: GG al 63%",
+    "Genoa fuori casa: solo 5 gol in 6 trasferte"
    ],
-   "stato": "confermato",
-   "giorno": "2026-12-13",
+   "stato": "provvisorio",
+   "giorno": "2026-12-14",
+   "pick": "GG",
+   "scalata": false
+  },
+  {
+   "id": "s14-hul",
+   "lega": "Premier League",
+   "fase": "Giornata 16",
+   "data": "Lun 14/12",
+   "ora": "21:00",
+   "casa": "Hull City",
+   "osp": "Tottenham Hotspur",
+   "mercato": "Over/Under 2,5",
+   "gioco": "Al massimo 2 gol",
+   "segno": "Under 2,5",
+   "q": 1.91,
+   "p": 0.53,
+   "pros": [
+    "Under 1,91 · Over 1,91: mercato al 50%",
+    "Modello KickOff: Under 2,5 al 62%",
+    "Quota oltre 1,70: niente scalata"
+   ],
+   "stato": "provvisorio",
+   "giorno": "2026-12-14",
+   "pick": "Under 2,5",
+   "scalata": false
+  },
+  {
+   "id": "s14-ata1",
+   "lega": "Serie A",
+   "fase": "Giornata 15",
+   "data": "Lun 14/12",
+   "ora": "18:30",
+   "casa": "Atalanta",
+   "osp": "Genoa",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince l'Atalanta",
+   "segno": "1",
+   "q": 1.8,
+   "p": 0.52,
+   "pros": [
+    "Quote 1,80 · X 3,80 · 2 4,20: mercato senza margine al 53%",
+    "Modello KickOff: Atalanta al 49%",
+    "Modello sotto il 50%: niente scalata"
+   ],
+   "stato": "provvisorio",
+   "giorno": "2026-12-14",
    "pick": "1",
    "scalata": false
   },
   {
-   "id": "s13-par",
-   "lega": "Serie A",
-   "fase": "Giornata 15",
-   "data": "Dom 13/12",
-   "ora": "18:00",
-   "casa": "Parma",
-   "osp": "Fiorentina",
+   "id": "s14-tot",
+   "lega": "Premier League",
+   "fase": "Giornata 16",
+   "data": "Lun 14/12",
+   "ora": "21:00",
+   "casa": "Hull City",
+   "osp": "Tottenham Hotspur",
    "mercato": "Esito finale 1X2",
-   "gioco": "Vince la Fiorentina",
+   "gioco": "Vince il Tottenham",
    "segno": "2",
-   "q": 1.6,
-   "p": 0.56,
+   "q": 1.8,
+   "p": 0.49,
    "pros": [
-    "Quote 5,00 · X 4,20 · 2 1,60: mercato senza margine al 59%",
-    "Modello Foresportia: Fiorentina al 48%",
-    "Modello sotto il 58%: niente scalata"
+    "Quote 4,50 · X 3,60 · 2 1,80: mercato senza margine al 53%",
+    "Modello KickOff: Tottenham al 37%",
+    "Hull imbattuto da 4: niente scalata"
    ],
-   "stato": "confermato",
-   "giorno": "2026-12-13",
+   "stato": "provvisorio",
+   "giorno": "2026-12-14",
    "pick": "2",
    "scalata": false
   }
  ],
- "tris": {
-  "id": "t13",
-  "legs": [
-   "s13-int",
-   "s13-nap",
-   "s13-ars"
-  ]
- },
+ "tris": null,
  "scalate": [
   {
    "id": "pru",
@@ -213,6 +183,20 @@
        "stato": "confermato",
        "esito": "ok",
        "risultato": "3-3"
+      },
+      {
+       "giorno": "2026-12-14",
+       "data": "14/12",
+       "ora": "20:45",
+       "desc": "Juventus – Monza · 1",
+       "partita": "Juventus – Monza",
+       "lega": "Serie A",
+       "pick": "1",
+       "mercato": "Esito finale 1X2",
+       "q": 1.4,
+       "p": 0.69,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -285,6 +269,20 @@
        "stato": "confermato",
        "esito": "ok",
        "risultato": "1-1"
+      },
+      {
+       "giorno": "2026-12-14",
+       "data": "14/12",
+       "ora": "18:30",
+       "desc": "Atalanta – Genoa · Over 2,5",
+       "partita": "Atalanta – Genoa",
+       "lega": "Serie A",
+       "pick": "Over 2,5",
+       "mercato": "Over/Under 2,5",
+       "q": 1.67,
+       "p": 0.58,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -388,6 +386,14 @@
    "p": 0.68,
    "esito": "ok",
    "risultato": "3-3"
+  },
+  {
+   "giorno": "2026-12-14",
+   "data": "14/12",
+   "desc": "Juventus – Monza · 1",
+   "q": 1.4,
+   "p": 0.69,
+   "esito": "wait"
   }
  ]
 }
