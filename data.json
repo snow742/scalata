@@ -1,393 +1,393 @@
 {
-  "versione": 1,
-  "aggiornato": "2026-12-13T16:10:00+01:00",
-  "giorno": "2026-12-13",
-  "titolo": "Consigli di domenica 13 dicembre",
-  "consigli": [
-    {
-      "id": "s13-int",
-      "lega": "Serie A",
-      "fase": "Giornata 15",
-      "data": "Dom 13/12",
-      "ora": "15:00",
-      "casa": "Inter",
-      "osp": "Torino",
-      "mercato": "Over/Under 2,5",
-      "gioco": "Almeno 3 gol",
-      "segno": "Over 2,5",
-      "q": 1.4,
-      "p": 0.68,
-      "pros": [
-        "Over 1,40 · Under 3,00: mercato senza margine al 68%",
-        "Modello KickOff: Over 2,5 al 68%",
-        "Inter in casa segna tanto: Over spinto dal mercato"
-      ],
-      "stato": "confermato",
-      "giorno": "2026-12-13",
-      "pick": "Over 2,5",
-      "scalata": true
-    },
-    {
-      "id": "s13-nap",
-      "lega": "Serie A",
-      "fase": "Giornata 15",
-      "data": "Dom 13/12",
-      "ora": "20:45",
-      "casa": "Napoli",
-      "osp": "AC Milan",
-      "mercato": "Doppia chance",
-      "gioco": "Il Milan non perde",
-      "segno": "X2",
-      "q": 1.57,
-      "p": 0.6,
-      "pros": [
-        "X2 1,57 · quote 2,30 · 3,40 · 3,10: mercato al 59%",
-        "Modello KickOff: X2 al 64%",
-        "Rischiosa: quota 1,50–1,70 con probabilità sopra il 56%"
-      ],
-      "stato": "provvisorio",
-      "giorno": "2026-12-13",
-      "pick": "X2",
-      "scalata": true
-    },
-    {
-      "id": "s13-ars",
-      "lega": "Premier League",
-      "fase": "Giornata 15",
-      "data": "Dom 13/12",
-      "ora": "15:00",
-      "casa": "Arsenal",
-      "osp": "AFC Bournemouth",
-      "mercato": "Esito finale 1X2",
-      "gioco": "Vince l'Arsenal",
-      "segno": "1",
-      "q": 1.6,
-      "p": 0.59,
-      "pros": [
-        "Quote 1,60 · X 3,90 · 2 5,50: mercato senza margine al 59%",
-        "Modelli: Foresportia 58%, KickOff 55%",
-        "Arsenal in casa contro la Bournemouth"
-      ],
-      "stato": "confermato",
-      "giorno": "2026-12-13",
-      "pick": "1",
-      "scalata": true
-    },
-    {
-      "id": "s13-mod",
-      "lega": "Serie B",
-      "fase": "Giornata 17",
-      "data": "Dom 13/12",
-      "ora": "19:30",
-      "casa": "Modena",
-      "osp": "Catanzaro",
-      "mercato": "Esito finale 1X2",
-      "gioco": "Vince il Modena",
-      "segno": "1",
-      "q": 1.44,
-      "p": 0.59,
-      "pros": [
-        "Quote 1,44 · X 4,20 · 2 6,00: mercato senza margine al 63%",
-        "Modello Foresportia: Modena solo al 45,5%",
-        "Mercato e modello in disaccordo: niente scalata"
-      ],
-      "stato": "provvisorio",
-      "giorno": "2026-12-13",
-      "pick": "1",
-      "scalata": false
-    },
-    {
-      "id": "s13-bri",
-      "lega": "Premier League",
-      "fase": "Giornata 15",
-      "data": "Dom 13/12",
-      "ora": "15:00",
-      "casa": "Brighton & Hove Albion",
-      "osp": "Everton",
-      "mercato": "Esito finale 1X2",
-      "gioco": "Vince il Brighton",
-      "segno": "1",
-      "q": 1.73,
-      "p": 0.58,
-      "pros": [
-        "Quote 1,73 · X 3,80 · 2 4,75: mercato senza margine al 55%",
-        "Modello KickOff: Brighton al 67%",
-        "Mercato sotto il 58%: niente scalata"
-      ],
-      "stato": "confermato",
-      "giorno": "2026-12-13",
-      "pick": "1",
-      "scalata": false
-    },
-    {
-      "id": "s13-rso",
-      "lega": "Liga",
-      "fase": "Giornata 16",
-      "data": "Dom 13/12",
-      "ora": "18:30",
-      "casa": "Real Sociedad",
-      "osp": "Getafe",
-      "mercato": "Esito finale 1X2",
-      "gioco": "Vince la Real Sociedad",
-      "segno": "1",
-      "q": 1.53,
-      "p": 0.57,
-      "pros": [
-        "Quote 1,53 · X 4,20 · 2 6,00: mercato senza margine al 62%",
-        "Modello Foresportia: Real al 44%, pareggio 35%",
-        "Mercato e modello in disaccordo: niente scalata"
-      ],
-      "stato": "confermato",
-      "giorno": "2026-12-13",
-      "pick": "1",
-      "scalata": false
-    },
-    {
-      "id": "s13-par",
-      "lega": "Serie A",
-      "fase": "Giornata 15",
-      "data": "Dom 13/12",
-      "ora": "18:00",
-      "casa": "Parma",
-      "osp": "Fiorentina",
-      "mercato": "Esito finale 1X2",
-      "gioco": "Vince la Fiorentina",
-      "segno": "2",
-      "q": 1.6,
-      "p": 0.56,
-      "pros": [
-        "Quote 5,00 · X 4,20 · 2 1,60: mercato senza margine al 59%",
-        "Modello Foresportia: Fiorentina al 48%",
-        "Modello sotto il 58%: niente scalata"
-      ],
-      "stato": "confermato",
-      "giorno": "2026-12-13",
-      "pick": "2",
-      "scalata": false
-    }
-  ],
-  "tris": {
-    "id": "t13",
-    "legs": [
-      "s13-int",
-      "s13-nap",
-      "s13-ars"
-    ]
+ "versione": 1,
+ "aggiornato": "2026-12-13T16:10:00+01:00",
+ "giorno": "2026-12-13",
+ "titolo": "Consigli di domenica 13 dicembre",
+ "consigli": [
+  {
+   "id": "s13-int",
+   "lega": "Serie A",
+   "fase": "Giornata 15",
+   "data": "Dom 13/12",
+   "ora": "15:00",
+   "casa": "Inter",
+   "osp": "Torino",
+   "mercato": "Over/Under 2,5",
+   "gioco": "Almeno 3 gol",
+   "segno": "Over 2,5",
+   "q": 1.4,
+   "p": 0.68,
+   "pros": [
+    "Over 1,40 · Under 3,00: mercato senza margine al 68%",
+    "Modello KickOff: Over 2,5 al 68%",
+    "Inter in casa segna tanto: Over spinto dal mercato"
+   ],
+   "stato": "confermato",
+   "giorno": "2026-12-13",
+   "pick": "Over 2,5",
+   "scalata": true
   },
-  "scalate": [
-    {
-      "id": "pru",
-      "nome": "Prudente",
-      "desc": "Quote 1,40–1,50 · la più probabile del giorno",
-      "base": 50,
-      "n": 5,
-      "def": 0.64,
-      "cicli": [
-        {
-          "inizio": "2026-12-10",
-          "fine": null,
-          "fine_data": null,
-          "steps": [
-            {
-              "giorno": "2026-12-10",
-              "data": "Gio 10/12",
-              "ora": "18:45",
-              "desc": "AZ Alkmaar – Sturm Graz · vince l'AZ (1)",
-              "q": 1.42,
-              "p": 0.63,
-              "stato": "confermato",
-              "esito": "ok",
-              "risultato": "1-0"
-            },
-            {
-              "giorno": "2026-12-13",
-              "data": "13/12",
-              "ora": "15:00",
-              "desc": "Inter – Torino · Over 2,5",
-              "partita": "Inter – Torino",
-              "lega": "Serie A",
-              "pick": "Over 2,5",
-              "mercato": "Over/Under 2,5",
-              "q": 1.4,
-              "p": 0.68,
-              "stato": "confermato",
-              "esito": "wait",
-              "risultato": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ris",
-      "nome": "Rischiosa",
-      "desc": "Quote 1,50–1,70 · cresce più in fretta",
-      "base": 50,
-      "n": 5,
-      "def": 0.58,
-      "cicli": [
-        {
-          "inizio": "2026-12-10",
-          "fine": "sbagliata",
-          "fine_data": "2026-12-10",
-          "steps": [
-            {
-              "giorno": "2026-12-10",
-              "data": "Gio 10/12",
-              "ora": "18:45",
-              "desc": "Celje – Olympiacos · vince l'Olympiacos (2)",
-              "q": 1.53,
-              "p": 0.58,
-              "stato": "confermato",
-              "esito": "ko",
-              "risultato": "1-1"
-            }
-          ]
-        },
-        {
-          "inizio": "2026-12-11",
-          "fine": "sbagliata",
-          "fine_data": "2026-12-11",
-          "steps": [
-            {
-              "giorno": "2026-12-11",
-              "data": "Sab 12/12",
-              "ora": "02:00",
-              "desc": "Spurs – Celtics (NBA Cup, finale) · vincono gli Spurs (1)",
-              "q": 1.68,
-              "p": 0.56,
-              "stato": "provvisorio",
-              "esito": "ko",
-              "risultato": "84-94",
-              "lega": "NBA",
-              "partita": "San Antonio Spurs – Boston Celtics",
-              "pick": "1",
-              "mercato": "Testa a testa"
-            }
-          ]
-        },
-        {
-          "inizio": "2026-12-13",
-          "fine": null,
-          "fine_data": null,
-          "steps": [
-            {
-              "giorno": "2026-12-13",
-              "data": "13/12",
-              "ora": "20:45",
-              "desc": "Napoli – AC Milan · X2",
-              "partita": "Napoli – AC Milan",
-              "lega": "Serie A",
-              "pick": "X2",
-              "mercato": "Doppia chance",
-              "q": 1.57,
-              "p": 0.6,
-              "stato": "provvisorio",
-              "esito": "wait",
-              "risultato": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tri",
-      "nome": "Tris",
-      "desc": "Tre partite insieme · quota minima 3",
-      "base": 50,
-      "n": 3,
-      "def": 0.22,
-      "cicli": [
-        {
-          "inizio": "2026-12-10",
-          "fine": "sbagliata",
-          "fine_data": "2026-12-10",
-          "steps": [
-            {
-              "giorno": "2026-12-10",
-              "data": "Gio 10/12",
-              "ora": "18:45–21:00",
-              "desc": "AZ (1) + Leverkusen (1) + Olympiacos (2)",
-              "q": 3.15,
-              "p": 0.22,
-              "stato": "confermato",
-              "esito": "ko",
-              "risultato": "Celje-Olympiacos 1-1"
-            }
-          ]
-        },
-        {
-          "inizio": "2026-12-11",
-          "fine": null,
-          "fine_data": null,
-          "steps": [
-            {
-              "giorno": "2026-12-13",
-              "data": "13/12",
-              "ora": "15:00",
-              "desc": "Inter Over 2,5 + Napoli–Milan X2 + Arsenal (1)",
-              "partita": "Inter + Napoli + Arsenal",
-              "lega": "Mix",
-              "pick": "Tris",
-              "mercato": "Tris",
-              "legs": [
-                {
-                  "lega": "Serie A",
-                  "partita": "Inter – Torino",
-                  "pick": "Over 2,5",
-                  "mercato": "Over/Under 2,5"
-                },
-                {
-                  "lega": "Serie A",
-                  "partita": "Napoli – AC Milan",
-                  "pick": "X2",
-                  "mercato": "Doppia chance"
-                },
-                {
-                  "lega": "Premier League",
-                  "partita": "Arsenal – AFC Bournemouth",
-                  "pick": "1",
-                  "mercato": "Esito finale 1X2"
-                }
-              ],
-              "q": 3.52,
-              "p": 0.241,
-              "stato": "confermato",
-              "esito": "wait",
-              "risultato": ""
-            }
-          ]
-        }
-      ]
-    }
-  ],
-  "registro": [
-    {
-      "giorno": "2026-12-10",
-      "data": "10/12",
-      "desc": "AZ Alkmaar – Sturm Graz · 1",
-      "q": 1.42,
-      "p": 0.63,
-      "esito": "ok",
-      "risultato": "1-0"
-    },
-    {
-      "giorno": "2026-12-11",
-      "data": "11/12",
-      "desc": "NBA Cup, finale: San Antonio Spurs – Boston Celtics · 1",
-      "q": 1.68,
-      "p": 0.56,
-      "esito": "ko",
-      "risultato": "84-94"
-    },
-    {
-      "giorno": "2026-12-13",
-      "data": "13/12",
-      "desc": "Inter – Torino · Over 2,5",
-      "q": 1.4,
-      "p": 0.68,
-      "esito": "wait",
-      "risultato": ""
-    }
+  {
+   "id": "s13-nap",
+   "lega": "Serie A",
+   "fase": "Giornata 15",
+   "data": "Dom 13/12",
+   "ora": "20:45",
+   "casa": "Napoli",
+   "osp": "AC Milan",
+   "mercato": "Doppia chance",
+   "gioco": "Il Milan non perde",
+   "segno": "X2",
+   "q": 1.57,
+   "p": 0.6,
+   "pros": [
+    "X2 1,57 · quote 2,30 · 3,40 · 3,10: mercato al 59%",
+    "Modello KickOff: X2 al 64%",
+    "Rischiosa: quota 1,50–1,70 con probabilità sopra il 56%"
+   ],
+   "stato": "provvisorio",
+   "giorno": "2026-12-13",
+   "pick": "X2",
+   "scalata": true
+  },
+  {
+   "id": "s13-ars",
+   "lega": "Premier League",
+   "fase": "Giornata 15",
+   "data": "Dom 13/12",
+   "ora": "15:00",
+   "casa": "Arsenal",
+   "osp": "AFC Bournemouth",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince l'Arsenal",
+   "segno": "1",
+   "q": 1.6,
+   "p": 0.59,
+   "pros": [
+    "Quote 1,60 · X 3,90 · 2 5,50: mercato senza margine al 59%",
+    "Modelli: Foresportia 58%, KickOff 55%",
+    "Arsenal in casa contro la Bournemouth"
+   ],
+   "stato": "confermato",
+   "giorno": "2026-12-13",
+   "pick": "1",
+   "scalata": true
+  },
+  {
+   "id": "s13-mod",
+   "lega": "Serie B",
+   "fase": "Giornata 17",
+   "data": "Dom 13/12",
+   "ora": "19:30",
+   "casa": "Modena",
+   "osp": "Catanzaro",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince il Modena",
+   "segno": "1",
+   "q": 1.44,
+   "p": 0.59,
+   "pros": [
+    "Quote 1,44 · X 4,20 · 2 6,00: mercato senza margine al 63%",
+    "Modello Foresportia: Modena solo al 45,5%",
+    "Mercato e modello in disaccordo: niente scalata"
+   ],
+   "stato": "provvisorio",
+   "giorno": "2026-12-13",
+   "pick": "1",
+   "scalata": false
+  },
+  {
+   "id": "s13-bri",
+   "lega": "Premier League",
+   "fase": "Giornata 15",
+   "data": "Dom 13/12",
+   "ora": "15:00",
+   "casa": "Brighton & Hove Albion",
+   "osp": "Everton",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince il Brighton",
+   "segno": "1",
+   "q": 1.73,
+   "p": 0.58,
+   "pros": [
+    "Quote 1,73 · X 3,80 · 2 4,75: mercato senza margine al 55%",
+    "Modello KickOff: Brighton al 67%",
+    "Mercato sotto il 58%: niente scalata"
+   ],
+   "stato": "confermato",
+   "giorno": "2026-12-13",
+   "pick": "1",
+   "scalata": false
+  },
+  {
+   "id": "s13-rso",
+   "lega": "Liga",
+   "fase": "Giornata 16",
+   "data": "Dom 13/12",
+   "ora": "18:30",
+   "casa": "Real Sociedad",
+   "osp": "Getafe",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince la Real Sociedad",
+   "segno": "1",
+   "q": 1.53,
+   "p": 0.57,
+   "pros": [
+    "Quote 1,53 · X 4,20 · 2 6,00: mercato senza margine al 62%",
+    "Modello Foresportia: Real al 44%, pareggio 35%",
+    "Mercato e modello in disaccordo: niente scalata"
+   ],
+   "stato": "confermato",
+   "giorno": "2026-12-13",
+   "pick": "1",
+   "scalata": false
+  },
+  {
+   "id": "s13-par",
+   "lega": "Serie A",
+   "fase": "Giornata 15",
+   "data": "Dom 13/12",
+   "ora": "18:00",
+   "casa": "Parma",
+   "osp": "Fiorentina",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince la Fiorentina",
+   "segno": "2",
+   "q": 1.6,
+   "p": 0.56,
+   "pros": [
+    "Quote 5,00 · X 4,20 · 2 1,60: mercato senza margine al 59%",
+    "Modello Foresportia: Fiorentina al 48%",
+    "Modello sotto il 58%: niente scalata"
+   ],
+   "stato": "confermato",
+   "giorno": "2026-12-13",
+   "pick": "2",
+   "scalata": false
+  }
+ ],
+ "tris": {
+  "id": "t13",
+  "legs": [
+   "s13-int",
+   "s13-nap",
+   "s13-ars"
   ]
+ },
+ "scalate": [
+  {
+   "id": "pru",
+   "nome": "Prudente",
+   "desc": "Quote 1,40–1,50 · la più probabile del giorno",
+   "base": 50,
+   "n": 5,
+   "def": 0.64,
+   "cicli": [
+    {
+     "inizio": "2026-12-10",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-10",
+       "data": "Gio 10/12",
+       "ora": "18:45",
+       "desc": "AZ Alkmaar – Sturm Graz · vince l'AZ (1)",
+       "q": 1.42,
+       "p": 0.63,
+       "stato": "confermato",
+       "esito": "ok",
+       "risultato": "1-0"
+      },
+      {
+       "giorno": "2026-12-13",
+       "data": "13/12",
+       "ora": "15:00",
+       "desc": "Inter – Torino · Over 2,5",
+       "partita": "Inter – Torino",
+       "lega": "Serie A",
+       "pick": "Over 2,5",
+       "mercato": "Over/Under 2,5",
+       "q": 1.4,
+       "p": 0.68,
+       "stato": "confermato",
+       "esito": "wait",
+       "risultato": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ris",
+   "nome": "Rischiosa",
+   "desc": "Quote 1,50–1,70 · cresce più in fretta",
+   "base": 50,
+   "n": 5,
+   "def": 0.58,
+   "cicli": [
+    {
+     "inizio": "2026-12-10",
+     "fine": "sbagliata",
+     "fine_data": "2026-12-10",
+     "steps": [
+      {
+       "giorno": "2026-12-10",
+       "data": "Gio 10/12",
+       "ora": "18:45",
+       "desc": "Celje – Olympiacos · vince l'Olympiacos (2)",
+       "q": 1.53,
+       "p": 0.58,
+       "stato": "confermato",
+       "esito": "ko",
+       "risultato": "1-1"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-11",
+     "fine": "sbagliata",
+     "fine_data": "2026-12-11",
+     "steps": [
+      {
+       "giorno": "2026-12-11",
+       "data": "Sab 12/12",
+       "ora": "02:00",
+       "desc": "Spurs – Celtics (NBA Cup, finale) · vincono gli Spurs (1)",
+       "q": 1.68,
+       "p": 0.56,
+       "stato": "provvisorio",
+       "esito": "ko",
+       "risultato": "84-94",
+       "lega": "NBA",
+       "partita": "San Antonio Spurs – Boston Celtics",
+       "pick": "1",
+       "mercato": "Testa a testa"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-13",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-13",
+       "data": "13/12",
+       "ora": "20:45",
+       "desc": "Napoli – AC Milan · X2",
+       "partita": "Napoli – AC Milan",
+       "lega": "Serie A",
+       "pick": "X2",
+       "mercato": "Doppia chance",
+       "q": 1.57,
+       "p": 0.6,
+       "stato": "provvisorio",
+       "esito": "wait",
+       "risultato": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tri",
+   "nome": "Tris",
+   "desc": "Tre partite insieme · quota minima 3",
+   "base": 50,
+   "n": 3,
+   "def": 0.22,
+   "cicli": [
+    {
+     "inizio": "2026-12-10",
+     "fine": "sbagliata",
+     "fine_data": "2026-12-10",
+     "steps": [
+      {
+       "giorno": "2026-12-10",
+       "data": "Gio 10/12",
+       "ora": "18:45–21:00",
+       "desc": "AZ (1) + Leverkusen (1) + Olympiacos (2)",
+       "q": 3.15,
+       "p": 0.22,
+       "stato": "confermato",
+       "esito": "ko",
+       "risultato": "Celje-Olympiacos 1-1"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-11",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-13",
+       "data": "13/12",
+       "ora": "15:00",
+       "desc": "Inter Over 2,5 + Napoli–Milan X2 + Arsenal (1)",
+       "partita": "Inter + Napoli + Arsenal",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Serie A",
+         "partita": "Inter – Torino",
+         "pick": "Over 2,5",
+         "mercato": "Over/Under 2,5"
+        },
+        {
+         "lega": "Serie A",
+         "partita": "Napoli – AC Milan",
+         "pick": "X2",
+         "mercato": "Doppia chance"
+        },
+        {
+         "lega": "Premier League",
+         "partita": "Arsenal – AFC Bournemouth",
+         "pick": "1",
+         "mercato": "Esito finale 1X2"
+        }
+       ],
+       "q": 3.52,
+       "p": 0.241,
+       "stato": "confermato",
+       "esito": "wait",
+       "risultato": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "registro": [
+  {
+   "giorno": "2026-12-10",
+   "data": "10/12",
+   "desc": "AZ Alkmaar – Sturm Graz · 1",
+   "q": 1.42,
+   "p": 0.63,
+   "esito": "ok",
+   "risultato": "1-0"
+  },
+  {
+   "giorno": "2026-12-11",
+   "data": "11/12",
+   "desc": "NBA Cup, finale: San Antonio Spurs – Boston Celtics · 1",
+   "q": 1.68,
+   "p": 0.56,
+   "esito": "ko",
+   "risultato": "84-94"
+  },
+  {
+   "giorno": "2026-12-13",
+   "data": "13/12",
+   "desc": "Inter – Torino · Over 2,5",
+   "q": 1.4,
+   "p": 0.68,
+   "esito": "wait",
+   "risultato": ""
+  }
+ ]
 }
