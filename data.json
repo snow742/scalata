@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-13T00:25:00+01:00",
+ "aggiornato": "2026-12-13T05:20:00+01:00",
  "giorno": "2026-12-13",
  "titolo": "Consigli di domenica 13 dicembre",
  "consigli": [
@@ -20,12 +20,12 @@
    "pros": [
     "Over 1,40 · Under 3,00: mercato senza margine al 68%",
     "Modello KickOff: Over 2,5 al 68%",
-    "Torino solo 5 su 10 con 3+ gol: niente scalata"
+    "Inter in casa segna tanto: Over spinto dal mercato"
    ],
    "stato": "provvisorio",
    "giorno": "2026-12-13",
    "pick": "Over 2,5",
-   "scalata": false
+   "scalata": true
   },
   {
    "id": "s13-nap",
@@ -43,12 +43,12 @@
    "pros": [
     "X2 1,57 · quote 2,30 · 3,40 · 3,10: mercato al 59%",
     "Modello KickOff: X2 al 64%",
-    "Sotto la soglia della scalata (62%)"
+    "Rischiosa: quota 1,50–1,70 con probabilità sopra il 56%"
    ],
    "stato": "provvisorio",
    "giorno": "2026-12-13",
    "pick": "X2",
-   "scalata": false
+   "scalata": true
   },
   {
    "id": "s13-ars",
@@ -66,12 +66,12 @@
    "pros": [
     "Quote 1,60 · X 3,90 · 2 5,50: mercato senza margine al 59%",
     "Modelli: Foresportia 58%, KickOff 55%",
-    "Sotto la soglia della scalata (62%)"
+    "Arsenal in casa contro la Bournemouth"
    ],
    "stato": "provvisorio",
    "giorno": "2026-12-13",
    "pick": "1",
-   "scalata": false
+   "scalata": true
   },
   {
    "id": "s13-mod",
@@ -166,7 +166,14 @@
    "scalata": false
   }
  ],
- "tris": null,
+ "tris": {
+  "id": "t13",
+  "legs": [
+   "s13-int",
+   "s13-nap",
+   "s13-ars"
+  ]
+ },
  "scalate": [
   {
    "id": "pru",
@@ -191,6 +198,21 @@
        "stato": "confermato",
        "esito": "ok",
        "risultato": "1-0"
+      },
+      {
+       "giorno": "2026-12-13",
+       "data": "13/12",
+       "ora": "15:00",
+       "desc": "Inter – Torino · Over 2,5",
+       "partita": "Inter – Torino",
+       "lega": "Serie A",
+       "pick": "Over 2,5",
+       "mercato": "Over/Under 2,5",
+       "q": 1.4,
+       "p": 0.68,
+       "stato": "provvisorio",
+       "esito": "wait",
+       "risultato": ""
       }
      ]
     }
@@ -248,7 +270,23 @@
      "inizio": "2026-12-13",
      "fine": null,
      "fine_data": null,
-     "steps": []
+     "steps": [
+      {
+       "giorno": "2026-12-13",
+       "data": "13/12",
+       "ora": "20:45",
+       "desc": "Napoli – AC Milan · X2",
+       "partita": "Napoli – AC Milan",
+       "lega": "Serie A",
+       "pick": "X2",
+       "mercato": "Doppia chance",
+       "q": 1.57,
+       "p": 0.6,
+       "stato": "provvisorio",
+       "esito": "wait",
+       "risultato": ""
+      }
+     ]
     }
    ]
   },
@@ -282,7 +320,43 @@
      "inizio": "2026-12-11",
      "fine": null,
      "fine_data": null,
-     "steps": []
+     "steps": [
+      {
+       "giorno": "2026-12-13",
+       "data": "13/12",
+       "ora": "15:00",
+       "desc": "Inter Over 2,5 + Napoli–Milan X2 + Arsenal (1)",
+       "partita": "Inter + Napoli + Arsenal",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Serie A",
+         "partita": "Inter – Torino",
+         "pick": "Over 2,5",
+         "mercato": "Over/Under 2,5"
+        },
+        {
+         "lega": "Serie A",
+         "partita": "Napoli – AC Milan",
+         "pick": "X2",
+         "mercato": "Doppia chance"
+        },
+        {
+         "lega": "Premier League",
+         "partita": "Arsenal – AFC Bournemouth",
+         "pick": "1",
+         "mercato": "Esito finale 1X2"
+        }
+       ],
+       "q": 3.52,
+       "p": 0.241,
+       "stato": "provvisorio",
+       "esito": "wait",
+       "risultato": ""
+      }
+     ]
     }
    ]
   }
@@ -305,6 +379,15 @@
    "p": 0.56,
    "esito": "ko",
    "risultato": "84-94"
+  },
+  {
+   "giorno": "2026-12-13",
+   "data": "13/12",
+   "desc": "Inter – Torino · Over 2,5",
+   "q": 1.4,
+   "p": 0.68,
+   "esito": "wait",
+   "risultato": ""
   }
  ]
 }
