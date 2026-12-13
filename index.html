@@ -53,6 +53,7 @@ h2.h small{font:500 12px Inter,sans-serif;color:var(--mut)}
 .bal .big{font-size:44px;line-height:1}
 .bal .sub{display:flex;gap:14px;font-size:13px;color:var(--mut);margin-top:4px;flex-wrap:wrap}
 .bal .sub b{color:var(--ink)}
+.parte{margin-top:8px;background:var(--card2);border-radius:12px;padding:10px}.parte .k{font-size:13px;color:var(--mut);margin-bottom:6px}.parte .row{margin:0}.parte input{flex:1;min-width:0}
 .minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:12px}
 .mini{background:var(--card2);border-radius:10px;padding:6px 8px;font-size:12px;color:var(--mut)}
 .mini .num{display:block;font-size:20px;color:var(--ink)}
@@ -188,7 +189,9 @@ tr.mh td{background:var(--card2);font-weight:700}
 <main class="wrap" id="p-reg" hidden>
   <h2 class="h">Registro</h2>
   <div class="kp" id="kp"></div>
-  <h2 class="h">Ogni mese <small>50 € a partenza, incasso se riesce</small></h2>
+  <h2 class="h">Resoconto dell'app <small>se avessi giocato tutto</small></h2>
+  <div class="box" id="reso"></div>
+  <h2 class="h">Ogni mese, scalate dell'app <small>50 € a partenza</small></h2>
   <div class="box" style="overflow-x:auto"><table><thead><tr><th>Scalata</th><th class="n">Riuscite</th><th class="n">Spesi</th><th class="n">Vinti</th><th class="n">Saldo</th></tr></thead><tbody id="mesi"></tbody></table></div>
   <h2 class="h">Tutti gli step</h2>
   <div class="box" id="all"></div>
@@ -201,10 +204,10 @@ tr.mh td{background:var(--card2);font-weight:700}
   <h2 class="h">Come funziona</h2>
   <div class="sc">
     <p><b>Tre scalate automatiche</b>, tutte da 50 € e all-in: <b>Prudente</b> (quote 1,40–1,50), <b>Rischiosa</b> (1,50–1,70) e <b>Tris</b> (tre partite, quota minima 3). Un solo step al giorno.</p>
-    <p><b>Ogni giorno</b>: alle 8 arrivano gli step provvisori, qualche ora prima della partita vengono confermati o cambiati, a fine partita segnati centrati o sbagliati. Se una scalata riesce o salta, riparte il giorno dopo da 50 €.</p>
-    <p><b>Mercati</b>: 1X2, doppia chance, GG/NG, over/under, multigol e per l'NBA vincente, handicap e punti. Sempre quote da 1,40 in su.</p><p><b>Solo giocate da scalata</b>: nei Consigli compaiono solo quelle che superano i controlli (almeno 62%, 65% per i gol, e mercato e statistiche d'accordo). Le altre vengono scartate.</p>
+    <p><b>Ogni giorno</b>: subito dopo mezzanotte arrivano gli step provvisori, qualche ora prima della partita vengono confermati o cambiati, a fine partita segnati centrati o sbagliati. Se una scalata riesce o salta, riparte il giorno dopo da 50 €.</p>
+    <p><b>Mercati</b>: 1X2, doppia chance, GG/NG, over/under, multigol e per l'NBA vincente, handicap e punti. Sempre quote da 1,40 in su.</p><p><b>Solo giocate da scalata</b>: nei Consigli compaiono solo quelle che superano i controlli (almeno 60%, 62% per i gol, e statistiche che non vanno contro). Le altre vengono scartate.</p>
     <p><b>Probabilità</b>: 75% dal mercato senza margine e 25% dai modelli statistici. <b>Quota giusta</b> = 1 ÷ probabilità: se Millennium paga meno, la giocata non conviene.</p>
-    <p>Se nessuna giocata è abbastanza sicura, quel giorno la scalata non gioca.</p><p><b>Live</b>: con l'app aperta, ogni 45 secondi vedi punteggio, minuto e se la giocata per ora è presa o no. L'esito ufficiale lo segna poi l'aggiornamento orario.</p>
+    <p><b>Le mie scalate</b>: dopo uno step centrato puoi mettere da parte una parte della cassa; il prossimo step gioca il resto. Il tuo saldo conta solo le scalate che segui e le tue; nel Registro il resoconto mostra quanto avresti fatto giocando tutte quelle dell'app.</p><p><b>Live</b>: con l'app aperta, ogni 45 secondi vedi punteggio, minuto e se la giocata per ora è presa o no. L'esito ufficiale lo segna poi l'aggiornamento orario.</p>
   </div>
 </main>
 
@@ -224,7 +227,7 @@ nav.bar button[aria-current=page]{color:var(--acc);font-weight:700}
 
 <script>
 {
-const EMBED={"versione": 1, "aggiornato": "2026-12-12T12:15:00+01:00", "giorno": "2026-12-12", "titolo": "Consigli di sabato 12 dicembre", "consigli": [{"id": "s12-psg", "lega": "Ligue 1", "fase": "Giornata 16", "data": "Sab 12/12", "ora": "17:15", "casa": "Paris Saint-Germain", "osp": "Paris FC", "mercato": "Esito finale 1X2", "gioco": "Vince il PSG", "segno": "1", "q": 1.56, "p": 0.64, "pros": ["Quota stimata dalla probabilità del 64%: verifica su Millennium", "PSG in casa contro una neopromossa, ma la prudenza è d'obbligo", "Sotto la soglia della scalata: modelli non ancora verificati"], "stato": "provvisorio", "giorno": "2026-12-12", "pick": "1", "scalata": false}, {"id": "s12-bet", "lega": "Liga", "fase": "Giornata 18", "data": "Sab 12/12", "ora": "21:00", "casa": "Real Betis Seville", "osp": "Racing Santander", "mercato": "Esito finale 1X2", "gioco": "Vince il Betis", "segno": "1", "q": 1.53, "p": 0.65, "pros": ["Quota stimata dalla probabilità del 65%: verifica su Millennium", "Betis favorito in casa", "Sotto la soglia della scalata: modelli non ancora verificati"], "stato": "provvisorio", "giorno": "2026-12-12", "pick": "1", "scalata": false}, {"id": "s12-com", "lega": "Serie A", "fase": "Giornata 15", "data": "Sab 12/12", "ora": "20:45", "casa": "Como 1907", "osp": "Bologna FC", "mercato": "Esito finale 1X2", "gioco": "Vince il Como", "segno": "1", "q": 1.64, "p": 0.61, "pros": ["Quota stimata dalla probabilità del 61%: verifica su Millennium", "Como favorito in casa", "Sotto la soglia della scalata: modelli non ancora verificati"], "stato": "provvisorio", "giorno": "2026-12-12", "pick": "1", "scalata": false}, {"id": "s12-mci", "lega": "Premier League", "fase": "Giornata 16", "data": "Sab 12/12", "ora": "18:30", "casa": "Manchester City", "osp": "Chelsea FC", "mercato": "Esito finale 1X2", "gioco": "Vince il City", "segno": "1", "q": 1.71, "p": 0.59, "pros": ["Quota stimata dalla probabilità del 59%: verifica su Millennium", "Il pareggio pesa per circa il 21%", "Sotto la soglia della scalata"], "stato": "provvisorio", "giorno": "2026-12-12", "pick": "1", "scalata": false}, {"id": "s12-vil", "lega": "Liga", "fase": "Giornata 18", "data": "Sab 12/12", "ora": "16:15", "casa": "Villarreal CF", "osp": "Rayo Vallecano", "mercato": "Esito finale 1X2", "gioco": "Vince il Villarreal", "segno": "1", "q": 1.75, "p": 0.57, "pros": ["Quota stimata dalla probabilità del 57%: verifica su Millennium", "Villarreal favorito in casa", "Sotto la soglia della scalata"], "stato": "provvisorio", "giorno": "2026-12-12", "pick": "1", "scalata": false}, {"id": "s12-bre", "lega": "Ligue 1", "fase": "Giornata 16", "data": "Sab 12/12", "ora": "20:45", "casa": "Stade Brest 29", "osp": "ESTAC Troyes", "mercato": "Esito finale 1X2", "gioco": "Vince il Brest", "segno": "1", "q": 1.84, "p": 0.55, "pros": ["Quota stimata dalla probabilità del 55%: verifica su Millennium", "Brest favorito in casa, ma l'incertezza è alta", "Sotto la soglia della scalata"], "stato": "provvisorio", "giorno": "2026-12-12", "pick": "1", "scalata": false}], "tris": null, "scalate": [{"id": "pru", "nome": "Prudente", "desc": "Quote 1,40–1,50 · la più probabile del giorno", "base": 50, "n": 5, "def": 0.64, "cicli": [{"inizio": "2026-12-10", "fine": null, "fine_data": null, "steps": [{"giorno": "2026-12-10", "data": "Gio 10/12", "ora": "18:45", "desc": "AZ Alkmaar – Sturm Graz · vince l'AZ (1)", "q": 1.42, "p": 0.63, "stato": "confermato", "esito": "ok", "risultato": "1-0"}]}]}, {"id": "ris", "nome": "Rischiosa", "desc": "Quote 1,50–1,70 · cresce più in fretta", "base": 50, "n": 5, "def": 0.58, "cicli": [{"inizio": "2026-12-10", "fine": "sbagliata", "fine_data": "2026-12-10", "steps": [{"giorno": "2026-12-10", "data": "Gio 10/12", "ora": "18:45", "desc": "Celje – Olympiacos · vince l'Olympiacos (2)", "q": 1.53, "p": 0.58, "stato": "confermato", "esito": "ko", "risultato": "1-1"}]}, {"inizio": "2026-12-11", "fine": null, "fine_data": null, "steps": [{"giorno": "2026-12-11", "data": "Sab 12/12", "ora": "02:00", "desc": "Spurs – Celtics (NBA Cup, finale) · vincono gli Spurs (1)", "q": 1.68, "p": 0.56, "stato": "provvisorio", "esito": "wait", "risultato": null, "lega": "NBA", "partita": "San Antonio Spurs – Boston Celtics", "pick": "1", "mercato": "Testa a testa"}]}]}, {"id": "tri", "nome": "Tris", "desc": "Tre partite insieme · quota minima 3", "base": 50, "n": 3, "def": 0.22, "cicli": [{"inizio": "2026-12-10", "fine": "sbagliata", "fine_data": "2026-12-10", "steps": [{"giorno": "2026-12-10", "data": "Gio 10/12", "ora": "18:45–21:00", "desc": "AZ (1) + Leverkusen (1) + Olympiacos (2)", "q": 3.15, "p": 0.22, "stato": "confermato", "esito": "ko", "risultato": "Celje-Olympiacos 1-1"}]}, {"inizio": "2026-12-11", "fine": null, "fine_data": null, "steps": []}]}], "registro": [{"giorno": "2026-12-10", "data": "10/12", "desc": "AZ Alkmaar – Sturm Graz · 1", "q": 1.42, "p": 0.63, "esito": "ok", "risultato": "1-0"}, {"giorno": "2026-12-11", "data": "11/12", "desc": "NBA Cup, finale: San Antonio Spurs – Boston Celtics · 1", "q": 1.68, "p": 0.56, "esito": "ko", "risultato": "84-94"}]};
+const EMBED={"versione": 1, "aggiornato": "2026-12-13T05:20:00+01:00", "giorno": "2026-12-13", "titolo": "Consigli di domenica 13 dicembre", "consigli": [{"id": "s13-int", "lega": "Serie A", "fase": "Giornata 15", "data": "Dom 13/12", "ora": "15:00", "casa": "Inter", "osp": "Torino", "mercato": "Over/Under 2,5", "gioco": "Almeno 3 gol", "segno": "Over 2,5", "q": 1.4, "p": 0.68, "pros": ["Over 1,40 · Under 3,00: mercato senza margine al 68%", "Modello KickOff: Over 2,5 al 68%", "Inter in casa segna tanto: Over spinto dal mercato"], "stato": "provvisorio", "giorno": "2026-12-13", "pick": "Over 2,5", "scalata": true}, {"id": "s13-nap", "lega": "Serie A", "fase": "Giornata 15", "data": "Dom 13/12", "ora": "20:45", "casa": "Napoli", "osp": "AC Milan", "mercato": "Doppia chance", "gioco": "Il Milan non perde", "segno": "X2", "q": 1.57, "p": 0.6, "pros": ["X2 1,57 · quote 2,30 · 3,40 · 3,10: mercato al 59%", "Modello KickOff: X2 al 64%", "Rischiosa: quota 1,50–1,70 con probabilità sopra il 56%"], "stato": "provvisorio", "giorno": "2026-12-13", "pick": "X2", "scalata": true}, {"id": "s13-ars", "lega": "Premier League", "fase": "Giornata 15", "data": "Dom 13/12", "ora": "15:00", "casa": "Arsenal", "osp": "AFC Bournemouth", "mercato": "Esito finale 1X2", "gioco": "Vince l'Arsenal", "segno": "1", "q": 1.6, "p": 0.59, "pros": ["Quote 1,60 · X 3,90 · 2 5,50: mercato senza margine al 59%", "Modelli: Foresportia 58%, KickOff 55%", "Arsenal in casa contro la Bournemouth"], "stato": "provvisorio", "giorno": "2026-12-13", "pick": "1", "scalata": true}, {"id": "s13-mod", "lega": "Serie B", "fase": "Giornata 17", "data": "Dom 13/12", "ora": "19:30", "casa": "Modena", "osp": "Catanzaro", "mercato": "Esito finale 1X2", "gioco": "Vince il Modena", "segno": "1", "q": 1.44, "p": 0.59, "pros": ["Quote 1,44 · X 4,20 · 2 6,00: mercato senza margine al 63%", "Modello Foresportia: Modena solo al 45,5%", "Mercato e modello in disaccordo: niente scalata"], "stato": "provvisorio", "giorno": "2026-12-13", "pick": "1", "scalata": false}, {"id": "s13-bri", "lega": "Premier League", "fase": "Giornata 15", "data": "Dom 13/12", "ora": "15:00", "casa": "Brighton & Hove Albion", "osp": "Everton", "mercato": "Esito finale 1X2", "gioco": "Vince il Brighton", "segno": "1", "q": 1.73, "p": 0.58, "pros": ["Quote 1,73 · X 3,80 · 2 4,75: mercato senza margine al 55%", "Modello KickOff: Brighton al 67%", "Mercato sotto il 58%: niente scalata"], "stato": "provvisorio", "giorno": "2026-12-13", "pick": "1", "scalata": false}, {"id": "s13-rso", "lega": "Liga", "fase": "Giornata 16", "data": "Dom 13/12", "ora": "18:30", "casa": "Real Sociedad", "osp": "Getafe", "mercato": "Esito finale 1X2", "gioco": "Vince la Real Sociedad", "segno": "1", "q": 1.53, "p": 0.57, "pros": ["Quote 1,53 · X 4,20 · 2 6,00: mercato senza margine al 62%", "Modello Foresportia: Real al 44%, pareggio 35%", "Mercato e modello in disaccordo: niente scalata"], "stato": "provvisorio", "giorno": "2026-12-13", "pick": "1", "scalata": false}, {"id": "s13-par", "lega": "Serie A", "fase": "Giornata 15", "data": "Dom 13/12", "ora": "18:00", "casa": "Parma", "osp": "Fiorentina", "mercato": "Esito finale 1X2", "gioco": "Vince la Fiorentina", "segno": "2", "q": 1.6, "p": 0.56, "pros": ["Quote 5,00 · X 4,20 · 2 1,60: mercato senza margine al 59%", "Modello Foresportia: Fiorentina al 48%", "Modello sotto il 58%: niente scalata"], "stato": "provvisorio", "giorno": "2026-12-13", "pick": "2", "scalata": false}], "tris": {"id": "t13", "legs": ["s13-int", "s13-nap", "s13-ars"]}, "scalate": [{"id": "pru", "nome": "Prudente", "desc": "Quote 1,40–1,50 · la più probabile del giorno", "base": 50, "n": 5, "def": 0.64, "cicli": [{"inizio": "2026-12-10", "fine": null, "fine_data": null, "steps": [{"giorno": "2026-12-10", "data": "Gio 10/12", "ora": "18:45", "desc": "AZ Alkmaar – Sturm Graz · vince l'AZ (1)", "q": 1.42, "p": 0.63, "stato": "confermato", "esito": "ok", "risultato": "1-0"}, {"giorno": "2026-12-13", "data": "13/12", "ora": "15:00", "desc": "Inter – Torino · Over 2,5", "partita": "Inter – Torino", "lega": "Serie A", "pick": "Over 2,5", "mercato": "Over/Under 2,5", "q": 1.4, "p": 0.68, "stato": "provvisorio", "esito": "wait", "risultato": ""}]}]}, {"id": "ris", "nome": "Rischiosa", "desc": "Quote 1,50–1,70 · cresce più in fretta", "base": 50, "n": 5, "def": 0.58, "cicli": [{"inizio": "2026-12-10", "fine": "sbagliata", "fine_data": "2026-12-10", "steps": [{"giorno": "2026-12-10", "data": "Gio 10/12", "ora": "18:45", "desc": "Celje – Olympiacos · vince l'Olympiacos (2)", "q": 1.53, "p": 0.58, "stato": "confermato", "esito": "ko", "risultato": "1-1"}]}, {"inizio": "2026-12-11", "fine": "sbagliata", "fine_data": "2026-12-11", "steps": [{"giorno": "2026-12-11", "data": "Sab 12/12", "ora": "02:00", "desc": "Spurs – Celtics (NBA Cup, finale) · vincono gli Spurs (1)", "q": 1.68, "p": 0.56, "stato": "provvisorio", "esito": "ko", "risultato": "84-94", "lega": "NBA", "partita": "San Antonio Spurs – Boston Celtics", "pick": "1", "mercato": "Testa a testa"}]}, {"inizio": "2026-12-13", "fine": null, "fine_data": null, "steps": [{"giorno": "2026-12-13", "data": "13/12", "ora": "20:45", "desc": "Napoli – AC Milan · X2", "partita": "Napoli – AC Milan", "lega": "Serie A", "pick": "X2", "mercato": "Doppia chance", "q": 1.57, "p": 0.6, "stato": "provvisorio", "esito": "wait", "risultato": ""}]}]}, {"id": "tri", "nome": "Tris", "desc": "Tre partite insieme · quota minima 3", "base": 50, "n": 3, "def": 0.22, "cicli": [{"inizio": "2026-12-10", "fine": "sbagliata", "fine_data": "2026-12-10", "steps": [{"giorno": "2026-12-10", "data": "Gio 10/12", "ora": "18:45–21:00", "desc": "AZ (1) + Leverkusen (1) + Olympiacos (2)", "q": 3.15, "p": 0.22, "stato": "confermato", "esito": "ko", "risultato": "Celje-Olympiacos 1-1"}]}, {"inizio": "2026-12-11", "fine": null, "fine_data": null, "steps": [{"giorno": "2026-12-13", "data": "13/12", "ora": "15:00", "desc": "Inter Over 2,5 + Napoli–Milan X2 + Arsenal (1)", "partita": "Inter + Napoli + Arsenal", "lega": "Mix", "pick": "Tris", "mercato": "Tris", "legs": [{"lega": "Serie A", "partita": "Inter – Torino", "pick": "Over 2,5", "mercato": "Over/Under 2,5"}, {"lega": "Serie A", "partita": "Napoli – AC Milan", "pick": "X2", "mercato": "Doppia chance"}, {"lega": "Premier League", "partita": "Arsenal – AFC Bournemouth", "pick": "1", "mercato": "Esito finale 1X2"}], "q": 3.52, "p": 0.241, "stato": "provvisorio", "esito": "wait", "risultato": ""}]}]}], "registro": [{"giorno": "2026-12-10", "data": "10/12", "desc": "AZ Alkmaar – Sturm Graz · 1", "q": 1.42, "p": 0.63, "esito": "ok", "risultato": "1-0"}, {"giorno": "2026-12-11", "data": "11/12", "desc": "NBA Cup, finale: San Antonio Spurs – Boston Celtics · 1", "q": 1.68, "p": 0.56, "esito": "ko", "risultato": "84-94"}, {"giorno": "2026-12-13", "data": "13/12", "desc": "Inter – Torino · Over 2,5", "q": 1.4, "p": 0.68, "esito": "wait", "risultato": ""}]};
 const $=id=>document.getElementById(id);
 const f2=n=>Number(n).toFixed(2).replace(".",",");
 const pc=n=>Math.round(n*100)+"%";
@@ -322,6 +325,19 @@ async function pullLive(){
 }
 
 function cycles(s){return s.cicli||[]}
+/* Le mie: cassa all-in, meno i soldi messi da parte dopo uno step centrato */
+function mieCash(cassa0,h){let c=cassa0,par=0,lost=false,done=0;for(const x of h){if(x.esito==="ok"){c*=x.q;done++;const t=Math.min(c,+x.parte||0);c-=t;par+=t}if(x.esito==="ko"){lost=true;c=0}}return{c,par,lost,done}}
+const seguiDa=k=>st.segui[k]===1||st.segui[k]===true?"0000-00-00":st.segui[k];
+/* Quello che hai davvero giocato: scalate automatiche seguite (dal giorno in cui le segui) + le tue */
+function realRows(){
+  const R=[];const add=(m,chi,spesi,vinti,cash)=>R.push({m,chi,spesi,vinti,cash});
+  (D.scalate||[]).forEach(s=>{if(!st.segui[s.id])return;const da=seguiDa(s.id);cycles(s).forEach(cy=>{if(cy.inizio<da||!cy.steps.length)return;
+    add(cy.inizio.slice(0,7),s.nome,s.base,cy.fine==="riuscita"?cy.steps.reduce((x,y)=>x*y.q,s.base):0,cy.fine?0:cashOf(s,cy))})});
+  st.mie.forEach(m=>[...(m.storia||[]),{cassa0:m.cassa0,h:m.h,inizio:m.inizio,n:m.n}].forEach(r=>{if(!r.h.length)return;
+    const x=mieCash(r.cassa0,r.h),fine=x.lost||x.done>=(r.n||m.n);
+    add((r.inizio||r.h[0].giorno||todayISO()).slice(0,7),m.nome,r.cassa0,x.par+(fine&&!x.lost?x.c:0),fine?0:x.c)}));
+  return R;
+}
 function cur(s){const c=cycles(s);return c[c.length-1]||{steps:[]}}
 function cashOf(s,cy){let c=s.base;for(const x of cy.steps){if(x.esito==="ok")c*=x.q;if(x.esito==="ko")return 0}return c}
 
@@ -339,12 +355,13 @@ const MESI=["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","ag
 const mese=m=>{const[y,n]=m.split("-");return MESI[+n-1]+" "+y};
 
 function renderOggi(){
-  const m=todayISO().slice(0,7),R=monthRows().filter(r=>r.m===m);
-  const sp=R.reduce((a,r)=>a+r.spesi,0),vi=R.reduce((a,r)=>a+r.vinti,0);
-  const inGioco=(D.scalate||[]).reduce((a,s)=>{const cy=cur(s);return a+(cy.fine?0:cashOf(s,cy))},0);
-  $("bal").innerHTML=`<div class="k">Saldo di ${mese(m).split(" ")[0]}</div><div class="big num">${sg(vi-sp)}</div>
-   <div class="sub"><span>Spesi <b>${eur(sp)}</b></span><span>Vinti <b>${eur(vi)}</b></span><span>In gioco <b>${eur(inGioco)}</b></span></div><div class="sub" style="margin-top:2px">Ogni partenza conta 50 € spesi; le scalate ancora aperte sono «in gioco».</div>
-   <div class="minis">${(D.scalate||[]).map(s=>{const r=R.find(x=>x.n===s.nome)||{spesi:0,vinti:0,ok:0,part:0};return `<div class="mini">${esc(s.nome)}<span class="num">${sg(r.vinti-r.spesi)}</span>${r.ok} riuscite su ${r.part}</div>`}).join("")}</div>`;
+  const m=todayISO().slice(0,7),RR=realRows().filter(r=>r.m===m);
+  const sp=RR.reduce((a,r)=>a+r.spesi,0),vi=RR.reduce((a,r)=>a+r.vinti,0),inGioco=RR.reduce((a,r)=>a+r.cash,0);
+  const chi=[...new Set(RR.map(r=>r.chi))];
+  $("bal").innerHTML=`<div class="k">Il tuo saldo di ${mese(m).split(" ")[0]}</div><div class="big num">${sg(vi-sp)}</div>
+   <div class="sub"><span>Spesi <b>${eur(sp)}</b></span><span>Vinti <b>${eur(vi)}</b></span><span>In gioco <b>${eur(inGioco)}</b></span></div><div class="sub" style="margin-top:2px">${chi.length?"Solo quello che hai giocato: le scalate che segui e le tue. I soldi messi da parte contano come vinti.":"Ancora niente: segui una scalata automatica o gioca una tua."}</div>
+   ${chi.length?`<div class="minis">${chi.map(n=>{const L=RR.filter(r=>r.chi===n);return `<div class="mini">${esc(n)}<span class="num">${sg(L.reduce((a,r)=>a+r.vinti-r.spesi,0))}</span>${L.length} partit${L.length===1?"a":"e"}</div>`}).join("")}</div>`:""}
+   <button class="link" data-go="reg" style="margin:8px 0 0;padding:0;text-align:left">Resoconto: se avessi giocato tutte le scalate dell'app →</button>`;
   const today=todayISO();
   const list=(D.scalate||[]).slice().sort((a,b)=>(st.segui[b.id]?1:0)-(st.segui[a.id]?1:0));
   $("today").innerHTML=list.map(s=>{
@@ -423,15 +440,16 @@ function addForm(i){
 }
 function renderMie(){
   $("mie").innerHTML=st.mie.length?st.mie.map((m,i)=>{
-    let cash=m.cassa0,lost=false,done=0;m.h.forEach(h=>{if(h.esito==="ok"){cash*=h.q;done++}if(h.esito==="ko")lost=true});
+    const X=mieCash(m.cassa0,m.h),cash=X.c,lost=X.lost,done=X.done;
     const last=m.h[m.h.length-1],wait=last&&last.esito==="wait",closed=lost||done===m.n;
+    const parte=!closed&&!wait&&last&&last.esito==="ok"?`<form class="parte" data-parte="${i}" novalidate><div class="k">Vuoi mettere qualcosa da parte prima del prossimo step?</div><div class="row"><input name="eur" type="text" inputmode="decimal" autocomplete="off" placeholder="€ da parte" value="${last.parte?f2(last.parte):""}"><button class="pri" type="submit">${last.parte?"Cambia":"Sì, metti da parte"}</button>${last.parte?`<button type="button" data-noparte="${i}">Togli</button>`:""}</div></form>`:"";
     const road=Array.from({length:m.n},(_,j)=>{const y=m.h[j];const cls=y?(y.esito==="ok"?"ok":y.esito==="ko"?"ko":"cur"):"";return `<div class="rs ${cls}">Step ${j+1}<span class="num">${y?(y.esito==="ko"?"✗":f2(y.q)):"–"}</span></div>`}).join("");
     const act=closed?`<div class="banner ${lost?"ko":"ok"}">${lost?"Sbagliata":"Riuscita! "+eur(cash)}</div><div class="row"><button class="pri" data-again="${i}">Ricomincia</button><button data-pop="${i}">Togli ultimo step</button><button data-del="${i}">Elimina</button></div>`
       :wait?`<div class="row"><button class="pri" data-esito="ok" data-i="${i}">Centrata</button><button data-esito="ko" data-i="${i}">Sbagliata</button><button data-pop="${i}">Togli step</button></div>`
-      :(openAdd===i?addForm(i):`<div class="row"><button class="pri" data-open="${i}">+ Aggiungi step</button>${m.h.length?`<button data-pop="${i}">Togli ultimo</button>`:""}<button data-del="${i}">Elimina</button></div><p class="mk" style="margin:6px 0 0">Oppure tocca «Usa» su un consiglio.</p>`);
+      :parte+(openAdd===i?addForm(i):`<div class="row"><button class="pri" data-open="${i}">+ Aggiungi step</button>${m.h.length?`<button data-pop="${i}">Togli ultimo</button>`:""}<button data-del="${i}">Elimina</button></div><p class="mk" style="margin:6px 0 0">Oppure tocca «Usa» su un consiglio.</p>`);
     return `<div class="sc"><div class="t"><b>${esc(m.nome)}</b><small>${m.n} step · all-in da ${eur(m.cassa0)}</small></div><div class="road" style="grid-template-columns:repeat(${m.n},minmax(0,1fr))">${road}</div>
-     <div class="cash"><div><small style="text-align:left;display:block">Cassa</small><span class="num">${eur(lost?0:cash)}</span></div><small>${wait?"Punti "+eur(cash)+" · se centra <b>"+eur(cash*last.q)+"</b>":""}</small></div>
-     <div class="hist">${m.h.map((y,j)=>{const g=parse(y);return `<div><em>${j+1}</em><span>${esc(g.partita)}${g.pick?` · <b>${esc(g.pick)}</b>`:""} <span class="mk">a ${f2(y.q)}${y.risultato?" · "+esc(y.risultato):""}</span></span>${stTag(y)}</div>`}).join("")}</div>
+     <div class="cash"><div><small style="text-align:left;display:block">Cassa</small><span class="num">${eur(lost?0:cash)}</span></div><small>${wait?"Punti "+eur(cash)+" · se centra <b>"+eur(cash*last.q)+"</b>":""}${X.par?`<span style="display:block">Messi da parte <b>${eur(X.par)}</b></span>`:""}${(m.storia||[]).length?`<span style="display:block">Giocata già ${m.storia.length} volt${m.storia.length===1?"a":"e"} prima</span>`:""}</small></div>
+     <div class="hist">${m.h.map((y,j)=>{const g=parse(y);return `<div><em>${j+1}</em><span>${esc(g.partita)}${g.pick?` · <b>${esc(g.pick)}</b>`:""} <span class="mk">a ${f2(y.q)}${y.risultato?" · "+esc(y.risultato):""}</span></span>${stTag(y)}</div>${y.parte?`<div><em></em><span class="mk">↳ messi da parte ${eur(y.parte)}</span></div>`:""}`}).join("")}</div>
      ${wait?`<div style="margin:8px -14px 0">${liveRow(last)}</div>`:""}${act}</div>`;
   }).join(""):`<div class="box none">Nessuna scalata tua. Creane una qui sopra.</div>`;
 }
@@ -440,47 +458,57 @@ function renderReg(){
   const all=[];(D.scalate||[]).forEach(s=>cycles(s).forEach(cy=>cy.steps.forEach(x=>all.push([s,x]))));
   const done=all.filter(([,x])=>x.esito!=="wait"),ok=done.filter(([,x])=>x.esito==="ok").length;
   const att=done.length?done.reduce((a,[,x])=>a+x.p,0)/done.length:0;
-  $("kp").innerHTML=`<div>Step centrati<span class="num">${done.length?pc(ok/done.length):"—"}</span>${ok} su ${done.length}${done.length?" · attesi "+pc(att):""}</div><div>Saldo totale<span class="num">${sg(monthRows().reduce((a,r)=>a+r.vinti-r.spesi,0))}</span>da quando è partita</div>`;
+  $("kp").innerHTML=`<div>Step centrati<span class="num">${done.length?pc(ok/done.length):"—"}</span>${ok} su ${done.length}${done.length?" · attesi "+pc(att):""}</div><div>Il tuo saldo<span class="num">${sg(realRows().reduce((a,r)=>a+r.vinti-r.spesi,0))}</span>scalate seguite e tue</div>`;
+  const mio=realRows().reduce((a,r)=>a+r.vinti-r.spesi,0);
+  const Sc=(D.scalate||[]).map(s=>{const C=cycles(s).filter(c=>c.fine),ok=C.filter(c=>c.fine==="riuscita");const sp=C.length*s.base,vi=ok.reduce((a,c)=>a+c.steps.reduce((x,y)=>x*y.q,s.base),0);return{id:s.id,n:s.nome,tot:C.length,ok:ok.length,ko:C.length-ok.length,sp,vi}});
+  const T=Sc.reduce((a,r)=>({tot:a.tot+r.tot,ok:a.ok+r.ok,ko:a.ko+r.ko,sp:a.sp+r.sp,vi:a.vi+r.vi}),{tot:0,ok:0,ko:0,sp:0,vi:0});
+  $("reso").innerHTML=`<div class="num" style="font-size:34px;line-height:1.1">${sg(T.vi-T.sp)}</div><div class="mk" style="margin:4px 0 8px">${T.tot} scalate completate dall'app: <b>${T.ok} riuscite</b> e <b>${T.ko} sbagliate</b>. Spesi ${eur(T.sp)}, vinti ${eur(T.vi)}.</div>
+   <table><thead><tr><th>Scalata</th><th class="n">Riuscite</th><th class="n">Sbagliate</th><th class="n">Saldo</th></tr></thead><tbody>${Sc.map(r=>`<tr><td>${esc(r.n)}${st.segui[r.id]?" ★":""}</td><td class="n num">${r.ok}</td><td class="n num">${r.ko}</td><td class="n num">${sg(r.vi-r.sp)}</td></tr>`).join("")}</tbody></table>
+   <div class="mk" style="margin-top:8px">Tu, con quello che hai giocato davvero: <b>${sg(mio)}</b>. ★ = le scalate che segui. Quelle ancora in corso non sono contate.</div>`;
   const R=monthRows(),ms=[...new Set(R.map(r=>r.m))].sort().reverse();
   $("mesi").innerHTML=ms.length?ms.map(m=>{const L=R.filter(r=>r.m===m),s=L.reduce((a,r)=>a+r.vinti-r.spesi,0);return `<tr class="mh"><td colspan="4">${mese(m)}</td><td class="n num">${sg(s)}</td></tr>`+L.map(r=>`<tr><td>${esc(r.n)}</td><td class="n num">${r.ok} su ${r.part}</td><td class="n num">${eur(r.spesi)}</td><td class="n num">${eur(r.vinti)}</td><td class="n num">${sg(r.vinti-r.spesi)}</td></tr>`).join("")}).join(""):`<tr><td colspan="5">Ancora niente.</td></tr>`;
   $("all").innerHTML=all.length?all.slice().reverse().map(([s,x])=>{const g=parse(x);return `<div class="res">${x.esito==="wait"?`<span class="ic" style="border:1px solid var(--line)">·</span>`:`<span class="ic ${x.esito}">${x.esito==="ok"?"✓":"✗"}</span>`}<div><div class="mt" style="font-size:14px">${esc(g.partita)}</div><div class="lg">${esc(s.nome)} · ${esc(x.data||x.giorno)} · ${esc(g.pick)} a ${f2(x.q)}</div></div><b class="num" style="font-size:16px">${esc(x.risultato||"")}</b></div>`}).join(""):`<div class="none">Ancora niente.</div>`;
 }
 
 function all(){renderTop();renderOggi();renderCons();renderScal();renderMie();renderReg()}
-function go(p){st.pg=p;PAGES.forEach(x=>$("p-"+x).hidden=x!==p);document.querySelectorAll("nav.bar button").forEach(b=>b.toggleAttribute("aria-current",b.dataset.go===p));if(document.querySelector("nav.bar button[aria-current]"))document.querySelector("nav.bar button[aria-current]").setAttribute("aria-current","page");window.scrollTo({top:0});save()}
+function go(p){st.pg=p;if(D){if(p==="reg")renderReg();if(p==="oggi")renderOggi()}PAGES.forEach(x=>$("p-"+x).hidden=x!==p);document.querySelectorAll("nav.bar button").forEach(b=>b.toggleAttribute("aria-current",b.dataset.go===p));if(document.querySelector("nav.bar button[aria-current]"))document.querySelector("nav.bar button[aria-current]").setAttribute("aria-current","page");window.scrollTo({top:0});save()}
 
 document.addEventListener("click",e=>{
   const b=e.target.closest("button");if(!b)return;
   if(b.dataset.go)return go(b.dataset.go);
   if(b.dataset.fm){st.fm=b.dataset.fm;save();return renderCons()}
-  if(b.dataset.segui){const k=b.dataset.segui;if(st.segui[k])delete st.segui[k];else st.segui[k]=1;save();renderScal();return renderOggi()}
-  if(b.id==="n-crea"){st.mie.push({nome:$("n-nome").value.trim()||"Scalata "+(st.mie.length+1),cassa0:Math.max(1,+$("n-cassa").value||10),n:Math.min(12,Math.max(2,+$("n-step").value||5)),h:[]});st.dest=st.mie.length-1;$("n-nome").value="";save();renderMie();return renderCons()}
+  if(b.dataset.segui){const k=b.dataset.segui;if(st.segui[k])delete st.segui[k];else st.segui[k]=todayISO();save();renderScal();return renderOggi()}
+  if(b.id==="n-crea"){st.mie.push({nome:$("n-nome").value.trim()||"Scalata "+(st.mie.length+1),cassa0:Math.max(1,+$("n-cassa").value||10),n:Math.min(12,Math.max(2,+$("n-step").value||5)),h:[],inizio:todayISO()});st.dest=st.mie.length-1;$("n-nome").value="";save();renderMie();return renderCons()}
   if(b.dataset.use){
     let s;
     if(b.dataset.use==="tris"){const T=D.tris.legs.map(id=>D.consigli.find(c=>c.id===id));s={desc:"Tris: "+T.map(c=>parse(c).pick).join(" + "),q:T.reduce((a,c)=>a*c.q,1),p:T.reduce((a,c)=>a*c.p,1)}}
     else{const c=D.consigli.find(x=>x.id===b.dataset.use),g=parse(c);s={desc:g.partita+" · "+g.pick,partita:g.partita,lega:c.lega,pick:g.pick,mercato:g.mk,giorno:c.giorno||D.giorno,q:st.over[c.id]||c.q,p:c.p}}
-    if(!st.mie.length){st.mie.push({nome:"Scalata 1",cassa0:10,n:5,h:[]});st.dest=0}
+    if(!st.mie.length){st.mie.push({nome:"Scalata 1",cassa0:10,n:5,h:[],inizio:todayISO()});st.dest=0}
     const m=st.mie[st.dest]||st.mie[0],l=m.h[m.h.length-1];
     if(l&&l.esito==="wait"){b.textContent="Ha già uno step in attesa";return}
     if(m.h.some(h=>h.esito==="ko")||m.h.filter(h=>h.esito==="ok").length===m.n){b.textContent="Scalata chiusa: ricominciala";return}
-    m.h.push(Object.assign(s,{esito:"wait",stato:"mio"}));save();renderMie();return go("mie");
+    m.h.push(Object.assign(s,{esito:"wait",stato:"mio"}));save();renderMie();renderOggi();return go("mie");
   }
   if(b.dataset.open){openAdd=+b.dataset.open;renderMie();const f=document.querySelector(`form[data-add="${openAdd}"] input[name=casa]`);if(f)f.focus();return}
   if(b.dataset.close){openAdd=-1;return renderMie()}
   if(b.dataset.pp){const f=b.closest("form");f.pick.value=b.dataset.pp;f.querySelectorAll("[data-pp]").forEach(x=>x.setAttribute("aria-pressed",x===b));return}
   if(b.dataset.pop){const m=st.mie[+b.dataset.pop];if(b.dataset.sure){m.h.pop();save();return renderMie()}b.dataset.sure="1";b.textContent="Tocca ancora";return}
-  if(b.dataset.esito){const m=st.mie[+b.dataset.i];if(b.dataset.esito==="undo")m.h.pop();else m.h[m.h.length-1].esito=b.dataset.esito;save();return renderMie()}
-  if(b.dataset.again){st.mie[+b.dataset.again].h=[];save();return renderMie()}
+  if(b.dataset.esito){const m=st.mie[+b.dataset.i];if(b.dataset.esito==="undo")m.h.pop();else m.h[m.h.length-1].esito=b.dataset.esito;save();renderOggi();return renderMie()}
+  if(b.dataset.again){const m=st.mie[+b.dataset.again];(m.storia=m.storia||[]).push({cassa0:m.cassa0,h:m.h,inizio:m.inizio,n:m.n});m.h=[];m.inizio=todayISO();save();renderOggi();return renderMie()}
+  if(b.dataset.noparte){const m=st.mie[+b.dataset.noparte];delete m.h[m.h.length-1].parte;save();renderOggi();return renderMie()}
   if(b.dataset.del){const i=+b.dataset.del;if(b.dataset.sure){st.mie.splice(i,1);st.dest=0;save();renderMie();return renderCons()}b.dataset.sure="1";b.textContent="Tocca ancora";return}
 });
 document.addEventListener("submit",e=>{
-  const f=e.target;if(!f.dataset.add)return;e.preventDefault();
+  const f=e.target;
+  if(f.dataset.parte){e.preventDefault();const m=st.mie[+f.dataset.parte],l=m.h[m.h.length-1];const prima=mieCash(m.cassa0,m.h.slice(0,-1).concat([Object.assign({},l,{parte:0})])).c;
+    const v=parseFloat(String(f.eur.value).replace(",","."));if(!(v>0))delete l.parte;else l.parte=Math.round(Math.min(v,prima)*100)/100;save();renderOggi();return renderMie()}
+  if(!f.dataset.add)return;e.preventDefault();
   const m=st.mie[+f.dataset.add],err=f.querySelector(".err");
   const q=parseFloat(String(f.q.value).replace(",",".")),casa=f.casa.value.trim(),osp=f.osp.value.trim(),pick=f.pick.value.trim();
   const bad=!casa||!osp?"Scrivi le due squadre":!pick?"Scegli o scrivi la giocata":!(q>1)?"Scrivi una quota valida, es. 1,50":"";
   if(bad){err.textContent=bad;err.hidden=false;return}
   m.h.push({desc:casa+" – "+osp+" · "+pick,partita:casa+" – "+osp,lega:f.lega.value,pick,mercato:"",q,p:null,esito:f.esito.value,stato:"mio",risultato:f.ris.value.trim()||null,giorno:todayISO()});
-  openAdd=-1;save();renderMie();setTimeout(pullLive,300);
+  openAdd=-1;save();renderMie();renderOggi();setTimeout(pullLive,300);
 });
 document.addEventListener("input",e=>{const f=e.target.form;if(f&&f.dataset.add){const er=f.querySelector(".err");if(er)er.hidden=true}});
 document.addEventListener("change",e=>{
