@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-13T17:20:00+01:00",
+ "aggiornato": "2026-12-13T18:10:00+01:00",
  "giorno": "2026-12-13",
  "titolo": "Consigli di domenica 13 dicembre",
  "consigli": [
@@ -38,14 +38,14 @@
    "mercato": "Doppia chance",
    "gioco": "Il Milan non perde",
    "segno": "X2",
-   "q": 1.57,
-   "p": 0.6,
+   "q": 1.6,
+   "p": 0.59,
    "pros": [
-    "X2 1,57 · quote 2,30 · 3,40 · 3,10: mercato al 59%",
+    "X2 1,60 · quote 2,30 · 3,25 · 3,15: mercato al 57%",
     "Modello KickOff: X2 al 64%",
-    "Rischiosa: quota 1,50–1,70 con probabilità sopra il 56%"
+    "Rabiot fuori da una settimana: già nelle quote"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "giorno": "2026-12-13",
    "pick": "X2",
    "scalata": true
@@ -91,7 +91,7 @@
     "Modello Foresportia: Modena solo al 45,5%",
     "Mercato e modello in disaccordo: niente scalata"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "giorno": "2026-12-13",
    "pick": "1",
    "scalata": false
@@ -280,9 +280,9 @@
        "lega": "Serie A",
        "pick": "X2",
        "mercato": "Doppia chance",
-       "q": 1.57,
-       "p": 0.6,
-       "stato": "provvisorio",
+       "q": 1.6,
+       "p": 0.59,
+       "stato": "confermato",
        "esito": "wait",
        "risultato": ""
       }
