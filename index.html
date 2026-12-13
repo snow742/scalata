@@ -257,7 +257,7 @@ const okScalata=c=>c.q>=1.4&&(c.scalata===true||(c.scalata===undefined&&c.p>=(is
 const stTag=x=>x.esito==="ok"?`<span class="st ok">Centrata</span>`:x.esito==="ko"?`<span class="st ko">Sbagliata</span>`:x.stato==="mio"?`<span class="st wait">In corso</span>`:x.stato==="confermato"?`<span class="st conf">Confermata</span>`:`<span class="st wait">Provvisoria</span>`;
 
 /* ---- Live: punteggi da ESPN mentre l'app è aperta ---- */
-const SLUG={"NBA":"basketball/nba","Serie A":"soccer/ita.1","Serie B":"soccer/ita.2","Liga":"soccer/esp.1","LaLiga":"soccer/esp.1","Segunda División":"soccer/esp.2","Premier League":"soccer/eng.1","Championship":"soccer/eng.2","Ligue 1":"soccer/fra.1","Ligue 2":"soccer/fra.2","Saudi Pro League":"soccer/ksa.1","Romania":"soccer/rou.1","Liga 1 Romania":"soccer/rou.1","Superliga":"soccer/rou.1","Champions League":"soccer/uefa.champions","Europa League":"soccer/uefa.europa","Conference League":"soccer/uefa.europa.conf"};
+const SLUG={"NBA":"basketball/nba","Serie A":"soccer/ita.1","Serie B":"soccer/ita.2","Liga":"soccer/esp.1","LaLiga":"soccer/esp.1","Segunda División":"soccer/esp.2","Premier League":"soccer/eng.1","Championship":"soccer/eng.2","Ligue 1":"soccer/fra.1","Ligue 2":"soccer/fra.2","Saudi Pro League":"soccer/ksa.1","J1 League":"soccer/jpn.1","J.League":"soccer/jpn.1","Giappone":"soccer/jpn.1","Romania":"soccer/rou.1","Liga 1 Romania":"soccer/rou.1","Superliga":"soccer/rou.1","Champions League":"soccer/uefa.champions","Europa League":"soccer/uefa.europa","Conference League":"soccer/uefa.europa.conf"};
 const STOP=new Set(["fc","cf","ac","as","sc","afc","ssc","us","sv","de","la","el","al","club","the","calcio","real","sporting","athletic","olympique","city","united"]);
 const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\s+/).filter(w=>w.length>2&&!STOP.has(w));
 const same=(a,b)=>{const A=norm(a),B=norm(b).join(" ");return A.some(w=>B.includes(w))};
@@ -425,7 +425,7 @@ function renderScal(){
 const PICKS=["1","X","2","1X","X2","12","GG","NG","Over 1,5","Over 2,5","Under 2,5","Under 3,5"];
 let openAdd=-1;
 function addForm(i){
-  const leghe=["Serie A","Serie B","Champions League","Europa League","Premier League","Championship","Liga","Segunda División","Ligue 1","Ligue 2","Saudi Pro League","Liga 1 Romania","NBA"];
+  const leghe=["Serie A","Serie B","Champions League","Europa League","Premier League","Championship","Liga","Segunda División","Ligue 1","Ligue 2","Saudi Pro League","Liga 1 Romania","J1 League","NBA"];
   return `<form class="add" data-add="${i}" novalidate>
     <div class="g2"><label>Campionato<select name="lega">${leghe.map(l=>`<option>${esc(l)}</option>`).join("")}<option value="">Altro</option></select></label>
     <label>Quota<input name="q" type="text" inputmode="decimal" autocomplete="off" placeholder="1,50"></label></div>

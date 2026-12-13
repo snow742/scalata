@@ -1,10 +1,10 @@
 # Aggiornamento automatico di Scalata
 
-Questa procedura la segue l'attività programmata che gira a mezzanotte (ora italiana) per preparare i consigli del giorno dopo, e poi ogni ora fino alle 2 per esiti e conferme. Si modifica **solo `data.json`**. Tutti gli orari sono Europe/Rome.
+Questa procedura la segue l'attività programmata che gira a mezzanotte (ora italiana) per preparare i consigli del giorno dopo, e poi ogni ora per esiti e conferme (anche di notte, per le partite giapponesi del mattino). Si modifica **solo `data.json`**. Tutti gli orari sono Europe/Rome.
 
 ## Regole fisse
 
-- Campionati: NBA, Serie A, Serie B, Liga, Segunda División, Premier League, Championship, Ligue 1, Ligue 2, Saudi Pro League, Liga 1 Romania, Champions League, Europa League.
+- Campionati: NBA, Serie A, Serie B, Liga, Segunda División, Premier League, Championship, Ligue 1, Ligue 2, Saudi Pro League, Liga 1 Romania, J1 League (Giappone), Champions League, Europa League.
 - **Mercati da considerare tutti**, scegliendo per ogni partita la giocata con la probabilità più alta tra quelle a quota ≥ 1,40:
   - Calcio: 1X2, doppia chance (1X, X2, 12), GG/NG, Over/Under 1,5 · 2,5 · 3,5, Multigol (es. 1-3, 2-4).
   - NBA: vincente (testa a testa), handicap (spread), totale punti over/under, punti di una squadra.
@@ -37,7 +37,7 @@ Questa procedura la segue l'attività programmata che gira a mezzanotte (ora ita
 
 ## Nomi per il live
 
-La web app legge i punteggi live da ESPN abbinando `lega` e i nomi delle squadre. Usa per `lega` esattamente uno di: NBA, Serie A, Serie B, Liga, Segunda División, Premier League, Championship, Ligue 1, Ligue 2, Saudi Pro League, Liga 1 Romania, Champions League, Europa League. In `partita` scrivi i nomi delle squadre per esteso (es. "San Antonio Spurs – Boston Celtics"), senza note tra parentesi. Il `pick` deve essere uno di: 1, X, 2, 1X, X2, 12, GG, NG, Over N, Under N, Multigol A-B, "<Squadra> +/-N" per gli handicap.
+La web app legge i punteggi live da ESPN abbinando `lega` e i nomi delle squadre. Usa per `lega` esattamente uno di: NBA, Serie A, Serie B, Liga, Segunda División, Premier League, Championship, Ligue 1, Ligue 2, Saudi Pro League, Liga 1 Romania, J1 League, Champions League, Europa League. In `partita` scrivi i nomi delle squadre per esteso (es. "San Antonio Spurs – Boston Celtics"), senza note tra parentesi. Il `pick` deve essere uno di: 1, X, 2, 1X, X2, 12, GG, NG, Over N, Under N, Multigol A-B, "<Squadra> +/-N" per gli handicap.
 
 ## Formato
 
