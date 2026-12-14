@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-14T18:10:00+01:00",
+ "aggiornato": "2026-12-14T21:10:00+01:00",
  "giorno": "2026-12-14",
  "titolo": "Consigli di lunedì 14 dicembre",
  "consigli": [
@@ -312,7 +312,8 @@
        "q": 1.67,
        "p": 0.58,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ok",
+       "risultato": "3-0"
       }
      ]
     }
