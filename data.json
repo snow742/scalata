@@ -1,463 +1,463 @@
 {
-  "versione": 1,
-  "aggiornato": "2026-12-14T16:10:00+01:00",
-  "giorno": "2026-12-14",
-  "titolo": "Consigli di lunedì 14 dicembre",
-  "consigli": [
-    {
-      "id": "s14-juv",
-      "lega": "Serie A",
-      "fase": "Giornata 15",
-      "data": "Lun 14/12",
-      "ora": "20:45",
-      "casa": "Juventus",
-      "osp": "Monza",
-      "mercato": "Esito finale 1X2",
-      "gioco": "Vince la Juventus",
-      "segno": "1",
-      "q": 1.4,
-      "p": 0.69,
-      "pros": [
-        "Quote 1,38–1,40 · X 5,00 · 2 7,50: mercato senza margine al 69%",
-        "Modello KickOff: Juventus al 72%",
-        "Monza in trasferta: 6 sconfitte su 7, 20 gol subiti"
-      ],
-      "stato": "provvisorio",
-      "giorno": "2026-12-14",
-      "pick": "1",
-      "scalata": true
-    },
-    {
-      "id": "s14-esp",
-      "lega": "Liga",
-      "fase": "Giornata 16",
-      "data": "Lun 14/12",
-      "ora": "21:00",
-      "casa": "Espanyol",
-      "osp": "Celta Vigo",
-      "mercato": "Doppia chance",
-      "gioco": "Espanyol vince o pareggia",
-      "segno": "1X",
-      "q": 1.45,
-      "p": 0.66,
-      "pros": [
-        "1X a 1,45 · 1X2 2,57/3,20/2,85: mercato senza margine al 67%",
-        "Modello Dimers: Espanyol o pareggio al 64%",
-        "Celta senza vittorie da 6 gare e senza Aspas"
-      ],
-      "stato": "provvisorio",
-      "giorno": "2026-12-14",
-      "pick": "1X",
-      "scalata": true
-    },
-    {
-      "id": "s14-ata",
-      "lega": "Serie A",
-      "fase": "Giornata 15",
-      "data": "Lun 14/12",
-      "ora": "18:30",
-      "casa": "Atalanta",
-      "osp": "Genoa",
-      "mercato": "Over/Under 2,5",
-      "gioco": "Almeno 3 gol",
-      "segno": "Over 2,5",
-      "q": 1.67,
-      "p": 0.58,
-      "pros": [
-        "Over 1,67 · Under 2,20: mercato senza margine al 57%",
-        "Modello KickOff: Over 2,5 al 63%",
-        "Atalanta in casa: 30 gol in 7 partite, Over in 5 delle ultime 6"
-      ],
-      "stato": "confermato",
-      "giorno": "2026-12-14",
-      "pick": "Over 2,5",
-      "scalata": true
-    },
-    {
-      "id": "s14-atg",
-      "lega": "Serie A",
-      "fase": "Giornata 15",
-      "data": "Lun 14/12",
-      "ora": "18:30",
-      "casa": "Atalanta",
-      "osp": "Genoa",
-      "mercato": "GG/NG",
-      "gioco": "Segnano entrambe",
-      "segno": "GG",
-      "q": 1.62,
-      "p": 0.59,
-      "pros": [
-        "GG 1,62 · NG 2,20: mercato senza margine al 58%",
-        "Modello KickOff: GG al 63%",
-        "Genoa fuori casa: solo 5 gol in 6 trasferte"
-      ],
-      "stato": "confermato",
-      "giorno": "2026-12-14",
-      "pick": "GG",
-      "scalata": false
-    },
-    {
-      "id": "s14-hul",
-      "lega": "Premier League",
-      "fase": "Giornata 16",
-      "data": "Lun 14/12",
-      "ora": "21:00",
-      "casa": "Hull City",
-      "osp": "Tottenham Hotspur",
-      "mercato": "Over/Under 2,5",
-      "gioco": "Al massimo 2 gol",
-      "segno": "Under 2,5",
-      "q": 1.91,
-      "p": 0.53,
-      "pros": [
-        "Under 1,91 · Over 1,91: mercato al 50%",
-        "Modello KickOff: Under 2,5 al 62%",
-        "Quota oltre 1,70: niente scalata"
-      ],
-      "stato": "provvisorio",
-      "giorno": "2026-12-14",
-      "pick": "Under 2,5",
-      "scalata": false
-    },
-    {
-      "id": "s14-ata1",
-      "lega": "Serie A",
-      "fase": "Giornata 15",
-      "data": "Lun 14/12",
-      "ora": "18:30",
-      "casa": "Atalanta",
-      "osp": "Genoa",
-      "mercato": "Esito finale 1X2",
-      "gioco": "Vince l'Atalanta",
-      "segno": "1",
-      "q": 1.8,
-      "p": 0.52,
-      "pros": [
-        "Quote 1,80 · X 3,80 · 2 4,20: mercato senza margine al 53%",
-        "Modello KickOff: Atalanta al 49%",
-        "Modello sotto il 50%: niente scalata"
-      ],
-      "stato": "confermato",
-      "giorno": "2026-12-14",
-      "pick": "1",
-      "scalata": false
-    },
-    {
-      "id": "s14-tot",
-      "lega": "Premier League",
-      "fase": "Giornata 16",
-      "data": "Lun 14/12",
-      "ora": "21:00",
-      "casa": "Hull City",
-      "osp": "Tottenham Hotspur",
-      "mercato": "Esito finale 1X2",
-      "gioco": "Vince il Tottenham",
-      "segno": "2",
-      "q": 1.8,
-      "p": 0.49,
-      "pros": [
-        "Quote 4,50 · X 3,60 · 2 1,80: mercato senza margine al 53%",
-        "Modello KickOff: Tottenham al 37%",
-        "Hull imbattuto da 4: niente scalata"
-      ],
-      "stato": "provvisorio",
-      "giorno": "2026-12-14",
-      "pick": "2",
-      "scalata": false
-    }
-  ],
-  "tris": {
-    "id": "t14",
-    "legs": [
-      "s14-juv",
-      "s14-ata",
-      "s14-esp"
-    ]
+ "versione": 1,
+ "aggiornato": "2026-12-14T16:10:00+01:00",
+ "giorno": "2026-12-14",
+ "titolo": "Consigli di lunedì 14 dicembre",
+ "consigli": [
+  {
+   "id": "s14-juv",
+   "lega": "Serie A",
+   "fase": "Giornata 15",
+   "data": "Lun 14/12",
+   "ora": "20:45",
+   "casa": "Juventus",
+   "osp": "Monza",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince la Juventus",
+   "segno": "1",
+   "q": 1.4,
+   "p": 0.69,
+   "pros": [
+    "Quote 1,38–1,40 · X 5,00 · 2 7,50: mercato senza margine al 69%",
+    "Modello KickOff: Juventus al 72%",
+    "Monza in trasferta: 6 sconfitte su 7, 20 gol subiti"
+   ],
+   "stato": "provvisorio",
+   "giorno": "2026-12-14",
+   "pick": "1",
+   "scalata": true
   },
-  "scalate": [
-    {
-      "id": "pru",
-      "nome": "Prudente",
-      "desc": "Quote 1,40–1,50 · la più probabile del giorno",
-      "base": 50,
-      "n": 5,
-      "def": 0.64,
-      "cicli": [
-        {
-          "inizio": "2026-12-10",
-          "fine": null,
-          "fine_data": null,
-          "steps": [
-            {
-              "giorno": "2026-12-10",
-              "data": "Gio 10/12",
-              "ora": "18:45",
-              "desc": "AZ Alkmaar – Sturm Graz · vince l'AZ (1)",
-              "q": 1.42,
-              "p": 0.63,
-              "stato": "confermato",
-              "esito": "ok",
-              "risultato": "1-0"
-            },
-            {
-              "giorno": "2026-12-13",
-              "data": "13/12",
-              "ora": "15:00",
-              "desc": "Inter – Torino · Over 2,5",
-              "partita": "Inter – Torino",
-              "lega": "Serie A",
-              "pick": "Over 2,5",
-              "mercato": "Over/Under 2,5",
-              "q": 1.4,
-              "p": 0.68,
-              "stato": "confermato",
-              "esito": "ok",
-              "risultato": "3-3"
-            },
-            {
-              "giorno": "2026-12-14",
-              "data": "14/12",
-              "ora": "20:45",
-              "desc": "Juventus – Monza · 1",
-              "partita": "Juventus – Monza",
-              "lega": "Serie A",
-              "pick": "1",
-              "mercato": "Esito finale 1X2",
-              "q": 1.4,
-              "p": 0.69,
-              "stato": "provvisorio",
-              "esito": "wait"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ris",
-      "nome": "Rischiosa",
-      "desc": "Quote 1,50–1,70 · cresce più in fretta",
-      "base": 50,
-      "n": 5,
-      "def": 0.58,
-      "cicli": [
-        {
-          "inizio": "2026-12-10",
-          "fine": "sbagliata",
-          "fine_data": "2026-12-10",
-          "steps": [
-            {
-              "giorno": "2026-12-10",
-              "data": "Gio 10/12",
-              "ora": "18:45",
-              "desc": "Celje – Olympiacos · vince l'Olympiacos (2)",
-              "q": 1.53,
-              "p": 0.58,
-              "stato": "confermato",
-              "esito": "ko",
-              "risultato": "1-1"
-            }
-          ]
-        },
-        {
-          "inizio": "2026-12-11",
-          "fine": "sbagliata",
-          "fine_data": "2026-12-11",
-          "steps": [
-            {
-              "giorno": "2026-12-11",
-              "data": "Sab 12/12",
-              "ora": "02:00",
-              "desc": "Spurs – Celtics (NBA Cup, finale) · vincono gli Spurs (1)",
-              "q": 1.68,
-              "p": 0.56,
-              "stato": "provvisorio",
-              "esito": "ko",
-              "risultato": "84-94",
-              "lega": "NBA",
-              "partita": "San Antonio Spurs – Boston Celtics",
-              "pick": "1",
-              "mercato": "Testa a testa"
-            }
-          ]
-        },
-        {
-          "inizio": "2026-12-13",
-          "fine": null,
-          "fine_data": null,
-          "steps": [
-            {
-              "giorno": "2026-12-13",
-              "data": "13/12",
-              "ora": "20:45",
-              "desc": "Napoli – AC Milan · X2",
-              "partita": "Napoli – AC Milan",
-              "lega": "Serie A",
-              "pick": "X2",
-              "mercato": "Doppia chance",
-              "q": 1.6,
-              "p": 0.59,
-              "stato": "confermato",
-              "esito": "ok",
-              "risultato": "1-1"
-            },
-            {
-              "giorno": "2026-12-14",
-              "data": "14/12",
-              "ora": "18:30",
-              "desc": "Atalanta – Genoa · Over 2,5",
-              "partita": "Atalanta – Genoa",
-              "lega": "Serie A",
-              "pick": "Over 2,5",
-              "mercato": "Over/Under 2,5",
-              "q": 1.67,
-              "p": 0.58,
-              "stato": "confermato",
-              "esito": "wait"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tri",
-      "nome": "Tris",
-      "desc": "Tre partite insieme · quota minima 3",
-      "base": 50,
-      "n": 3,
-      "def": 0.22,
-      "cicli": [
-        {
-          "inizio": "2026-12-10",
-          "fine": "sbagliata",
-          "fine_data": "2026-12-10",
-          "steps": [
-            {
-              "giorno": "2026-12-10",
-              "data": "Gio 10/12",
-              "ora": "18:45–21:00",
-              "desc": "AZ (1) + Leverkusen (1) + Olympiacos (2)",
-              "q": 3.15,
-              "p": 0.22,
-              "stato": "confermato",
-              "esito": "ko",
-              "risultato": "Celje-Olympiacos 1-1"
-            }
-          ]
-        },
-        {
-          "inizio": "2026-12-11",
-          "fine": null,
-          "fine_data": null,
-          "steps": [
-            {
-              "giorno": "2026-12-13",
-              "data": "13/12",
-              "ora": "15:00",
-              "desc": "Inter Over 2,5 + Napoli–Milan X2 + Arsenal (1)",
-              "partita": "Inter + Napoli + Arsenal",
-              "lega": "Mix",
-              "pick": "Tris",
-              "mercato": "Tris",
-              "legs": [
-                {
-                  "lega": "Serie A",
-                  "partita": "Inter – Torino",
-                  "pick": "Over 2,5",
-                  "mercato": "Over/Under 2,5"
-                },
-                {
-                  "lega": "Serie A",
-                  "partita": "Napoli – AC Milan",
-                  "pick": "X2",
-                  "mercato": "Doppia chance"
-                },
-                {
-                  "lega": "Premier League",
-                  "partita": "Arsenal – AFC Bournemouth",
-                  "pick": "1",
-                  "mercato": "Esito finale 1X2"
-                }
-              ],
-              "q": 3.52,
-              "p": 0.241,
-              "stato": "confermato",
-              "esito": "ok",
-              "risultato": "3-3 · 1-1 · 4-1"
-            },
-            {
-              "giorno": "2026-12-14",
-              "data": "14/12",
-              "ora": "18:30",
-              "desc": "Juventus (1) + Atalanta–Genoa Over 2,5 + Espanyol–Celta 1X",
-              "partita": "Juventus + Atalanta + Espanyol",
-              "lega": "Mix",
-              "pick": "Tris",
-              "mercato": "Tris",
-              "legs": [
-                {
-                  "lega": "Serie A",
-                  "partita": "Juventus – Monza",
-                  "pick": "1",
-                  "mercato": "Esito finale 1X2"
-                },
-                {
-                  "lega": "Serie A",
-                  "partita": "Atalanta – Genoa",
-                  "pick": "Over 2,5",
-                  "mercato": "Over/Under 2,5"
-                },
-                {
-                  "lega": "Liga",
-                  "partita": "Espanyol – Celta Vigo",
-                  "pick": "1X",
-                  "mercato": "Doppia chance"
-                }
-              ],
-              "q": 3.39,
-              "p": 0.264,
-              "stato": "provvisorio",
-              "esito": "wait"
-            }
-          ]
-        }
-      ]
-    }
-  ],
-  "registro": [
-    {
-      "giorno": "2026-12-10",
-      "data": "10/12",
-      "desc": "AZ Alkmaar – Sturm Graz · 1",
-      "q": 1.42,
-      "p": 0.63,
-      "esito": "ok",
-      "risultato": "1-0"
-    },
-    {
-      "giorno": "2026-12-11",
-      "data": "11/12",
-      "desc": "NBA Cup, finale: San Antonio Spurs – Boston Celtics · 1",
-      "q": 1.68,
-      "p": 0.56,
-      "esito": "ko",
-      "risultato": "84-94"
-    },
-    {
-      "giorno": "2026-12-13",
-      "data": "13/12",
-      "desc": "Inter – Torino · Over 2,5",
-      "q": 1.4,
-      "p": 0.68,
-      "esito": "ok",
-      "risultato": "3-3"
-    },
-    {
-      "giorno": "2026-12-14",
-      "data": "14/12",
-      "desc": "Juventus – Monza · 1",
-      "q": 1.4,
-      "p": 0.69,
-      "esito": "wait"
-    }
+  {
+   "id": "s14-esp",
+   "lega": "Liga",
+   "fase": "Giornata 16",
+   "data": "Lun 14/12",
+   "ora": "21:00",
+   "casa": "Espanyol",
+   "osp": "Celta Vigo",
+   "mercato": "Doppia chance",
+   "gioco": "Espanyol vince o pareggia",
+   "segno": "1X",
+   "q": 1.45,
+   "p": 0.66,
+   "pros": [
+    "1X a 1,45 · 1X2 2,57/3,20/2,85: mercato senza margine al 67%",
+    "Modello Dimers: Espanyol o pareggio al 64%",
+    "Celta senza vittorie da 6 gare e senza Aspas"
+   ],
+   "stato": "provvisorio",
+   "giorno": "2026-12-14",
+   "pick": "1X",
+   "scalata": true
+  },
+  {
+   "id": "s14-ata",
+   "lega": "Serie A",
+   "fase": "Giornata 15",
+   "data": "Lun 14/12",
+   "ora": "18:30",
+   "casa": "Atalanta",
+   "osp": "Genoa",
+   "mercato": "Over/Under 2,5",
+   "gioco": "Almeno 3 gol",
+   "segno": "Over 2,5",
+   "q": 1.67,
+   "p": 0.58,
+   "pros": [
+    "Over 1,67 · Under 2,20: mercato senza margine al 57%",
+    "Modello KickOff: Over 2,5 al 63%",
+    "Atalanta in casa: 30 gol in 7 partite, Over in 5 delle ultime 6"
+   ],
+   "stato": "confermato",
+   "giorno": "2026-12-14",
+   "pick": "Over 2,5",
+   "scalata": true
+  },
+  {
+   "id": "s14-atg",
+   "lega": "Serie A",
+   "fase": "Giornata 15",
+   "data": "Lun 14/12",
+   "ora": "18:30",
+   "casa": "Atalanta",
+   "osp": "Genoa",
+   "mercato": "GG/NG",
+   "gioco": "Segnano entrambe",
+   "segno": "GG",
+   "q": 1.62,
+   "p": 0.59,
+   "pros": [
+    "GG 1,62 · NG 2,20: mercato senza margine al 58%",
+    "Modello KickOff: GG al 63%",
+    "Genoa fuori casa: solo 5 gol in 6 trasferte"
+   ],
+   "stato": "confermato",
+   "giorno": "2026-12-14",
+   "pick": "GG",
+   "scalata": false
+  },
+  {
+   "id": "s14-hul",
+   "lega": "Premier League",
+   "fase": "Giornata 16",
+   "data": "Lun 14/12",
+   "ora": "21:00",
+   "casa": "Hull City",
+   "osp": "Tottenham Hotspur",
+   "mercato": "Over/Under 2,5",
+   "gioco": "Al massimo 2 gol",
+   "segno": "Under 2,5",
+   "q": 1.91,
+   "p": 0.53,
+   "pros": [
+    "Under 1,91 · Over 1,91: mercato al 50%",
+    "Modello KickOff: Under 2,5 al 62%",
+    "Quota oltre 1,70: niente scalata"
+   ],
+   "stato": "provvisorio",
+   "giorno": "2026-12-14",
+   "pick": "Under 2,5",
+   "scalata": false
+  },
+  {
+   "id": "s14-ata1",
+   "lega": "Serie A",
+   "fase": "Giornata 15",
+   "data": "Lun 14/12",
+   "ora": "18:30",
+   "casa": "Atalanta",
+   "osp": "Genoa",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince l'Atalanta",
+   "segno": "1",
+   "q": 1.8,
+   "p": 0.52,
+   "pros": [
+    "Quote 1,80 · X 3,80 · 2 4,20: mercato senza margine al 53%",
+    "Modello KickOff: Atalanta al 49%",
+    "Modello sotto il 50%: niente scalata"
+   ],
+   "stato": "confermato",
+   "giorno": "2026-12-14",
+   "pick": "1",
+   "scalata": false
+  },
+  {
+   "id": "s14-tot",
+   "lega": "Premier League",
+   "fase": "Giornata 16",
+   "data": "Lun 14/12",
+   "ora": "21:00",
+   "casa": "Hull City",
+   "osp": "Tottenham Hotspur",
+   "mercato": "Esito finale 1X2",
+   "gioco": "Vince il Tottenham",
+   "segno": "2",
+   "q": 1.8,
+   "p": 0.49,
+   "pros": [
+    "Quote 4,50 · X 3,60 · 2 1,80: mercato senza margine al 53%",
+    "Modello KickOff: Tottenham al 37%",
+    "Hull imbattuto da 4: niente scalata"
+   ],
+   "stato": "provvisorio",
+   "giorno": "2026-12-14",
+   "pick": "2",
+   "scalata": false
+  }
+ ],
+ "tris": {
+  "id": "t14",
+  "legs": [
+   "s14-juv",
+   "s14-ata",
+   "s14-esp"
   ]
+ },
+ "scalate": [
+  {
+   "id": "pru",
+   "nome": "Prudente",
+   "desc": "Quote 1,40–1,50 · la più probabile del giorno",
+   "base": 50,
+   "n": 5,
+   "def": 0.64,
+   "cicli": [
+    {
+     "inizio": "2026-12-10",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-10",
+       "data": "Gio 10/12",
+       "ora": "18:45",
+       "desc": "AZ Alkmaar – Sturm Graz · vince l'AZ (1)",
+       "q": 1.42,
+       "p": 0.63,
+       "stato": "confermato",
+       "esito": "ok",
+       "risultato": "1-0"
+      },
+      {
+       "giorno": "2026-12-13",
+       "data": "13/12",
+       "ora": "15:00",
+       "desc": "Inter – Torino · Over 2,5",
+       "partita": "Inter – Torino",
+       "lega": "Serie A",
+       "pick": "Over 2,5",
+       "mercato": "Over/Under 2,5",
+       "q": 1.4,
+       "p": 0.68,
+       "stato": "confermato",
+       "esito": "ok",
+       "risultato": "3-3"
+      },
+      {
+       "giorno": "2026-12-14",
+       "data": "14/12",
+       "ora": "20:45",
+       "desc": "Juventus – Monza · 1",
+       "partita": "Juventus – Monza",
+       "lega": "Serie A",
+       "pick": "1",
+       "mercato": "Esito finale 1X2",
+       "q": 1.4,
+       "p": 0.69,
+       "stato": "provvisorio",
+       "esito": "wait"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ris",
+   "nome": "Rischiosa",
+   "desc": "Quote 1,50–1,70 · cresce più in fretta",
+   "base": 50,
+   "n": 5,
+   "def": 0.58,
+   "cicli": [
+    {
+     "inizio": "2026-12-10",
+     "fine": "sbagliata",
+     "fine_data": "2026-12-10",
+     "steps": [
+      {
+       "giorno": "2026-12-10",
+       "data": "Gio 10/12",
+       "ora": "18:45",
+       "desc": "Celje – Olympiacos · vince l'Olympiacos (2)",
+       "q": 1.53,
+       "p": 0.58,
+       "stato": "confermato",
+       "esito": "ko",
+       "risultato": "1-1"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-11",
+     "fine": "sbagliata",
+     "fine_data": "2026-12-11",
+     "steps": [
+      {
+       "giorno": "2026-12-11",
+       "data": "Sab 12/12",
+       "ora": "02:00",
+       "desc": "Spurs – Celtics (NBA Cup, finale) · vincono gli Spurs (1)",
+       "q": 1.68,
+       "p": 0.56,
+       "stato": "provvisorio",
+       "esito": "ko",
+       "risultato": "84-94",
+       "lega": "NBA",
+       "partita": "San Antonio Spurs – Boston Celtics",
+       "pick": "1",
+       "mercato": "Testa a testa"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-13",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-13",
+       "data": "13/12",
+       "ora": "20:45",
+       "desc": "Napoli – AC Milan · X2",
+       "partita": "Napoli – AC Milan",
+       "lega": "Serie A",
+       "pick": "X2",
+       "mercato": "Doppia chance",
+       "q": 1.6,
+       "p": 0.59,
+       "stato": "confermato",
+       "esito": "ok",
+       "risultato": "1-1"
+      },
+      {
+       "giorno": "2026-12-14",
+       "data": "14/12",
+       "ora": "18:30",
+       "desc": "Atalanta – Genoa · Over 2,5",
+       "partita": "Atalanta – Genoa",
+       "lega": "Serie A",
+       "pick": "Over 2,5",
+       "mercato": "Over/Under 2,5",
+       "q": 1.67,
+       "p": 0.58,
+       "stato": "confermato",
+       "esito": "wait"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tri",
+   "nome": "Tris",
+   "desc": "Tre partite insieme · quota minima 3",
+   "base": 50,
+   "n": 3,
+   "def": 0.22,
+   "cicli": [
+    {
+     "inizio": "2026-12-10",
+     "fine": "sbagliata",
+     "fine_data": "2026-12-10",
+     "steps": [
+      {
+       "giorno": "2026-12-10",
+       "data": "Gio 10/12",
+       "ora": "18:45–21:00",
+       "desc": "AZ (1) + Leverkusen (1) + Olympiacos (2)",
+       "q": 3.15,
+       "p": 0.22,
+       "stato": "confermato",
+       "esito": "ko",
+       "risultato": "Celje-Olympiacos 1-1"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-11",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-13",
+       "data": "13/12",
+       "ora": "15:00",
+       "desc": "Inter Over 2,5 + Napoli–Milan X2 + Arsenal (1)",
+       "partita": "Inter + Napoli + Arsenal",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Serie A",
+         "partita": "Inter – Torino",
+         "pick": "Over 2,5",
+         "mercato": "Over/Under 2,5"
+        },
+        {
+         "lega": "Serie A",
+         "partita": "Napoli – AC Milan",
+         "pick": "X2",
+         "mercato": "Doppia chance"
+        },
+        {
+         "lega": "Premier League",
+         "partita": "Arsenal – AFC Bournemouth",
+         "pick": "1",
+         "mercato": "Esito finale 1X2"
+        }
+       ],
+       "q": 3.52,
+       "p": 0.241,
+       "stato": "confermato",
+       "esito": "ok",
+       "risultato": "3-3 · 1-1 · 4-1"
+      },
+      {
+       "giorno": "2026-12-14",
+       "data": "14/12",
+       "ora": "18:30",
+       "desc": "Juventus (1) + Atalanta–Genoa Over 2,5 + Espanyol–Celta 1X",
+       "partita": "Juventus + Atalanta + Espanyol",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Serie A",
+         "partita": "Juventus – Monza",
+         "pick": "1",
+         "mercato": "Esito finale 1X2"
+        },
+        {
+         "lega": "Serie A",
+         "partita": "Atalanta – Genoa",
+         "pick": "Over 2,5",
+         "mercato": "Over/Under 2,5"
+        },
+        {
+         "lega": "Liga",
+         "partita": "Espanyol – Celta Vigo",
+         "pick": "1X",
+         "mercato": "Doppia chance"
+        }
+       ],
+       "q": 3.39,
+       "p": 0.264,
+       "stato": "provvisorio",
+       "esito": "wait"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "registro": [
+  {
+   "giorno": "2026-12-10",
+   "data": "10/12",
+   "desc": "AZ Alkmaar – Sturm Graz · 1",
+   "q": 1.42,
+   "p": 0.63,
+   "esito": "ok",
+   "risultato": "1-0"
+  },
+  {
+   "giorno": "2026-12-11",
+   "data": "11/12",
+   "desc": "NBA Cup, finale: San Antonio Spurs – Boston Celtics · 1",
+   "q": 1.68,
+   "p": 0.56,
+   "esito": "ko",
+   "risultato": "84-94"
+  },
+  {
+   "giorno": "2026-12-13",
+   "data": "13/12",
+   "desc": "Inter – Torino · Over 2,5",
+   "q": 1.4,
+   "p": 0.68,
+   "esito": "ok",
+   "risultato": "3-3"
+  },
+  {
+   "giorno": "2026-12-14",
+   "data": "14/12",
+   "desc": "Juventus – Monza · 1",
+   "q": 1.4,
+   "p": 0.69,
+   "esito": "wait"
+  }
+ ]
 }
