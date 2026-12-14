@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-14T16:10:00+01:00",
+ "aggiornato": "2026-12-14T18:10:00+01:00",
  "giorno": "2026-12-14",
  "titolo": "Consigli di lunedì 14 dicembre",
  "consigli": [
@@ -22,7 +22,7 @@
     "Modello KickOff: Juventus al 72%",
     "Monza in trasferta: 6 sconfitte su 7, 20 gol subiti"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "giorno": "2026-12-14",
    "pick": "1",
    "scalata": true
@@ -45,7 +45,7 @@
     "Modello Dimers: Espanyol o pareggio al 64%",
     "Celta senza vittorie da 6 gare e senza Aspas"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "giorno": "2026-12-14",
    "pick": "1X",
    "scalata": true
@@ -114,7 +114,7 @@
     "Modello KickOff: Under 2,5 al 62%",
     "Quota oltre 1,70: niente scalata"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "giorno": "2026-12-14",
    "pick": "Under 2,5",
    "scalata": false
@@ -160,7 +160,7 @@
     "Modello KickOff: Tottenham al 37%",
     "Hull imbattuto da 4: niente scalata"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "giorno": "2026-12-14",
    "pick": "2",
    "scalata": false
@@ -225,7 +225,7 @@
        "mercato": "Esito finale 1X2",
        "q": 1.4,
        "p": 0.69,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
@@ -415,7 +415,7 @@
        ],
        "q": 3.39,
        "p": 0.264,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
