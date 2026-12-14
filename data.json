@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-14T00:20:00+01:00",
+ "aggiornato": "2026-12-14T02:10:00+01:00",
  "giorno": "2026-12-14",
  "titolo": "Consigli di lunedì 14 dicembre",
  "consigli": [
@@ -25,6 +25,29 @@
    "stato": "provvisorio",
    "giorno": "2026-12-14",
    "pick": "1",
+   "scalata": true
+  },
+  {
+   "id": "s14-esp",
+   "lega": "Liga",
+   "fase": "Giornata 16",
+   "data": "Lun 14/12",
+   "ora": "21:00",
+   "casa": "Espanyol",
+   "osp": "Celta Vigo",
+   "mercato": "Doppia chance",
+   "gioco": "Espanyol vince o pareggia",
+   "segno": "1X",
+   "q": 1.45,
+   "p": 0.66,
+   "pros": [
+    "1X a 1,45 · 1X2 2,57/3,20/2,85: mercato senza margine al 67%",
+    "Modello Dimers: Espanyol o pareggio al 64%",
+    "Celta senza vittorie da 6 gare e senza Aspas"
+   ],
+   "stato": "provvisorio",
+   "giorno": "2026-12-14",
+   "pick": "1X",
    "scalata": true
   },
   {
@@ -143,7 +166,14 @@
    "scalata": false
   }
  ],
- "tris": null,
+ "tris": {
+  "id": "t14",
+  "legs": [
+   "s14-juv",
+   "s14-ata",
+   "s14-esp"
+  ]
+ },
  "scalate": [
   {
    "id": "pru",
@@ -353,6 +383,40 @@
        "stato": "confermato",
        "esito": "ok",
        "risultato": "3-3 · 1-1 · 4-1"
+      },
+      {
+       "giorno": "2026-12-14",
+       "data": "14/12",
+       "ora": "18:30",
+       "desc": "Juventus (1) + Atalanta–Genoa Over 2,5 + Espanyol–Celta 1X",
+       "partita": "Juventus + Atalanta + Espanyol",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Serie A",
+         "partita": "Juventus – Monza",
+         "pick": "1",
+         "mercato": "Esito finale 1X2"
+        },
+        {
+         "lega": "Serie A",
+         "partita": "Atalanta – Genoa",
+         "pick": "Over 2,5",
+         "mercato": "Over/Under 2,5"
+        },
+        {
+         "lega": "Liga",
+         "partita": "Espanyol – Celta Vigo",
+         "pick": "1X",
+         "mercato": "Doppia chance"
+        }
+       ],
+       "q": 3.39,
+       "p": 0.264,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
