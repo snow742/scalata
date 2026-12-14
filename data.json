@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-14T21:10:00+01:00",
+ "aggiornato": "2026-12-14T23:10:00+01:00",
  "giorno": "2026-12-14",
  "titolo": "Consigli di lunedì 14 dicembre",
  "consigli": [
@@ -185,8 +185,8 @@
    "cicli": [
     {
      "inizio": "2026-12-10",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-14",
      "steps": [
       {
        "giorno": "2026-12-10",
@@ -226,7 +226,8 @@
        "q": 1.4,
        "p": 0.69,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "1-2"
       }
      ]
     }
@@ -347,8 +348,8 @@
     },
     {
      "inizio": "2026-12-11",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-14",
      "steps": [
       {
        "giorno": "2026-12-13",
@@ -417,7 +418,8 @@
        "q": 3.39,
        "p": 0.264,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "1-2 · 3-0 · 1-1"
       }
      ]
     }
@@ -458,7 +460,8 @@
    "desc": "Juventus – Monza · 1",
    "q": 1.4,
    "p": 0.69,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "1-2"
   }
  ]
 }
