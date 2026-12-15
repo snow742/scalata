@@ -1,219 +1,102 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-15T14:30:00+01:00",
- "giorno": "2026-12-15",
- "titolo": "Consigli di martedì 15 dicembre",
+ "aggiornato": "2026-12-16T00:40:00+01:00",
+ "giorno": "2026-12-16",
+ "titolo": "Consigli di mercoledì 16 dicembre",
  "consigli": [
   {
-   "id": "s15-qad",
-   "giorno": "2026-12-15",
+   "id": "s16-fat",
+   "giorno": "2026-12-16",
    "lega": "Saudi Pro League",
-   "fase": "Stagione regolare",
-   "data": "Mar 15/12",
-   "ora": "15:50",
-   "casa": "Al-Hazem",
-   "osp": "Al-Qadsiah",
-   "mercato": "Over/Under 2,5",
-   "pick": "Over 2,5",
-   "gioco": "Almeno 3 gol",
-   "segno": "Over 2,5",
-   "q": 1.4,
-   "p": 0.644,
-   "pros": [
-    "Over 1,40 / Under 2,85: mercato senza margine al 67%",
-    "Foresportia: Over 2,5 al 56%",
-    "Qadsiah 2,4 gol fatti a gara, Hazem 1,67 subiti"
-   ],
-   "stato": "confermato",
-   "scalata": true
-  },
-  {
-   "id": "s15-ahl",
-   "giorno": "2026-12-15",
-   "lega": "Saudi Pro League",
-   "fase": "Stagione regolare",
-   "data": "Mar 15/12",
-   "ora": "18:30",
-   "casa": "Al-Ahli",
-   "osp": "Al-Ettifaq",
-   "mercato": "Over/Under 2,5",
-   "pick": "Over 2,5",
-   "gioco": "Almeno 3 gol",
-   "segno": "Over 2,5",
-   "q": 1.42,
-   "p": 0.626,
-   "pros": [
-    "Over 1,42 / Under 2,70: mercato senza margine al 65%",
-    "Foresportia: Over 2,5 al 54%",
-    "Al-Ahli 2,5 gol fatti a gara, Over 2,5 nel 79%"
-   ],
-   "stato": "confermato",
-   "scalata": true
-  },
-  {
-   "id": "s15-sas",
-   "giorno": "2026-12-15",
-   "lega": "NBA",
    "fase": "Stagione regolare",
    "data": "Mer 16/12",
+   "ora": "15:30",
+   "casa": "Al-Fateh",
+   "osp": "Al-Kholood",
+   "mercato": "Doppia chance",
+   "pick": "X2",
+   "gioco": "Non vince l'Al-Fateh",
+   "segno": "X2",
+   "q": 1.42,
+   "p": 0.642,
+   "pros": [
+    "Linebet 2,69/3,62/2,37: X2 senza margine al 65%",
+    "Foresportia: X2 al 61%",
+    "Fateh 8 sconfitte nelle ultime 10, Kholood imbattuto da 4"
+   ],
+   "stato": "provvisorio",
+   "scalata": true
+  },
+  {
+   "id": "s16-nyk",
+   "giorno": "2026-12-16",
+   "lega": "NBA",
+   "fase": "Stagione regolare",
+   "data": "Gio 17/12",
    "ora": "02:00",
-   "casa": "Cleveland Cavaliers",
-   "osp": "San Antonio Spurs",
-   "mercato": "Vincente (testa a testa)",
-   "pick": "2",
-   "gioco": "Vincono gli Spurs",
-   "segno": "2",
-   "q": 1.52,
-   "p": 0.636,
-   "pros": [
-    "ML -190/+166: mercato senza margine al 64%",
-    "Spread Spurs -4,5, proiezione 117-108",
-    "Fox e K. Johnson fuori, già nel prezzo"
-   ],
-   "stato": "confermato",
-   "scalata": true
-  },
-  {
-   "id": "s15-min",
-   "giorno": "2026-12-15",
-   "lega": "NBA",
-   "fase": "Stagione regolare",
-   "data": "Mar 15/12",
-   "ora": "03:00",
-   "casa": "Utah Jazz",
-   "osp": "Minnesota Timberwolves",
-   "mercato": "Vincente (testa a testa)",
-   "pick": "2",
-   "gioco": "Vincono i Timberwolves",
-   "segno": "2",
-   "q": 1.5,
-   "p": 0.645,
-   "pros": [
-    "ML -200/+165: mercato senza margine al 64%",
-    "Modello Dimers: Timberwolves al 66%",
-    "Edwards fuori da 22 gare, già nel prezzo"
-   ],
-   "stato": "confermato",
-   "scalata": true
-  },
-  {
-   "id": "s15-hou",
-   "giorno": "2026-12-15",
-   "lega": "NBA",
-   "fase": "Stagione regolare",
-   "data": "Mar 15/12",
-   "ora": "02:30",
-   "casa": "Houston Rockets",
+   "casa": "New Orleans Pelicans",
    "osp": "New York Knicks",
    "mercato": "Vincente (testa a testa)",
-   "pick": "1",
-   "gioco": "Vincono i Rockets",
-   "segno": "1",
-   "q": 1.57,
-   "p": 0.628,
+   "pick": "2",
+   "gioco": "Vincono i Knicks",
+   "segno": "2",
+   "q": 1.52,
+   "p": 0.623,
    "pros": [
-    "ML -175/+149: mercato senza margine al 61%",
-    "Modello Dimers: Rockets al 67%",
-    "Knicks senza Clarkson e McBride, Brunson in dubbio"
+    "ML -193/+169: mercato senza margine al 64%",
+    "Modelli Basketora e BN: Knicks al 57-58%",
+    "Pelicans senza Mathurin, Knicks senza Clarkson e McBride"
    ],
-   "stato": "confermato",
+   "stato": "provvisorio",
    "scalata": true
   },
   {
-   "id": "s15-phi",
-   "giorno": "2026-12-15",
-   "lega": "NBA",
+   "id": "s16-nas",
+   "giorno": "2026-12-16",
+   "lega": "Saudi Pro League",
    "fase": "Stagione regolare",
-   "data": "Mar 15/12",
-   "ora": "01:00",
-   "casa": "Orlando Magic",
-   "osp": "Philadelphia 76ers",
-   "mercato": "Vincente (testa a testa)",
-   "pick": "2",
-   "gioco": "Vincono i 76ers",
-   "segno": "2",
-   "q": 1.74,
-   "p": 0.55,
+   "data": "Mer 16/12",
+   "ora": "17:00",
+   "casa": "Al-Fayha",
+   "osp": "Al-Nassr",
+   "mercato": "GG/NG",
+   "pick": "GG",
+   "gioco": "Segnano entrambe",
+   "segno": "GG",
+   "q": 1.73,
+   "p": 0.53,
    "pros": [
-    "ML -135/+114: mercato senza margine al 55%",
-    "Magic senza Banchero e Franz Wagner",
-    "Sixers senza Jaylen Brown"
+    "Flashscore: GG implicito al 53%",
+    "Nassr con GG e Over in 7 delle ultime 9",
+    "Fayha senza porta inviolata da marzo"
    ],
    "stato": "provvisorio",
    "scalata": false
   },
   {
-   "id": "s15-phx",
-   "giorno": "2026-12-15",
-   "lega": "NBA",
+   "id": "s16-sha",
+   "giorno": "2026-12-16",
+   "lega": "Saudi Pro League",
    "fase": "Stagione regolare",
-   "data": "Mar 15/12",
-   "ora": "03:00",
-   "casa": "Phoenix Suns",
-   "osp": "Atlanta Hawks",
-   "mercato": "Vincente (testa a testa)",
+   "data": "Mer 16/12",
+   "ora": "15:45",
+   "casa": "Al-Shabab",
+   "osp": "NEOM",
+   "mercato": "Esito finale 1X2",
    "pick": "1",
-   "gioco": "Vincono i Suns",
+   "gioco": "Vince l'Al-Shabab",
    "segno": "1",
-   "q": 1.74,
-   "p": 0.55,
+   "q": 2.01,
+   "p": 0.44,
    "pros": [
-    "ML -135/+114: mercato senza margine al 55%",
-    "Hawks senza Jalen Johnson, Dort e McCollum"
-   ],
-   "stato": "provvisorio",
-   "scalata": false
-  },
-  {
-   "id": "s15-tor",
-   "giorno": "2026-12-15",
-   "lega": "NBA",
-   "fase": "Stagione regolare",
-   "data": "Mar 15/12",
-   "ora": "01:00",
-   "casa": "Charlotte Hornets",
-   "osp": "Toronto Raptors",
-   "mercato": "Vincente (testa a testa)",
-   "pick": "2",
-   "gioco": "Vincono i Raptors",
-   "segno": "2",
-   "q": 1.85,
-   "p": 0.52,
-   "pros": [
-    "ML -118/-104: mercato senza margine al 52%",
-    "Hornets senza Knueppel"
-   ],
-   "stato": "provvisorio",
-   "scalata": false
-  },
-  {
-   "id": "s15-gsw",
-   "giorno": "2026-12-15",
-   "lega": "NBA",
-   "fase": "Stagione regolare",
-   "data": "Mar 15/12",
-   "ora": "02:00",
-   "casa": "Memphis Grizzlies",
-   "osp": "Golden State Warriors",
-   "mercato": "Vincente (testa a testa)",
-   "pick": "2",
-   "gioco": "Vincono i Warriors",
-   "segno": "2",
-   "q": 1.87,
-   "p": 0.51,
-   "pros": [
-    "ML -115/-105: mercato senza margine al 51%",
-    "Grizzlies senza Jerome, Boozer e GG Jackson"
+    "Linebet 2,01/3,66/3,35: 1 senza margine al 44%",
+    "Shabab 5 vittorie nelle ultime 7"
    ],
    "stato": "provvisorio",
    "scalata": false
   }
  ],
- "tris": [
-  "s15-qad",
-  "s15-ahl",
-  "s15-sas"
- ],
+ "tris": null,
  "scalate": [
   {
    "id": "pru",
@@ -290,6 +173,20 @@
        "stato": "confermato",
        "esito": "ok",
        "risultato": "115-119"
+      },
+      {
+       "giorno": "2026-12-16",
+       "data": "16/12",
+       "ora": "15:30",
+       "desc": "Al-Fateh – Al-Kholood · X2",
+       "partita": "Al-Fateh – Al-Kholood",
+       "lega": "Saudi Pro League",
+       "pick": "X2",
+       "mercato": "Doppia chance",
+       "q": 1.42,
+       "p": 0.642,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -392,6 +289,27 @@
        "stato": "confermato",
        "esito": "ko",
        "risultato": "107-113"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-16",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-16",
+       "data": "17/12",
+       "ora": "02:00",
+       "desc": "New Orleans Pelicans – New York Knicks · 2",
+       "partita": "New Orleans Pelicans – New York Knicks",
+       "lega": "NBA",
+       "pick": "2",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.52,
+       "p": 0.623,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -589,6 +507,14 @@
    "p": 0.645,
    "esito": "ok",
    "risultato": "115-119"
+  },
+  {
+   "giorno": "2026-12-16",
+   "data": "16/12",
+   "desc": "Al-Fateh – Al-Kholood · X2",
+   "q": 1.42,
+   "p": 0.642,
+   "esito": "wait"
   }
  ]
 }
