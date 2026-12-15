@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-15T01:15:00+01:00",
+ "aggiornato": "2026-12-15T08:15:00+01:00",
  "giorno": "2026-12-15",
  "titolo": "Consigli di martedì 15 dicembre",
  "consigli": [
@@ -215,7 +215,8 @@
        "q": 1.5,
        "p": 0.645,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ok",
+       "risultato": "115-119"
       }
      ]
     }
@@ -271,8 +272,8 @@
     },
     {
      "inizio": "2026-12-13",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-15",
      "steps": [
       {
        "giorno": "2026-12-13",
@@ -316,7 +317,8 @@
        "q": 1.57,
        "p": 0.628,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "107-113"
       }
      ]
     }
@@ -477,7 +479,8 @@
    "desc": "NBA: Utah Jazz – Minnesota Timberwolves · 2",
    "q": 1.5,
    "p": 0.645,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "115-119"
   }
  ]
 }
