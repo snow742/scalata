@@ -1,9 +1,78 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-15T08:15:00+01:00",
+ "aggiornato": "2026-12-15T14:30:00+01:00",
  "giorno": "2026-12-15",
  "titolo": "Consigli di martedì 15 dicembre",
  "consigli": [
+  {
+   "id": "s15-qad",
+   "giorno": "2026-12-15",
+   "lega": "Saudi Pro League",
+   "fase": "Stagione regolare",
+   "data": "Mar 15/12",
+   "ora": "15:50",
+   "casa": "Al-Hazem",
+   "osp": "Al-Qadsiah",
+   "mercato": "Over/Under 2,5",
+   "pick": "Over 2,5",
+   "gioco": "Almeno 3 gol",
+   "segno": "Over 2,5",
+   "q": 1.4,
+   "p": 0.644,
+   "pros": [
+    "Over 1,40 / Under 2,85: mercato senza margine al 67%",
+    "Foresportia: Over 2,5 al 56%",
+    "Qadsiah 2,4 gol fatti a gara, Hazem 1,67 subiti"
+   ],
+   "stato": "confermato",
+   "scalata": true
+  },
+  {
+   "id": "s15-ahl",
+   "giorno": "2026-12-15",
+   "lega": "Saudi Pro League",
+   "fase": "Stagione regolare",
+   "data": "Mar 15/12",
+   "ora": "18:30",
+   "casa": "Al-Ahli",
+   "osp": "Al-Ettifaq",
+   "mercato": "Over/Under 2,5",
+   "pick": "Over 2,5",
+   "gioco": "Almeno 3 gol",
+   "segno": "Over 2,5",
+   "q": 1.42,
+   "p": 0.626,
+   "pros": [
+    "Over 1,42 / Under 2,70: mercato senza margine al 65%",
+    "Foresportia: Over 2,5 al 54%",
+    "Al-Ahli 2,5 gol fatti a gara, Over 2,5 nel 79%"
+   ],
+   "stato": "confermato",
+   "scalata": true
+  },
+  {
+   "id": "s15-sas",
+   "giorno": "2026-12-15",
+   "lega": "NBA",
+   "fase": "Stagione regolare",
+   "data": "Mer 16/12",
+   "ora": "02:00",
+   "casa": "Cleveland Cavaliers",
+   "osp": "San Antonio Spurs",
+   "mercato": "Vincente (testa a testa)",
+   "pick": "2",
+   "gioco": "Vincono gli Spurs",
+   "segno": "2",
+   "q": 1.52,
+   "p": 0.636,
+   "pros": [
+    "ML -190/+166: mercato senza margine al 64%",
+    "Spread Spurs -4,5, proiezione 117-108",
+    "Fox e K. Johnson fuori, già nel prezzo"
+   ],
+   "stato": "confermato",
+   "scalata": true
+  },
   {
    "id": "s15-min",
    "giorno": "2026-12-15",
@@ -140,7 +209,11 @@
    "scalata": false
   }
  ],
- "tris": null,
+ "tris": [
+  "s15-qad",
+  "s15-ahl",
+  "s15-sas"
+ ],
  "scalate": [
   {
    "id": "pru",
@@ -431,7 +504,42 @@
      "inizio": "2026-12-15",
      "fine": null,
      "fine_data": null,
-     "steps": []
+     "steps": [
+      {
+       "giorno": "2026-12-15",
+       "data": "15/12",
+       "ora": "15:50",
+       "desc": "Al-Hazem–Al-Qadsiah Over 2,5 + Al-Ahli–Al-Ettifaq Over 2,5 + Spurs (2)",
+       "partita": "Al-Qadsiah + Al-Ahli + San Antonio Spurs",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Saudi Pro League",
+         "partita": "Al-Hazem – Al-Qadsiah",
+         "pick": "Over 2,5",
+         "mercato": "Over/Under 2,5"
+        },
+        {
+         "lega": "Saudi Pro League",
+         "partita": "Al-Ahli – Al-Ettifaq",
+         "pick": "Over 2,5",
+         "mercato": "Over/Under 2,5"
+        },
+        {
+         "lega": "NBA",
+         "partita": "Cleveland Cavaliers – San Antonio Spurs",
+         "pick": "2",
+         "mercato": "Vincente (testa a testa)"
+        }
+       ],
+       "q": 3.02,
+       "p": 0.256,
+       "stato": "confermato",
+       "esito": "wait"
+      }
+     ]
     }
    ]
   }
