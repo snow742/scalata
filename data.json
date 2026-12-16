@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-16T14:15:00+01:00",
+ "aggiornato": "2026-12-16T18:15:00+01:00",
  "giorno": "2026-12-16",
  "titolo": "Consigli di mercoledì 16 dicembre",
  "consigli": [
@@ -216,7 +216,8 @@
        "q": 1.42,
        "p": 0.642,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ok",
+       "risultato": "1-2"
       }
      ]
     }
@@ -579,7 +580,8 @@
    "desc": "Al-Fateh – Al-Kholood · X2",
    "q": 1.42,
    "p": 0.642,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "1-2"
   }
  ]
 }
