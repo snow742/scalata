@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-16T22:15:00+01:00",
+ "aggiornato": "2026-12-16T23:15:00+01:00",
  "giorno": "2026-12-16",
  "titolo": "Consigli di mercoledì 16 dicembre",
  "consigli": [
@@ -49,7 +49,7 @@
     "Modelli Basketora e BN: Knicks al 57-58%",
     "Pelicans senza Mathurin, Knicks senza Clarkson e McBride"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true
   },
   {
@@ -72,7 +72,7 @@
     "numberFire: Mavericks al 60,7%",
     "Dallas 14-10, Nets 9-16 con margine -5,4"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false
   },
   {
@@ -345,7 +345,7 @@
        "mercato": "Vincente (testa a testa)",
        "q": 1.52,
        "p": 0.623,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
