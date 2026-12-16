@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-16T18:15:00+01:00",
+ "aggiornato": "2026-12-16T22:15:00+01:00",
  "giorno": "2026-12-16",
  "titolo": "Consigli di mercoledì 16 dicembre",
  "consigli": [
@@ -25,7 +25,9 @@
     "Fateh 8 sconfitte nelle ultime 10, Kholood imbattuto da 4"
    ],
    "stato": "confermato",
-   "scalata": true
+   "scalata": true,
+   "risultato": "1-2",
+   "esito": "ok"
   },
   {
    "id": "s16-nyk",
@@ -94,7 +96,9 @@
     "Fayha senza porta inviolata da marzo"
    ],
    "stato": "confermato",
-   "scalata": false
+   "scalata": false,
+   "risultato": "2-4",
+   "esito": "ok"
   },
   {
    "id": "s16-sha",
@@ -116,7 +120,9 @@
     "Shabab 5 vittorie nelle ultime 7"
    ],
    "stato": "confermato",
-   "scalata": false
+   "scalata": false,
+   "risultato": "4-2",
+   "esito": "ok"
   }
  ],
  "tris": {
