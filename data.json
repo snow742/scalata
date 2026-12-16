@@ -1,138 +1,57 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-16T23:15:00+01:00",
- "giorno": "2026-12-16",
- "titolo": "Consigli di mercoledì 16 dicembre",
+ "aggiornato": "2026-12-17T00:20:00+01:00",
+ "giorno": "2026-12-17",
+ "titolo": "Consigli di giovedì 17 dicembre",
  "consigli": [
   {
-   "id": "s16-fat",
-   "giorno": "2026-12-16",
+   "id": "s17-itt",
+   "giorno": "2026-12-17",
    "lega": "Saudi Pro League",
    "fase": "Stagione regolare",
-   "data": "Mer 16/12",
-   "ora": "15:30",
-   "casa": "Al-Fateh",
-   "osp": "Al-Kholood",
-   "mercato": "Doppia chance",
-   "pick": "X2",
-   "gioco": "Non vince l'Al-Fateh",
-   "segno": "X2",
-   "q": 1.42,
-   "p": 0.642,
-   "pros": [
-    "Linebet 2,69/3,62/2,37: X2 senza margine al 65%",
-    "Foresportia: X2 al 61%",
-    "Fateh 8 sconfitte nelle ultime 10, Kholood imbattuto da 4"
-   ],
-   "stato": "confermato",
-   "scalata": true,
-   "risultato": "1-2",
-   "esito": "ok"
-  },
-  {
-   "id": "s16-nyk",
-   "giorno": "2026-12-16",
-   "lega": "NBA",
-   "fase": "Stagione regolare",
    "data": "Gio 17/12",
-   "ora": "02:00",
-   "casa": "New Orleans Pelicans",
-   "osp": "New York Knicks",
-   "mercato": "Vincente (testa a testa)",
+   "ora": "15:45",
+   "casa": "Al-Riyadh",
+   "osp": "Al-Ittihad",
+   "mercato": "Esito finale 1X2",
    "pick": "2",
-   "gioco": "Vincono i Knicks",
+   "gioco": "Vince l'Al-Ittihad",
    "segno": "2",
-   "q": 1.52,
-   "p": 0.623,
+   "q": 1.47,
+   "p": 0.636,
    "pros": [
-    "ML -193/+169: mercato senza margine al 64%",
-    "Modelli Basketora e BN: Knicks al 57-58%",
-    "Pelicans senza Mathurin, Knicks senza Clarkson e McBride"
+    "Linebet 5,33/4,60/1,47: 2 senza margine al 63%",
+    "Foresportia: Al-Ittihad al 66,5%",
+    "Al-Riyadh 15° con 2,29 gol subiti a partita"
    ],
-   "stato": "confermato",
+   "stato": "provvisorio",
    "scalata": true
   },
   {
-   "id": "s16-dal",
-   "giorno": "2026-12-16",
-   "lega": "NBA",
+   "id": "s17-hil",
+   "giorno": "2026-12-17",
+   "lega": "Saudi Pro League",
    "fase": "Stagione regolare",
    "data": "Gio 17/12",
-   "ora": "01:30",
-   "casa": "Brooklyn Nets",
-   "osp": "Dallas Mavericks",
-   "mercato": "Vincente (testa a testa)",
-   "pick": "2",
-   "gioco": "Vincono i Mavericks",
-   "segno": "2",
-   "q": 1.66,
-   "p": 0.586,
-   "pros": [
-    "ML -152/+128: mercato senza margine al 58%",
-    "numberFire: Mavericks al 60,7%",
-    "Dallas 14-10, Nets 9-16 con margine -5,4"
-   ],
-   "stato": "confermato",
-   "scalata": false
-  },
-  {
-   "id": "s16-nas",
-   "giorno": "2026-12-16",
-   "lega": "Saudi Pro League",
-   "fase": "Stagione regolare",
-   "data": "Mer 16/12",
    "ora": "17:00",
-   "casa": "Al-Fayha",
-   "osp": "Al-Nassr",
+   "casa": "Al-Hilal",
+   "osp": "Abha",
    "mercato": "GG/NG",
-   "pick": "GG",
-   "gioco": "Segnano entrambe",
-   "segno": "GG",
-   "q": 1.73,
-   "p": 0.53,
+   "pick": "NG",
+   "gioco": "Non segnano entrambe",
+   "segno": "NG",
+   "q": 1.6,
+   "p": 0.564,
    "pros": [
-    "Flashscore: GG implicito al 53%",
-    "Nassr con GG e Over in 7 delle ultime 9",
-    "Fayha senza porta inviolata da marzo"
+    "NG 1,60 / GG 2,25: NG senza margine al 58,5%",
+    "Foresportia: GG/NG al 50%, xG Abha 0,64",
+    "Abha senza vittorie, GG solo nel 38% delle gare Hilal"
    ],
-   "stato": "confermato",
-   "scalata": false,
-   "risultato": "2-4",
-   "esito": "ok"
-  },
-  {
-   "id": "s16-sha",
-   "giorno": "2026-12-16",
-   "lega": "Saudi Pro League",
-   "fase": "Stagione regolare",
-   "data": "Mer 16/12",
-   "ora": "15:45",
-   "casa": "Al-Shabab",
-   "osp": "NEOM",
-   "mercato": "Esito finale 1X2",
-   "pick": "1",
-   "gioco": "Vince l'Al-Shabab",
-   "segno": "1",
-   "q": 2.01,
-   "p": 0.44,
-   "pros": [
-    "Linebet 2,01/3,66/3,35: 1 senza margine al 44%",
-    "Shabab 5 vittorie nelle ultime 7"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "risultato": "4-2",
-   "esito": "ok"
+   "stato": "provvisorio",
+   "scalata": false
   }
  ],
- "tris": {
-  "id": "t16",
-  "legs": [
-   "s16-fat",
-   "s16-nyk",
-   "s16-dal"
-  ]
- },
+ "tris": null,
  "scalate": [
   {
    "id": "pru",
@@ -224,6 +143,20 @@
        "stato": "confermato",
        "esito": "ok",
        "risultato": "1-2"
+      },
+      {
+       "giorno": "2026-12-17",
+       "data": "17/12",
+       "ora": "15:45",
+       "desc": "Al-Riyadh – Al-Ittihad · 2",
+       "partita": "Al-Riyadh – Al-Ittihad",
+       "lega": "Saudi Pro League",
+       "pick": "2",
+       "mercato": "Esito finale 1X2",
+       "q": 1.47,
+       "p": 0.636,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -588,6 +521,14 @@
    "p": 0.642,
    "esito": "ok",
    "risultato": "1-2"
+  },
+  {
+   "giorno": "2026-12-17",
+   "data": "17/12",
+   "desc": "Al-Riyadh – Al-Ittihad · 2",
+   "q": 1.47,
+   "p": 0.636,
+   "esito": "wait"
   }
  ]
 }
