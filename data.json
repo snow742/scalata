@@ -1,585 +1,585 @@
 {
-  "versione": 1,
-  "aggiornato": "2026-12-16T13:20:00+01:00",
-  "giorno": "2026-12-16",
-  "titolo": "Consigli di mercoledì 16 dicembre",
-  "consigli": [
-    {
-      "id": "s16-fat",
-      "giorno": "2026-12-16",
-      "lega": "Saudi Pro League",
-      "fase": "Stagione regolare",
-      "data": "Mer 16/12",
-      "ora": "15:30",
-      "casa": "Al-Fateh",
-      "osp": "Al-Kholood",
-      "mercato": "Doppia chance",
-      "pick": "X2",
-      "gioco": "Non vince l'Al-Fateh",
-      "segno": "X2",
-      "q": 1.42,
-      "p": 0.642,
-      "pros": [
-        "Linebet 2,69/3,62/2,37: X2 senza margine al 65%",
-        "Foresportia: X2 al 61%",
-        "Fateh 8 sconfitte nelle ultime 10, Kholood imbattuto da 4"
-      ],
-      "stato": "confermato",
-      "scalata": true
-    },
-    {
-      "id": "s16-nyk",
-      "giorno": "2026-12-16",
-      "lega": "NBA",
-      "fase": "Stagione regolare",
-      "data": "Gio 17/12",
-      "ora": "02:00",
-      "casa": "New Orleans Pelicans",
-      "osp": "New York Knicks",
-      "mercato": "Vincente (testa a testa)",
-      "pick": "2",
-      "gioco": "Vincono i Knicks",
-      "segno": "2",
-      "q": 1.52,
-      "p": 0.623,
-      "pros": [
-        "ML -193/+169: mercato senza margine al 64%",
-        "Modelli Basketora e BN: Knicks al 57-58%",
-        "Pelicans senza Mathurin, Knicks senza Clarkson e McBride"
-      ],
-      "stato": "provvisorio",
-      "scalata": true
-    },
-    {
-      "id": "s16-dal",
-      "giorno": "2026-12-16",
-      "lega": "NBA",
-      "fase": "Stagione regolare",
-      "data": "Gio 17/12",
-      "ora": "01:30",
-      "casa": "Brooklyn Nets",
-      "osp": "Dallas Mavericks",
-      "mercato": "Vincente (testa a testa)",
-      "pick": "2",
-      "gioco": "Vincono i Mavericks",
-      "segno": "2",
-      "q": 1.66,
-      "p": 0.586,
-      "pros": [
-        "ML -152/+128: mercato senza margine al 58%",
-        "numberFire: Mavericks al 60,7%",
-        "Dallas 14-10, Nets 9-16 con margine -5,4"
-      ],
-      "stato": "provvisorio",
-      "scalata": false
-    },
-    {
-      "id": "s16-nas",
-      "giorno": "2026-12-16",
-      "lega": "Saudi Pro League",
-      "fase": "Stagione regolare",
-      "data": "Mer 16/12",
-      "ora": "17:00",
-      "casa": "Al-Fayha",
-      "osp": "Al-Nassr",
-      "mercato": "GG/NG",
-      "pick": "GG",
-      "gioco": "Segnano entrambe",
-      "segno": "GG",
-      "q": 1.73,
-      "p": 0.53,
-      "pros": [
-        "Flashscore: GG implicito al 53%",
-        "Nassr con GG e Over in 7 delle ultime 9",
-        "Fayha senza porta inviolata da marzo"
-      ],
-      "stato": "provvisorio",
-      "scalata": false
-    },
-    {
-      "id": "s16-sha",
-      "giorno": "2026-12-16",
-      "lega": "Saudi Pro League",
-      "fase": "Stagione regolare",
-      "data": "Mer 16/12",
-      "ora": "15:45",
-      "casa": "Al-Shabab",
-      "osp": "NEOM",
-      "mercato": "Esito finale 1X2",
-      "pick": "1",
-      "gioco": "Vince l'Al-Shabab",
-      "segno": "1",
-      "q": 2.01,
-      "p": 0.44,
-      "pros": [
-        "Linebet 2,01/3,66/3,35: 1 senza margine al 44%",
-        "Shabab 5 vittorie nelle ultime 7"
-      ],
-      "stato": "confermato",
-      "scalata": false
-    }
-  ],
-  "tris": {
-    "id": "t16",
-    "legs": [
-      "s16-fat",
-      "s16-nyk",
-      "s16-dal"
-    ]
+ "versione": 1,
+ "aggiornato": "2026-12-16T13:20:00+01:00",
+ "giorno": "2026-12-16",
+ "titolo": "Consigli di mercoledì 16 dicembre",
+ "consigli": [
+  {
+   "id": "s16-fat",
+   "giorno": "2026-12-16",
+   "lega": "Saudi Pro League",
+   "fase": "Stagione regolare",
+   "data": "Mer 16/12",
+   "ora": "15:30",
+   "casa": "Al-Fateh",
+   "osp": "Al-Kholood",
+   "mercato": "Doppia chance",
+   "pick": "X2",
+   "gioco": "Non vince l'Al-Fateh",
+   "segno": "X2",
+   "q": 1.42,
+   "p": 0.642,
+   "pros": [
+    "Linebet 2,69/3,62/2,37: X2 senza margine al 65%",
+    "Foresportia: X2 al 61%",
+    "Fateh 8 sconfitte nelle ultime 10, Kholood imbattuto da 4"
+   ],
+   "stato": "confermato",
+   "scalata": true
   },
-  "scalate": [
-    {
-      "id": "pru",
-      "nome": "Prudente",
-      "desc": "Quote 1,40–1,50 · la più probabile del giorno",
-      "base": 50,
-      "n": 5,
-      "def": 0.64,
-      "cicli": [
-        {
-          "inizio": "2026-12-10",
-          "fine": "sbagliata",
-          "fine_data": "2026-12-14",
-          "steps": [
-            {
-              "giorno": "2026-12-10",
-              "data": "Gio 10/12",
-              "ora": "18:45",
-              "desc": "AZ Alkmaar – Sturm Graz · vince l'AZ (1)",
-              "q": 1.42,
-              "p": 0.63,
-              "stato": "confermato",
-              "esito": "ok",
-              "risultato": "1-0"
-            },
-            {
-              "giorno": "2026-12-13",
-              "data": "13/12",
-              "ora": "15:00",
-              "desc": "Inter – Torino · Over 2,5",
-              "partita": "Inter – Torino",
-              "lega": "Serie A",
-              "pick": "Over 2,5",
-              "mercato": "Over/Under 2,5",
-              "q": 1.4,
-              "p": 0.68,
-              "stato": "confermato",
-              "esito": "ok",
-              "risultato": "3-3"
-            },
-            {
-              "giorno": "2026-12-14",
-              "data": "14/12",
-              "ora": "20:45",
-              "desc": "Juventus – Monza · 1",
-              "partita": "Juventus – Monza",
-              "lega": "Serie A",
-              "pick": "1",
-              "mercato": "Esito finale 1X2",
-              "q": 1.4,
-              "p": 0.69,
-              "stato": "confermato",
-              "esito": "ko",
-              "risultato": "1-2"
-            }
-          ]
-        },
-        {
-          "inizio": "2026-12-15",
-          "fine": null,
-          "fine_data": null,
-          "steps": [
-            {
-              "giorno": "2026-12-15",
-              "data": "15/12",
-              "ora": "03:00",
-              "desc": "Utah Jazz – Minnesota Timberwolves · 2",
-              "partita": "Utah Jazz – Minnesota Timberwolves",
-              "lega": "NBA",
-              "pick": "2",
-              "mercato": "Vincente (testa a testa)",
-              "q": 1.5,
-              "p": 0.645,
-              "stato": "confermato",
-              "esito": "ok",
-              "risultato": "115-119"
-            },
-            {
-              "giorno": "2026-12-16",
-              "data": "16/12",
-              "ora": "15:30",
-              "desc": "Al-Fateh – Al-Kholood · X2",
-              "partita": "Al-Fateh – Al-Kholood",
-              "lega": "Saudi Pro League",
-              "pick": "X2",
-              "mercato": "Doppia chance",
-              "q": 1.42,
-              "p": 0.642,
-              "stato": "confermato",
-              "esito": "wait"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ris",
-      "nome": "Rischiosa",
-      "desc": "Quote 1,50–1,70 · cresce più in fretta",
-      "base": 50,
-      "n": 5,
-      "def": 0.58,
-      "cicli": [
-        {
-          "inizio": "2026-12-10",
-          "fine": "sbagliata",
-          "fine_data": "2026-12-10",
-          "steps": [
-            {
-              "giorno": "2026-12-10",
-              "data": "Gio 10/12",
-              "ora": "18:45",
-              "desc": "Celje – Olympiacos · vince l'Olympiacos (2)",
-              "q": 1.53,
-              "p": 0.58,
-              "stato": "confermato",
-              "esito": "ko",
-              "risultato": "1-1"
-            }
-          ]
-        },
-        {
-          "inizio": "2026-12-11",
-          "fine": "sbagliata",
-          "fine_data": "2026-12-11",
-          "steps": [
-            {
-              "giorno": "2026-12-11",
-              "data": "Sab 12/12",
-              "ora": "02:00",
-              "desc": "Spurs – Celtics (NBA Cup, finale) · vincono gli Spurs (1)",
-              "q": 1.68,
-              "p": 0.56,
-              "stato": "provvisorio",
-              "esito": "ko",
-              "risultato": "84-94",
-              "lega": "NBA",
-              "partita": "San Antonio Spurs – Boston Celtics",
-              "pick": "1",
-              "mercato": "Testa a testa"
-            }
-          ]
-        },
-        {
-          "inizio": "2026-12-13",
-          "fine": "sbagliata",
-          "fine_data": "2026-12-15",
-          "steps": [
-            {
-              "giorno": "2026-12-13",
-              "data": "13/12",
-              "ora": "20:45",
-              "desc": "Napoli – AC Milan · X2",
-              "partita": "Napoli – AC Milan",
-              "lega": "Serie A",
-              "pick": "X2",
-              "mercato": "Doppia chance",
-              "q": 1.6,
-              "p": 0.59,
-              "stato": "confermato",
-              "esito": "ok",
-              "risultato": "1-1"
-            },
-            {
-              "giorno": "2026-12-14",
-              "data": "14/12",
-              "ora": "18:30",
-              "desc": "Atalanta – Genoa · Over 2,5",
-              "partita": "Atalanta – Genoa",
-              "lega": "Serie A",
-              "pick": "Over 2,5",
-              "mercato": "Over/Under 2,5",
-              "q": 1.67,
-              "p": 0.58,
-              "stato": "confermato",
-              "esito": "ok",
-              "risultato": "3-0"
-            },
-            {
-              "giorno": "2026-12-15",
-              "data": "15/12",
-              "ora": "02:30",
-              "desc": "Houston Rockets – New York Knicks · 1",
-              "partita": "Houston Rockets – New York Knicks",
-              "lega": "NBA",
-              "pick": "1",
-              "mercato": "Vincente (testa a testa)",
-              "q": 1.57,
-              "p": 0.628,
-              "stato": "confermato",
-              "esito": "ko",
-              "risultato": "107-113"
-            }
-          ]
-        },
-        {
-          "inizio": "2026-12-16",
-          "fine": null,
-          "fine_data": null,
-          "steps": [
-            {
-              "giorno": "2026-12-16",
-              "data": "17/12",
-              "ora": "02:00",
-              "desc": "New Orleans Pelicans – New York Knicks · 2",
-              "partita": "New Orleans Pelicans – New York Knicks",
-              "lega": "NBA",
-              "pick": "2",
-              "mercato": "Vincente (testa a testa)",
-              "q": 1.52,
-              "p": 0.623,
-              "stato": "provvisorio",
-              "esito": "wait"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "tri",
-      "nome": "Tris",
-      "desc": "Tre partite insieme · quota minima 3",
-      "base": 50,
-      "n": 3,
-      "def": 0.22,
-      "cicli": [
-        {
-          "inizio": "2026-12-10",
-          "fine": "sbagliata",
-          "fine_data": "2026-12-10",
-          "steps": [
-            {
-              "giorno": "2026-12-10",
-              "data": "Gio 10/12",
-              "ora": "18:45–21:00",
-              "desc": "AZ (1) + Leverkusen (1) + Olympiacos (2)",
-              "q": 3.15,
-              "p": 0.22,
-              "stato": "confermato",
-              "esito": "ko",
-              "risultato": "Celje-Olympiacos 1-1"
-            }
-          ]
-        },
-        {
-          "inizio": "2026-12-11",
-          "fine": "sbagliata",
-          "fine_data": "2026-12-14",
-          "steps": [
-            {
-              "giorno": "2026-12-13",
-              "data": "13/12",
-              "ora": "15:00",
-              "desc": "Inter Over 2,5 + Napoli–Milan X2 + Arsenal (1)",
-              "partita": "Inter + Napoli + Arsenal",
-              "lega": "Mix",
-              "pick": "Tris",
-              "mercato": "Tris",
-              "legs": [
-                {
-                  "lega": "Serie A",
-                  "partita": "Inter – Torino",
-                  "pick": "Over 2,5",
-                  "mercato": "Over/Under 2,5"
-                },
-                {
-                  "lega": "Serie A",
-                  "partita": "Napoli – AC Milan",
-                  "pick": "X2",
-                  "mercato": "Doppia chance"
-                },
-                {
-                  "lega": "Premier League",
-                  "partita": "Arsenal – AFC Bournemouth",
-                  "pick": "1",
-                  "mercato": "Esito finale 1X2"
-                }
-              ],
-              "q": 3.52,
-              "p": 0.241,
-              "stato": "confermato",
-              "esito": "ok",
-              "risultato": "3-3 · 1-1 · 4-1"
-            },
-            {
-              "giorno": "2026-12-14",
-              "data": "14/12",
-              "ora": "18:30",
-              "desc": "Juventus (1) + Atalanta–Genoa Over 2,5 + Espanyol–Celta 1X",
-              "partita": "Juventus + Atalanta + Espanyol",
-              "lega": "Mix",
-              "pick": "Tris",
-              "mercato": "Tris",
-              "legs": [
-                {
-                  "lega": "Serie A",
-                  "partita": "Juventus – Monza",
-                  "pick": "1",
-                  "mercato": "Esito finale 1X2"
-                },
-                {
-                  "lega": "Serie A",
-                  "partita": "Atalanta – Genoa",
-                  "pick": "Over 2,5",
-                  "mercato": "Over/Under 2,5"
-                },
-                {
-                  "lega": "Liga",
-                  "partita": "Espanyol – Celta Vigo",
-                  "pick": "1X",
-                  "mercato": "Doppia chance"
-                }
-              ],
-              "q": 3.39,
-              "p": 0.264,
-              "stato": "confermato",
-              "esito": "ko",
-              "risultato": "1-2 · 3-0 · 1-1"
-            }
-          ]
-        },
-        {
-          "inizio": "2026-12-15",
-          "fine": null,
-          "fine_data": null,
-          "steps": [
-            {
-              "giorno": "2026-12-15",
-              "data": "15/12",
-              "ora": "15:50",
-              "desc": "Al-Hazem–Al-Qadsiah Over 2,5 + Al-Ahli–Al-Ettifaq Over 2,5 + Spurs (2)",
-              "partita": "Al-Qadsiah + Al-Ahli + San Antonio Spurs",
-              "lega": "Mix",
-              "pick": "Tris",
-              "mercato": "Tris",
-              "legs": [
-                {
-                  "lega": "Saudi Pro League",
-                  "partita": "Al-Hazem – Al-Qadsiah",
-                  "pick": "Over 2,5",
-                  "mercato": "Over/Under 2,5"
-                },
-                {
-                  "lega": "Saudi Pro League",
-                  "partita": "Al-Ahli – Al-Ettifaq",
-                  "pick": "Over 2,5",
-                  "mercato": "Over/Under 2,5"
-                },
-                {
-                  "lega": "NBA",
-                  "partita": "Cleveland Cavaliers – San Antonio Spurs",
-                  "pick": "2",
-                  "mercato": "Vincente (testa a testa)"
-                }
-              ],
-              "q": 3.02,
-              "p": 0.256,
-              "stato": "confermato",
-              "esito": "ok",
-              "risultato": "1-6 · 3-1 · 113-117"
-            },
-            {
-              "giorno": "2026-12-16",
-              "data": "16/12",
-              "ora": "15:30",
-              "desc": "Al-Fateh–Al-Kholood X2 + Knicks (2) + Mavericks (2)",
-              "partita": "Al-Kholood + New York Knicks + Dallas Mavericks",
-              "lega": "Mix",
-              "pick": "Tris",
-              "mercato": "Tris",
-              "legs": [
-                {
-                  "lega": "Saudi Pro League",
-                  "partita": "Al-Fateh – Al-Kholood",
-                  "pick": "X2",
-                  "mercato": "Doppia chance"
-                },
-                {
-                  "lega": "NBA",
-                  "partita": "New Orleans Pelicans – New York Knicks",
-                  "pick": "2",
-                  "mercato": "Vincente (testa a testa)"
-                },
-                {
-                  "lega": "NBA",
-                  "partita": "Brooklyn Nets – Dallas Mavericks",
-                  "pick": "2",
-                  "mercato": "Vincente (testa a testa)"
-                }
-              ],
-              "q": 3.58,
-              "p": 0.234,
-              "stato": "confermato",
-              "esito": "wait"
-            }
-          ]
-        }
-      ]
-    }
-  ],
-  "registro": [
-    {
-      "giorno": "2026-12-10",
-      "data": "10/12",
-      "desc": "AZ Alkmaar – Sturm Graz · 1",
-      "q": 1.42,
-      "p": 0.63,
-      "esito": "ok",
-      "risultato": "1-0"
-    },
-    {
-      "giorno": "2026-12-11",
-      "data": "11/12",
-      "desc": "NBA Cup, finale: San Antonio Spurs – Boston Celtics · 1",
-      "q": 1.68,
-      "p": 0.56,
-      "esito": "ko",
-      "risultato": "84-94"
-    },
-    {
-      "giorno": "2026-12-13",
-      "data": "13/12",
-      "desc": "Inter – Torino · Over 2,5",
-      "q": 1.4,
-      "p": 0.68,
-      "esito": "ok",
-      "risultato": "3-3"
-    },
-    {
-      "giorno": "2026-12-14",
-      "data": "14/12",
-      "desc": "Juventus – Monza · 1",
-      "q": 1.4,
-      "p": 0.69,
-      "esito": "ko",
-      "risultato": "1-2"
-    },
-    {
-      "giorno": "2026-12-15",
-      "data": "15/12",
-      "desc": "NBA: Utah Jazz – Minnesota Timberwolves · 2",
-      "q": 1.5,
-      "p": 0.645,
-      "esito": "ok",
-      "risultato": "115-119"
-    },
-    {
-      "giorno": "2026-12-16",
-      "data": "16/12",
-      "desc": "Al-Fateh – Al-Kholood · X2",
-      "q": 1.42,
-      "p": 0.642,
-      "esito": "wait"
-    }
+  {
+   "id": "s16-nyk",
+   "giorno": "2026-12-16",
+   "lega": "NBA",
+   "fase": "Stagione regolare",
+   "data": "Gio 17/12",
+   "ora": "02:00",
+   "casa": "New Orleans Pelicans",
+   "osp": "New York Knicks",
+   "mercato": "Vincente (testa a testa)",
+   "pick": "2",
+   "gioco": "Vincono i Knicks",
+   "segno": "2",
+   "q": 1.52,
+   "p": 0.623,
+   "pros": [
+    "ML -193/+169: mercato senza margine al 64%",
+    "Modelli Basketora e BN: Knicks al 57-58%",
+    "Pelicans senza Mathurin, Knicks senza Clarkson e McBride"
+   ],
+   "stato": "provvisorio",
+   "scalata": true
+  },
+  {
+   "id": "s16-dal",
+   "giorno": "2026-12-16",
+   "lega": "NBA",
+   "fase": "Stagione regolare",
+   "data": "Gio 17/12",
+   "ora": "01:30",
+   "casa": "Brooklyn Nets",
+   "osp": "Dallas Mavericks",
+   "mercato": "Vincente (testa a testa)",
+   "pick": "2",
+   "gioco": "Vincono i Mavericks",
+   "segno": "2",
+   "q": 1.66,
+   "p": 0.586,
+   "pros": [
+    "ML -152/+128: mercato senza margine al 58%",
+    "numberFire: Mavericks al 60,7%",
+    "Dallas 14-10, Nets 9-16 con margine -5,4"
+   ],
+   "stato": "provvisorio",
+   "scalata": false
+  },
+  {
+   "id": "s16-nas",
+   "giorno": "2026-12-16",
+   "lega": "Saudi Pro League",
+   "fase": "Stagione regolare",
+   "data": "Mer 16/12",
+   "ora": "17:00",
+   "casa": "Al-Fayha",
+   "osp": "Al-Nassr",
+   "mercato": "GG/NG",
+   "pick": "GG",
+   "gioco": "Segnano entrambe",
+   "segno": "GG",
+   "q": 1.73,
+   "p": 0.53,
+   "pros": [
+    "Flashscore: GG implicito al 53%",
+    "Nassr con GG e Over in 7 delle ultime 9",
+    "Fayha senza porta inviolata da marzo"
+   ],
+   "stato": "provvisorio",
+   "scalata": false
+  },
+  {
+   "id": "s16-sha",
+   "giorno": "2026-12-16",
+   "lega": "Saudi Pro League",
+   "fase": "Stagione regolare",
+   "data": "Mer 16/12",
+   "ora": "15:45",
+   "casa": "Al-Shabab",
+   "osp": "NEOM",
+   "mercato": "Esito finale 1X2",
+   "pick": "1",
+   "gioco": "Vince l'Al-Shabab",
+   "segno": "1",
+   "q": 2.01,
+   "p": 0.44,
+   "pros": [
+    "Linebet 2,01/3,66/3,35: 1 senza margine al 44%",
+    "Shabab 5 vittorie nelle ultime 7"
+   ],
+   "stato": "confermato",
+   "scalata": false
+  }
+ ],
+ "tris": {
+  "id": "t16",
+  "legs": [
+   "s16-fat",
+   "s16-nyk",
+   "s16-dal"
   ]
+ },
+ "scalate": [
+  {
+   "id": "pru",
+   "nome": "Prudente",
+   "desc": "Quote 1,40–1,50 · la più probabile del giorno",
+   "base": 50,
+   "n": 5,
+   "def": 0.64,
+   "cicli": [
+    {
+     "inizio": "2026-12-10",
+     "fine": "sbagliata",
+     "fine_data": "2026-12-14",
+     "steps": [
+      {
+       "giorno": "2026-12-10",
+       "data": "Gio 10/12",
+       "ora": "18:45",
+       "desc": "AZ Alkmaar – Sturm Graz · vince l'AZ (1)",
+       "q": 1.42,
+       "p": 0.63,
+       "stato": "confermato",
+       "esito": "ok",
+       "risultato": "1-0"
+      },
+      {
+       "giorno": "2026-12-13",
+       "data": "13/12",
+       "ora": "15:00",
+       "desc": "Inter – Torino · Over 2,5",
+       "partita": "Inter – Torino",
+       "lega": "Serie A",
+       "pick": "Over 2,5",
+       "mercato": "Over/Under 2,5",
+       "q": 1.4,
+       "p": 0.68,
+       "stato": "confermato",
+       "esito": "ok",
+       "risultato": "3-3"
+      },
+      {
+       "giorno": "2026-12-14",
+       "data": "14/12",
+       "ora": "20:45",
+       "desc": "Juventus – Monza · 1",
+       "partita": "Juventus – Monza",
+       "lega": "Serie A",
+       "pick": "1",
+       "mercato": "Esito finale 1X2",
+       "q": 1.4,
+       "p": 0.69,
+       "stato": "confermato",
+       "esito": "ko",
+       "risultato": "1-2"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-15",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-15",
+       "data": "15/12",
+       "ora": "03:00",
+       "desc": "Utah Jazz – Minnesota Timberwolves · 2",
+       "partita": "Utah Jazz – Minnesota Timberwolves",
+       "lega": "NBA",
+       "pick": "2",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.5,
+       "p": 0.645,
+       "stato": "confermato",
+       "esito": "ok",
+       "risultato": "115-119"
+      },
+      {
+       "giorno": "2026-12-16",
+       "data": "16/12",
+       "ora": "15:30",
+       "desc": "Al-Fateh – Al-Kholood · X2",
+       "partita": "Al-Fateh – Al-Kholood",
+       "lega": "Saudi Pro League",
+       "pick": "X2",
+       "mercato": "Doppia chance",
+       "q": 1.42,
+       "p": 0.642,
+       "stato": "confermato",
+       "esito": "wait"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ris",
+   "nome": "Rischiosa",
+   "desc": "Quote 1,50–1,70 · cresce più in fretta",
+   "base": 50,
+   "n": 5,
+   "def": 0.58,
+   "cicli": [
+    {
+     "inizio": "2026-12-10",
+     "fine": "sbagliata",
+     "fine_data": "2026-12-10",
+     "steps": [
+      {
+       "giorno": "2026-12-10",
+       "data": "Gio 10/12",
+       "ora": "18:45",
+       "desc": "Celje – Olympiacos · vince l'Olympiacos (2)",
+       "q": 1.53,
+       "p": 0.58,
+       "stato": "confermato",
+       "esito": "ko",
+       "risultato": "1-1"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-11",
+     "fine": "sbagliata",
+     "fine_data": "2026-12-11",
+     "steps": [
+      {
+       "giorno": "2026-12-11",
+       "data": "Sab 12/12",
+       "ora": "02:00",
+       "desc": "Spurs – Celtics (NBA Cup, finale) · vincono gli Spurs (1)",
+       "q": 1.68,
+       "p": 0.56,
+       "stato": "provvisorio",
+       "esito": "ko",
+       "risultato": "84-94",
+       "lega": "NBA",
+       "partita": "San Antonio Spurs – Boston Celtics",
+       "pick": "1",
+       "mercato": "Testa a testa"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-13",
+     "fine": "sbagliata",
+     "fine_data": "2026-12-15",
+     "steps": [
+      {
+       "giorno": "2026-12-13",
+       "data": "13/12",
+       "ora": "20:45",
+       "desc": "Napoli – AC Milan · X2",
+       "partita": "Napoli – AC Milan",
+       "lega": "Serie A",
+       "pick": "X2",
+       "mercato": "Doppia chance",
+       "q": 1.6,
+       "p": 0.59,
+       "stato": "confermato",
+       "esito": "ok",
+       "risultato": "1-1"
+      },
+      {
+       "giorno": "2026-12-14",
+       "data": "14/12",
+       "ora": "18:30",
+       "desc": "Atalanta – Genoa · Over 2,5",
+       "partita": "Atalanta – Genoa",
+       "lega": "Serie A",
+       "pick": "Over 2,5",
+       "mercato": "Over/Under 2,5",
+       "q": 1.67,
+       "p": 0.58,
+       "stato": "confermato",
+       "esito": "ok",
+       "risultato": "3-0"
+      },
+      {
+       "giorno": "2026-12-15",
+       "data": "15/12",
+       "ora": "02:30",
+       "desc": "Houston Rockets – New York Knicks · 1",
+       "partita": "Houston Rockets – New York Knicks",
+       "lega": "NBA",
+       "pick": "1",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.57,
+       "p": 0.628,
+       "stato": "confermato",
+       "esito": "ko",
+       "risultato": "107-113"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-16",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-16",
+       "data": "17/12",
+       "ora": "02:00",
+       "desc": "New Orleans Pelicans – New York Knicks · 2",
+       "partita": "New Orleans Pelicans – New York Knicks",
+       "lega": "NBA",
+       "pick": "2",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.52,
+       "p": 0.623,
+       "stato": "provvisorio",
+       "esito": "wait"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tri",
+   "nome": "Tris",
+   "desc": "Tre partite insieme · quota minima 3",
+   "base": 50,
+   "n": 3,
+   "def": 0.22,
+   "cicli": [
+    {
+     "inizio": "2026-12-10",
+     "fine": "sbagliata",
+     "fine_data": "2026-12-10",
+     "steps": [
+      {
+       "giorno": "2026-12-10",
+       "data": "Gio 10/12",
+       "ora": "18:45–21:00",
+       "desc": "AZ (1) + Leverkusen (1) + Olympiacos (2)",
+       "q": 3.15,
+       "p": 0.22,
+       "stato": "confermato",
+       "esito": "ko",
+       "risultato": "Celje-Olympiacos 1-1"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-11",
+     "fine": "sbagliata",
+     "fine_data": "2026-12-14",
+     "steps": [
+      {
+       "giorno": "2026-12-13",
+       "data": "13/12",
+       "ora": "15:00",
+       "desc": "Inter Over 2,5 + Napoli–Milan X2 + Arsenal (1)",
+       "partita": "Inter + Napoli + Arsenal",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Serie A",
+         "partita": "Inter – Torino",
+         "pick": "Over 2,5",
+         "mercato": "Over/Under 2,5"
+        },
+        {
+         "lega": "Serie A",
+         "partita": "Napoli – AC Milan",
+         "pick": "X2",
+         "mercato": "Doppia chance"
+        },
+        {
+         "lega": "Premier League",
+         "partita": "Arsenal – AFC Bournemouth",
+         "pick": "1",
+         "mercato": "Esito finale 1X2"
+        }
+       ],
+       "q": 3.52,
+       "p": 0.241,
+       "stato": "confermato",
+       "esito": "ok",
+       "risultato": "3-3 · 1-1 · 4-1"
+      },
+      {
+       "giorno": "2026-12-14",
+       "data": "14/12",
+       "ora": "18:30",
+       "desc": "Juventus (1) + Atalanta–Genoa Over 2,5 + Espanyol–Celta 1X",
+       "partita": "Juventus + Atalanta + Espanyol",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Serie A",
+         "partita": "Juventus – Monza",
+         "pick": "1",
+         "mercato": "Esito finale 1X2"
+        },
+        {
+         "lega": "Serie A",
+         "partita": "Atalanta – Genoa",
+         "pick": "Over 2,5",
+         "mercato": "Over/Under 2,5"
+        },
+        {
+         "lega": "Liga",
+         "partita": "Espanyol – Celta Vigo",
+         "pick": "1X",
+         "mercato": "Doppia chance"
+        }
+       ],
+       "q": 3.39,
+       "p": 0.264,
+       "stato": "confermato",
+       "esito": "ko",
+       "risultato": "1-2 · 3-0 · 1-1"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-15",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-15",
+       "data": "15/12",
+       "ora": "15:50",
+       "desc": "Al-Hazem–Al-Qadsiah Over 2,5 + Al-Ahli–Al-Ettifaq Over 2,5 + Spurs (2)",
+       "partita": "Al-Qadsiah + Al-Ahli + San Antonio Spurs",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Saudi Pro League",
+         "partita": "Al-Hazem – Al-Qadsiah",
+         "pick": "Over 2,5",
+         "mercato": "Over/Under 2,5"
+        },
+        {
+         "lega": "Saudi Pro League",
+         "partita": "Al-Ahli – Al-Ettifaq",
+         "pick": "Over 2,5",
+         "mercato": "Over/Under 2,5"
+        },
+        {
+         "lega": "NBA",
+         "partita": "Cleveland Cavaliers – San Antonio Spurs",
+         "pick": "2",
+         "mercato": "Vincente (testa a testa)"
+        }
+       ],
+       "q": 3.02,
+       "p": 0.256,
+       "stato": "confermato",
+       "esito": "ok",
+       "risultato": "1-6 · 3-1 · 113-117"
+      },
+      {
+       "giorno": "2026-12-16",
+       "data": "16/12",
+       "ora": "15:30",
+       "desc": "Al-Fateh–Al-Kholood X2 + Knicks (2) + Mavericks (2)",
+       "partita": "Al-Kholood + New York Knicks + Dallas Mavericks",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Saudi Pro League",
+         "partita": "Al-Fateh – Al-Kholood",
+         "pick": "X2",
+         "mercato": "Doppia chance"
+        },
+        {
+         "lega": "NBA",
+         "partita": "New Orleans Pelicans – New York Knicks",
+         "pick": "2",
+         "mercato": "Vincente (testa a testa)"
+        },
+        {
+         "lega": "NBA",
+         "partita": "Brooklyn Nets – Dallas Mavericks",
+         "pick": "2",
+         "mercato": "Vincente (testa a testa)"
+        }
+       ],
+       "q": 3.58,
+       "p": 0.234,
+       "stato": "confermato",
+       "esito": "wait"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "registro": [
+  {
+   "giorno": "2026-12-10",
+   "data": "10/12",
+   "desc": "AZ Alkmaar – Sturm Graz · 1",
+   "q": 1.42,
+   "p": 0.63,
+   "esito": "ok",
+   "risultato": "1-0"
+  },
+  {
+   "giorno": "2026-12-11",
+   "data": "11/12",
+   "desc": "NBA Cup, finale: San Antonio Spurs – Boston Celtics · 1",
+   "q": 1.68,
+   "p": 0.56,
+   "esito": "ko",
+   "risultato": "84-94"
+  },
+  {
+   "giorno": "2026-12-13",
+   "data": "13/12",
+   "desc": "Inter – Torino · Over 2,5",
+   "q": 1.4,
+   "p": 0.68,
+   "esito": "ok",
+   "risultato": "3-3"
+  },
+  {
+   "giorno": "2026-12-14",
+   "data": "14/12",
+   "desc": "Juventus – Monza · 1",
+   "q": 1.4,
+   "p": 0.69,
+   "esito": "ko",
+   "risultato": "1-2"
+  },
+  {
+   "giorno": "2026-12-15",
+   "data": "15/12",
+   "desc": "NBA: Utah Jazz – Minnesota Timberwolves · 2",
+   "q": 1.5,
+   "p": 0.645,
+   "esito": "ok",
+   "risultato": "115-119"
+  },
+  {
+   "giorno": "2026-12-16",
+   "data": "16/12",
+   "desc": "Al-Fateh – Al-Kholood · X2",
+   "q": 1.42,
+   "p": 0.642,
+   "esito": "wait"
+  }
+ ]
 }
