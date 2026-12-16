@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-16T00:40:00+01:00",
+ "aggiornato": "2026-12-16T08:35:00+01:00",
  "giorno": "2026-12-16",
  "titolo": "Consigli di mercoledì 16 dicembre",
  "consigli": [
@@ -51,6 +51,29 @@
    "scalata": true
   },
   {
+   "id": "s16-dal",
+   "giorno": "2026-12-16",
+   "lega": "NBA",
+   "fase": "Stagione regolare",
+   "data": "Gio 17/12",
+   "ora": "01:30",
+   "casa": "Brooklyn Nets",
+   "osp": "Dallas Mavericks",
+   "mercato": "Vincente (testa a testa)",
+   "pick": "2",
+   "gioco": "Vincono i Mavericks",
+   "segno": "2",
+   "q": 1.66,
+   "p": 0.586,
+   "pros": [
+    "ML -152/+128: mercato senza margine al 58%",
+    "numberFire: Mavericks al 60,7%",
+    "Dallas 14-10, Nets 9-16 con margine -5,4"
+   ],
+   "stato": "provvisorio",
+   "scalata": false
+  },
+  {
    "id": "s16-nas",
    "giorno": "2026-12-16",
    "lega": "Saudi Pro League",
@@ -96,7 +119,14 @@
    "scalata": false
   }
  ],
- "tris": null,
+ "tris": {
+  "id": "t16",
+  "legs": [
+   "s16-fat",
+   "s16-nyk",
+   "s16-dal"
+  ]
+ },
  "scalate": [
   {
    "id": "pru",
@@ -455,6 +485,41 @@
        "q": 3.02,
        "p": 0.256,
        "stato": "confermato",
+       "esito": "ok",
+       "risultato": "1-6 · 3-1 · 113-117"
+      },
+      {
+       "giorno": "2026-12-16",
+       "data": "16/12",
+       "ora": "15:30",
+       "desc": "Al-Fateh–Al-Kholood X2 + Knicks (2) + Mavericks (2)",
+       "partita": "Al-Kholood + New York Knicks + Dallas Mavericks",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Saudi Pro League",
+         "partita": "Al-Fateh – Al-Kholood",
+         "pick": "X2",
+         "mercato": "Doppia chance"
+        },
+        {
+         "lega": "NBA",
+         "partita": "New Orleans Pelicans – New York Knicks",
+         "pick": "2",
+         "mercato": "Vincente (testa a testa)"
+        },
+        {
+         "lega": "NBA",
+         "partita": "Brooklyn Nets – Dallas Mavericks",
+         "pick": "2",
+         "mercato": "Vincente (testa a testa)"
+        }
+       ],
+       "q": 3.58,
+       "p": 0.234,
+       "stato": "provvisorio",
        "esito": "wait"
       }
      ]
