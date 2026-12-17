@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-17T18:15:00+01:00",
+ "aggiornato": "2026-12-17T19:15:00+01:00",
  "giorno": "2026-12-17",
  "titolo": "Consigli di giovedì 17 dicembre",
  "consigli": [
@@ -345,7 +345,8 @@
        "q": 1.6,
        "p": 0.564,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ok",
+       "risultato": "1-0"
       }
      ]
     }
