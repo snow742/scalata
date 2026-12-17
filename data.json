@@ -1,9 +1,32 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-17T08:25:00+01:00",
+ "aggiornato": "2026-12-17T10:20:00+01:00",
  "giorno": "2026-12-17",
  "titolo": "Consigli di giovedì 17 dicembre",
  "consigli": [
+  {
+   "id": "n17-den",
+   "giorno": "2026-12-17",
+   "lega": "NBA",
+   "fase": "Stagione regolare",
+   "data": "Ven 18/12",
+   "ora": "03:00",
+   "casa": "Denver Nuggets",
+   "osp": "Atlanta Hawks",
+   "mercato": "Vincente (testa a testa)",
+   "pick": "1",
+   "gioco": "Vincono i Nuggets",
+   "segno": "1",
+   "q": 1.48,
+   "p": 0.638,
+   "pros": [
+    "Bet365 1,48/2,75: Nuggets senza margine al 65%",
+    "Modello Statz: Denver al 60%, 119-113",
+    "Hawks senza Jalen Johnson e McCollum"
+   ],
+   "stato": "provvisorio",
+   "scalata": true
+  },
   {
    "id": "s17-itt",
    "giorno": "2026-12-17",
