@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-17T13:15:00+01:00",
+ "aggiornato": "2026-12-17T14:15:00+01:00",
  "giorno": "2026-12-17",
  "titolo": "Consigli di giovedì 17 dicembre",
  "consigli": [
@@ -91,9 +91,9 @@
    "pros": [
     "NG 1,60 / GG 2,25: NG senza margine al 58,5%",
     "Foresportia: GG/NG al 50%, xG Abha 0,64",
-    "Abha senza vittorie, GG solo nel 38% delle gare Hilal"
+    "Abha 0,6 gol a gara, Hilal 5 clean sheet di fila in casa"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true
   }
  ],
@@ -343,7 +343,7 @@
        "mercato": "GG/NG",
        "q": 1.6,
        "p": 0.564,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
