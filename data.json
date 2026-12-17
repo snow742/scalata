@@ -1,106 +1,106 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-17T19:15:00+01:00",
- "giorno": "2026-12-17",
- "titolo": "Consigli di giovedì 17 dicembre",
+ "aggiornato": "2026-12-18T00:40:00+01:00",
+ "giorno": "2026-12-18",
+ "titolo": "Consigli di venerdì 18 dicembre",
  "consigli": [
   {
-   "id": "n17-phi",
-   "giorno": "2026-12-17",
-   "lega": "NBA",
+   "id": "a18-lec",
+   "giorno": "2026-12-18",
+   "lega": "Serie A",
    "fase": "Stagione regolare",
    "data": "Ven 18/12",
+   "ora": "20:45",
+   "casa": "Lecce",
+   "osp": "Inter",
+   "mercato": "Over/Under 2,5",
+   "pick": "Over 2,5",
+   "gioco": "Almeno 3 gol",
+   "segno": "Over 2,5",
+   "q": 1.4,
+   "p": 0.664,
+   "pros": [
+    "Over 1,40 / Under 3,00: Over senza margine al 68%",
+    "Wincomparator: Over 2,5 al 61%",
+    "Inter in trasferta: Over 2,5 in 5 gare su 5"
+   ],
+   "stato": "provvisorio",
+   "scalata": true
+  },
+  {
+   "id": "n18-okc",
+   "giorno": "2026-12-18",
+   "lega": "NBA",
+   "fase": "Stagione regolare",
+   "data": "Sab 19/12",
    "ora": "01:00",
-   "casa": "Philadelphia 76ers",
-   "osp": "Dallas Mavericks",
+   "casa": "Charlotte Hornets",
+   "osp": "Oklahoma City Thunder",
    "mercato": "Vincente (testa a testa)",
-   "pick": "1",
-   "gioco": "Vincono i 76ers",
-   "segno": "1",
-   "q": 1.44,
-   "p": 0.68,
+   "pick": "2",
+   "gioco": "Vincono i Thunder",
+   "segno": "2",
+   "q": 1.66,
+   "p": 0.6,
    "pros": [
-    "PointsBet 1,44 / Dallas 3,50: 76ers al 67% per il mercato",
-    "Modello Dimers: 76ers al 72,4%",
-    "In casa allo Xfinity Mobile Arena"
+    "Thunder -151 / Hornets +127: OKC al 58% per il mercato",
+    "DRatings: Thunder al 66,8%",
+    "Fuori J. Williams e Wallace, già nelle quote"
    ],
    "stato": "provvisorio",
    "scalata": true
   },
   {
-   "id": "n17-den",
-   "giorno": "2026-12-17",
+   "id": "n18-hou",
+   "giorno": "2026-12-18",
    "lega": "NBA",
    "fase": "Stagione regolare",
-   "data": "Ven 18/12",
-   "ora": "03:00",
-   "casa": "Denver Nuggets",
-   "osp": "Atlanta Hawks",
+   "data": "Sab 19/12",
+   "ora": "02:00",
+   "casa": "Memphis Grizzlies",
+   "osp": "Houston Rockets",
    "mercato": "Vincente (testa a testa)",
-   "pick": "1",
-   "gioco": "Vincono i Nuggets",
-   "segno": "1",
-   "q": 1.48,
-   "p": 0.638,
+   "pick": "2",
+   "gioco": "Vincono i Rockets",
+   "segno": "2",
+   "q": 1.63,
+   "p": 0.595,
    "pros": [
-    "Bet365 1,48/2,75: Nuggets senza margine al 65%",
-    "Modello Statz: Denver al 60%, 119-113",
-    "Hawks senza Jalen Johnson e McCollum"
+    "Rockets -158 / Grizzlies +133: Houston al 59%",
+    "DRatings: Rockets al 61,6%",
+    "Memphis senza Jerome, Boozer e Lopez"
    ],
    "stato": "provvisorio",
    "scalata": true
   },
   {
-   "id": "s17-itt",
-   "giorno": "2026-12-17",
-   "lega": "Saudi Pro League",
+   "id": "n18-orl",
+   "giorno": "2026-12-18",
+   "lega": "NBA",
    "fase": "Stagione regolare",
-   "data": "Gio 17/12",
-   "ora": "15:45",
-   "casa": "Al-Riyadh",
-   "osp": "Al-Ittihad",
-   "mercato": "Esito finale 1X2",
+   "data": "Sab 19/12",
+   "ora": "01:30",
+   "casa": "Brooklyn Nets",
+   "osp": "Orlando Magic",
+   "mercato": "Vincente (testa a testa)",
    "pick": "2",
-   "gioco": "Vince l'Al-Ittihad",
+   "gioco": "Vincono i Magic",
    "segno": "2",
-   "q": 1.5,
-   "p": 0.634,
+   "q": 1.7,
+   "p": 0.571,
    "pros": [
-    "Linebet 5,44/4,60/1,50: 2 senza margine al 62%",
-    "Foresportia: Al-Ittihad al 66,5%",
-    "Fuori Ríos e Kadesh, nessuna assenza in attacco"
+    "Magic -143 / Nets +128: Orlando al 57%",
+    "DRatings: Magic al 56,7%",
+    "Orlando ha vinto gli ultimi 5 scontri diretti"
    ],
-   "stato": "confermato",
-   "scalata": true
-  },
-  {
-   "id": "s17-hil",
-   "giorno": "2026-12-17",
-   "lega": "Saudi Pro League",
-   "fase": "Stagione regolare",
-   "data": "Gio 17/12",
-   "ora": "17:00",
-   "casa": "Al-Hilal",
-   "osp": "Abha",
-   "mercato": "GG/NG",
-   "pick": "NG",
-   "gioco": "Non segnano entrambe",
-   "segno": "NG",
-   "q": 1.6,
-   "p": 0.564,
-   "pros": [
-    "NG 1,60 / GG 2,25: NG senza margine al 58,5%",
-    "Foresportia: GG/NG al 50%, xG Abha 0,64",
-    "Abha 0,6 gol a gara, Hilal 5 clean sheet di fila in casa"
-   ],
-   "stato": "confermato",
+   "stato": "provvisorio",
    "scalata": true
   }
  ],
  "tris": [
-  "s17-itt",
-  "n17-den",
-  "n17-phi"
+  "a18-lec",
+  "n18-okc",
+  "n18-hou"
  ],
  "scalate": [
   {
@@ -208,6 +208,20 @@
        "stato": "confermato",
        "esito": "ok",
        "risultato": "0-2"
+      },
+      {
+       "giorno": "2026-12-18",
+       "data": "18/12",
+       "ora": "20:45",
+       "desc": "Lecce – Inter · Over 2,5",
+       "partita": "Lecce – Inter",
+       "lega": "Serie A",
+       "pick": "Over 2,5",
+       "mercato": "Over/Under 2,5",
+       "q": 1.4,
+       "p": 0.664,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -347,6 +361,20 @@
        "stato": "confermato",
        "esito": "ok",
        "risultato": "1-0"
+      },
+      {
+       "giorno": "2026-12-18",
+       "data": "19/12",
+       "ora": "01:00",
+       "desc": "Charlotte Hornets – Oklahoma City Thunder · 2",
+       "partita": "Charlotte Hornets – Oklahoma City Thunder",
+       "lega": "NBA",
+       "pick": "2",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.66,
+       "p": 0.6,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -632,6 +660,14 @@
    "p": 0.634,
    "esito": "ok",
    "risultato": "0-2"
+  },
+  {
+   "giorno": "2026-12-18",
+   "data": "18/12",
+   "desc": "Lecce – Inter · Over 2,5",
+   "q": 1.4,
+   "p": 0.664,
+   "esito": "wait"
   }
  ]
 }
