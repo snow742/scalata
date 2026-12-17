@@ -1,9 +1,32 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-17T10:20:00+01:00",
+ "aggiornato": "2026-12-17T11:25:00+01:00",
  "giorno": "2026-12-17",
  "titolo": "Consigli di giovedì 17 dicembre",
  "consigli": [
+  {
+   "id": "n17-phi",
+   "giorno": "2026-12-17",
+   "lega": "NBA",
+   "fase": "Stagione regolare",
+   "data": "Ven 18/12",
+   "ora": "01:00",
+   "casa": "Philadelphia 76ers",
+   "osp": "Dallas Mavericks",
+   "mercato": "Vincente (testa a testa)",
+   "pick": "1",
+   "gioco": "Vincono i 76ers",
+   "segno": "1",
+   "q": 1.44,
+   "p": 0.68,
+   "pros": [
+    "PointsBet 1,44 / Dallas 3,50: 76ers al 67% per il mercato",
+    "Modello Dimers: 76ers al 72,4%",
+    "In casa allo Xfinity Mobile Arena"
+   ],
+   "stato": "provvisorio",
+   "scalata": true
+  },
   {
    "id": "n17-den",
    "giorno": "2026-12-17",
@@ -74,7 +97,11 @@
    "scalata": true
   }
  ],
- "tris": null,
+ "tris": [
+  "s17-itt",
+  "n17-den",
+  "n17-phi"
+ ],
  "scalate": [
   {
    "id": "pru",
@@ -500,6 +527,40 @@
        "stato": "confermato",
        "esito": "ok",
        "risultato": "1-2 · 113-114 · 118-124"
+      },
+      {
+       "giorno": "2026-12-17",
+       "data": "17/12",
+       "ora": "15:45",
+       "desc": "Al-Ittihad (2) + 76ers (1) + Nuggets (1)",
+       "partita": "Al-Ittihad + Philadelphia 76ers + Denver Nuggets",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Saudi Pro League",
+         "partita": "Al-Riyadh – Al-Ittihad",
+         "pick": "2",
+         "mercato": "Esito finale 1X2"
+        },
+        {
+         "lega": "NBA",
+         "partita": "Philadelphia 76ers – Dallas Mavericks",
+         "pick": "1",
+         "mercato": "Vincente (testa a testa)"
+        },
+        {
+         "lega": "NBA",
+         "partita": "Denver Nuggets – Atlanta Hawks",
+         "pick": "1",
+         "mercato": "Vincente (testa a testa)"
+        }
+       ],
+       "q": 3.13,
+       "p": 0.276,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
