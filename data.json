@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-17T00:20:00+01:00",
+ "aggiornato": "2026-12-17T08:25:00+01:00",
  "giorno": "2026-12-17",
  "titolo": "Consigli di giovedì 17 dicembre",
  "consigli": [
@@ -48,7 +48,7 @@
     "Abha senza vittorie, GG solo nel 38% delle gare Hilal"
    ],
    "stato": "provvisorio",
-   "scalata": false
+   "scalata": true
   }
  ],
  "tris": null,
@@ -279,6 +279,21 @@
        "q": 1.52,
        "p": 0.623,
        "stato": "confermato",
+       "esito": "ok",
+       "risultato": "113-114"
+      },
+      {
+       "giorno": "2026-12-17",
+       "data": "17/12",
+       "ora": "17:00",
+       "desc": "Al-Hilal – Abha · NG",
+       "partita": "Al-Hilal – Abha",
+       "lega": "Saudi Pro League",
+       "pick": "NG",
+       "mercato": "GG/NG",
+       "q": 1.6,
+       "p": 0.564,
+       "stato": "provvisorio",
        "esito": "wait"
       }
      ]
@@ -460,7 +475,8 @@
        "q": 3.58,
        "p": 0.234,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ok",
+       "risultato": "1-2 · 113-114 · 118-124"
       }
      ]
     }
