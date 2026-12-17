@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-17T14:15:00+01:00",
+ "aggiornato": "2026-12-17T18:15:00+01:00",
  "giorno": "2026-12-17",
  "titolo": "Consigli di giovedì 17 dicembre",
  "consigli": [
@@ -206,7 +206,8 @@
        "q": 1.5,
        "p": 0.634,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ok",
+       "risultato": "0-2"
       }
      ]
     }
@@ -628,7 +629,8 @@
    "desc": "Al-Riyadh – Al-Ittihad · 2",
    "q": 1.5,
    "p": 0.634,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "0-2"
   }
  ]
 }
