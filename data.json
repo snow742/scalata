@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-17T11:25:00+01:00",
+ "aggiornato": "2026-12-17T13:15:00+01:00",
  "giorno": "2026-12-17",
  "titolo": "Consigli di giovedì 17 dicembre",
  "consigli": [
@@ -63,14 +63,14 @@
    "pick": "2",
    "gioco": "Vince l'Al-Ittihad",
    "segno": "2",
-   "q": 1.47,
-   "p": 0.636,
+   "q": 1.5,
+   "p": 0.634,
    "pros": [
-    "Linebet 5,33/4,60/1,47: 2 senza margine al 63%",
+    "Linebet 5,44/4,60/1,50: 2 senza margine al 62%",
     "Foresportia: Al-Ittihad al 66,5%",
-    "Al-Riyadh 15° con 2,29 gol subiti a partita"
+    "Fuori Ríos e Kadesh, nessuna assenza in attacco"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true
   },
   {
@@ -203,9 +203,9 @@
        "lega": "Saudi Pro League",
        "pick": "2",
        "mercato": "Esito finale 1X2",
-       "q": 1.47,
-       "p": 0.636,
-       "stato": "provvisorio",
+       "q": 1.5,
+       "p": 0.634,
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
@@ -557,9 +557,9 @@
          "mercato": "Vincente (testa a testa)"
         }
        ],
-       "q": 3.13,
-       "p": 0.276,
-       "stato": "provvisorio",
+       "q": 3.19,
+       "p": 0.275,
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
@@ -626,8 +626,8 @@
    "giorno": "2026-12-17",
    "data": "17/12",
    "desc": "Al-Riyadh – Al-Ittihad · 2",
-   "q": 1.47,
-   "p": 0.636,
+   "q": 1.5,
+   "p": 0.634,
    "esito": "wait"
   }
  ]
