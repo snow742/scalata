@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-18T18:15:00+01:00",
+ "aggiornato": "2026-12-18T19:20:00+01:00",
  "giorno": "2026-12-18",
  "titolo": "Consigli di venerdì 18 dicembre",
  "consigli": [
@@ -40,12 +40,12 @@
    "pick": "2",
    "gioco": "Vincono i Thunder",
    "segno": "2",
-   "q": 1.66,
-   "p": 0.6,
+   "q": 1.65,
+   "p": 0.622,
    "pros": [
-    "Thunder -151 / Hornets +127: OKC al 58% per il mercato",
+    "Thunder -154 / Hornets +154: OKC al 61% per il mercato",
     "DRatings: Thunder al 66,8%",
-    "Fuori J. Williams e Wallace, già nelle quote"
+    "Fuori Holmgren, J. Williams, Caruso: già nelle quote"
    ],
    "stato": "provvisorio",
    "scalata": true
@@ -63,10 +63,10 @@
    "pick": "2",
    "gioco": "Vincono i Rockets",
    "segno": "2",
-   "q": 1.63,
-   "p": 0.595,
+   "q": 1.52,
+   "p": 0.647,
    "pros": [
-    "Rockets -158 / Grizzlies +133: Houston al 59%",
+    "Rockets -192 / Grizzlies +192: Houston al 66%",
     "DRatings: Rockets al 61,6%",
     "Memphis senza Jerome, Boozer e Lopez"
    ],
@@ -371,8 +371,8 @@
        "lega": "NBA",
        "pick": "2",
        "mercato": "Vincente (testa a testa)",
-       "q": 1.66,
-       "p": 0.6,
+       "q": 1.65,
+       "p": 0.622,
        "stato": "provvisorio",
        "esito": "wait"
       }
@@ -629,9 +629,9 @@
          "mercato": "Vincente (testa a testa)"
         }
        ],
-       "q": 3.79,
-       "p": 0.237,
-       "stato": "provvisorio",
+       "q": 3.51,
+       "p": 0.267,
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
