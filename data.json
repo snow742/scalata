@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-18T08:15:00+01:00",
+ "aggiornato": "2026-12-18T18:15:00+01:00",
  "giorno": "2026-12-18",
  "titolo": "Consigli di venerdì 18 dicembre",
  "consigli": [
@@ -24,7 +24,7 @@
     "Wincomparator: Over 2,5 al 61%",
     "Inter in trasferta: Over 2,5 in 5 gare su 5"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true
   },
   {
@@ -220,7 +220,7 @@
        "mercato": "Over/Under 2,5",
        "q": 1.4,
        "p": 0.664,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
