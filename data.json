@@ -1,108 +1,158 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-18T23:20:00+01:00",
- "giorno": "2026-12-18",
- "titolo": "Consigli di venerdì 18 dicembre",
+ "aggiornato": "2026-12-19T00:25:00+01:00",
+ "giorno": "2026-12-19",
+ "titolo": "Consigli di sabato 19 dicembre",
  "consigli": [
   {
-   "id": "a18-lec",
-   "giorno": "2026-12-18",
-   "lega": "Serie A",
+   "id": "p19-mci",
+   "giorno": "2026-12-19",
+   "lega": "Premier League",
    "fase": "Stagione regolare",
-   "data": "Ven 18/12",
-   "ora": "20:45",
-   "casa": "Lecce",
-   "osp": "Inter",
+   "data": "Sab 19/12",
+   "ora": "16:00",
+   "casa": "Manchester City",
+   "osp": "Hull City",
    "mercato": "Over/Under 2,5",
    "pick": "Over 2,5",
    "gioco": "Almeno 3 gol",
    "segno": "Over 2,5",
-   "q": 1.4,
-   "p": 0.664,
+   "q": 1.44,
+   "p": 0.624,
    "pros": [
-    "Over 1,40 / Under 3,00: Over senza margine al 68%",
-    "Wincomparator: Over 2,5 al 61%",
-    "Inter in trasferta: Over 2,5 in 5 gare su 5"
+    "Over 1,44 / Under 2,75: Over senza margine al 66%",
+    "Foresportia: Over 2,5 al 53%, xG totali 2,61",
+    "City: 50 gol in 15 gare (30 fatti, 20 subiti)"
    ],
-   "stato": "confermato",
+   "stato": "provvisorio",
    "scalata": true,
-   "esito": "ok",
-   "risultato": "1-5"
+   "esito": "wait"
   },
   {
-   "id": "n18-okc",
-   "giorno": "2026-12-18",
-   "lega": "NBA",
+   "id": "c19-bri",
+   "giorno": "2026-12-19",
+   "lega": "Championship",
    "fase": "Stagione regolare",
    "data": "Sab 19/12",
-   "ora": "01:00",
-   "casa": "Charlotte Hornets",
-   "osp": "Oklahoma City Thunder",
-   "mercato": "Vincente (testa a testa)",
-   "pick": "2",
-   "gioco": "Vincono i Thunder",
-   "segno": "2",
-   "q": 1.65,
-   "p": 0.622,
+   "ora": "13:30",
+   "casa": "Bristol City",
+   "osp": "Cardiff City",
+   "mercato": "GG/NG",
+   "pick": "GG",
+   "gioco": "Segnano entrambe",
+   "segno": "GG",
+   "q": 1.44,
+   "p": 0.619,
    "pros": [
-    "Thunder -154 / Hornets +154: OKC al 61% per il mercato",
-    "DRatings: Thunder al 66,8%",
-    "Fuori Holmgren, J. Williams, Caruso: già nelle quote"
+    "GG 1,44 / NG 2,62: GG senza margine al 65%",
+    "Foresportia: GG al 54%",
+    "Ultime 5: entrambe subiscono 2,2 gol a partita"
    ],
-   "stato": "confermato",
-   "scalata": true
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
   },
   {
-   "id": "n18-hou",
-   "giorno": "2026-12-18",
-   "lega": "NBA",
+   "id": "p19-bou",
+   "giorno": "2026-12-19",
+   "lega": "Premier League",
    "fase": "Stagione regolare",
    "data": "Sab 19/12",
-   "ora": "02:00",
-   "casa": "Memphis Grizzlies",
-   "osp": "Houston Rockets",
-   "mercato": "Vincente (testa a testa)",
-   "pick": "2",
-   "gioco": "Vincono i Rockets",
-   "segno": "2",
-   "q": 1.52,
-   "p": 0.647,
+   "ora": "16:00",
+   "casa": "Bournemouth",
+   "osp": "Coventry City",
+   "mercato": "Over/Under 2,5",
+   "pick": "Over 2,5",
+   "gioco": "Almeno 3 gol",
+   "segno": "Over 2,5",
+   "q": 1.53,
+   "p": 0.611,
    "pros": [
-    "Rockets -192 / Grizzlies +192: Houston al 66%",
-    "DRatings: Rockets al 61,6%",
-    "Memphis senza Jerome, Boozer e Lopez"
+    "Over 1,53 / Under 2,50: Over senza margine al 62%",
+    "Foresportia: Over 2,5 al 58%, xG totali 2,82",
+    "Coventry: 2,8 gol subiti a partita nelle ultime 5"
    ],
-   "stato": "confermato",
-   "scalata": true
+   "stato": "provvisorio",
+   "scalata": true,
+   "esito": "wait"
   },
   {
-   "id": "n18-orl",
-   "giorno": "2026-12-18",
-   "lega": "NBA",
+   "id": "p19-bre",
+   "giorno": "2026-12-19",
+   "lega": "Premier League",
    "fase": "Stagione regolare",
    "data": "Sab 19/12",
-   "ora": "01:30",
-   "casa": "Brooklyn Nets",
-   "osp": "Orlando Magic",
-   "mercato": "Vincente (testa a testa)",
-   "pick": "2",
-   "gioco": "Vincono i Magic",
-   "segno": "2",
-   "q": 1.7,
-   "p": 0.571,
+   "ora": "13:30",
+   "casa": "Brentford",
+   "osp": "Newcastle United",
+   "mercato": "Over/Under 2,5",
+   "pick": "Over 2,5",
+   "gioco": "Almeno 3 gol",
+   "segno": "Over 2,5",
+   "q": 1.57,
+   "p": 0.592,
    "pros": [
-    "Magic -143 / Nets +128: Orlando al 57%",
-    "DRatings: Magic al 56,7%",
-    "Orlando ha vinto gli ultimi 5 scontri diretti"
+    "Over 1,57 / Under 2,37: Over senza margine al 60%",
+    "Foresportia: Over 2,5 al 56%, xG totali 2,75",
+    "Brentford: 2,4 gol fatti a partita nelle ultime 5"
    ],
-   "stato": "confermato",
-   "scalata": true
+   "stato": "provvisorio",
+   "scalata": true,
+   "esito": "wait"
+  },
+  {
+   "id": "c19-sou",
+   "giorno": "2026-12-19",
+   "lega": "Championship",
+   "fase": "Stagione regolare",
+   "data": "Sab 19/12",
+   "ora": "16:00",
+   "casa": "Southampton",
+   "osp": "Blackburn Rovers",
+   "mercato": "Esito finale 1X2",
+   "pick": "1",
+   "gioco": "Vince il Southampton",
+   "segno": "1",
+   "q": 1.57,
+   "p": 0.582,
+   "pros": [
+    "Quote 1,57 / 4,33 / 4,75: 1 senza margine al 59%",
+    "Foresportia: vittoria Southampton al 56%",
+    "xG modello 1,74 contro 0,91"
+   ],
+   "stato": "provvisorio",
+   "scalata": true,
+   "esito": "wait"
+  },
+  {
+   "id": "c19-swa",
+   "giorno": "2026-12-19",
+   "lega": "Championship",
+   "fase": "Stagione regolare",
+   "data": "Sab 19/12",
+   "ora": "13:30",
+   "casa": "Swansea City",
+   "osp": "Preston North End",
+   "mercato": "Esito finale 1X2",
+   "pick": "1",
+   "gioco": "Vince lo Swansea",
+   "segno": "1",
+   "q": 1.51,
+   "p": 0.581,
+   "pros": [
+    "Quote 1,51 / 4,33 / 5,50: 1 senza margine al 62%",
+    "Preston ultimo in classifica (24°)",
+    "Foresportia più cauto: Swansea al 47,5%"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
   }
  ],
  "tris": [
-  "a18-lec",
-  "n18-okc",
-  "n18-hou"
+  "p19-mci",
+  "p19-bou",
+  "c19-sou"
  ],
  "scalate": [
   {
@@ -225,6 +275,20 @@
        "stato": "confermato",
        "esito": "ok",
        "risultato": "1-5"
+      },
+      {
+       "giorno": "2026-12-19",
+       "data": "19/12",
+       "ora": "16:00",
+       "desc": "Manchester City – Hull City · Over 2,5",
+       "partita": "Manchester City – Hull City",
+       "lega": "Premier League",
+       "pick": "Over 2,5",
+       "mercato": "Over/Under 2,5",
+       "q": 1.44,
+       "p": 0.624,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -714,6 +778,14 @@
    "p": 0.664,
    "esito": "ok",
    "risultato": "1-5"
+  },
+  {
+   "giorno": "2026-12-19",
+   "data": "19/12",
+   "desc": "Manchester City – Hull City · Over 2,5",
+   "q": 1.44,
+   "p": 0.624,
+   "esito": "wait"
   }
  ]
 }
