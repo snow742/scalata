@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-18T22:15:00+01:00",
+ "aggiornato": "2026-12-18T23:20:00+01:00",
  "giorno": "2026-12-18",
  "titolo": "Consigli di venerdì 18 dicembre",
  "consigli": [
@@ -25,7 +25,9 @@
     "Inter in trasferta: Over 2,5 in 5 gare su 5"
    ],
    "stato": "confermato",
-   "scalata": true
+   "scalata": true,
+   "esito": "ok",
+   "risultato": "1-5"
   },
   {
    "id": "n18-okc",
@@ -70,7 +72,7 @@
     "DRatings: Rockets al 61,6%",
     "Memphis senza Jerome, Boozer e Lopez"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true
   },
   {
@@ -93,7 +95,7 @@
     "DRatings: Magic al 56,7%",
     "Orlando ha vinto gli ultimi 5 scontri diretti"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true
   }
  ],
@@ -221,7 +223,8 @@
        "q": 1.4,
        "p": 0.664,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ok",
+       "risultato": "1-5"
       }
      ]
     }
@@ -709,7 +712,8 @@
    "desc": "Lecce – Inter · Over 2,5",
    "q": 1.4,
    "p": 0.664,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "1-5"
   }
  ]
 }
