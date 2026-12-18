@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-18T00:40:00+01:00",
+ "aggiornato": "2026-12-18T08:15:00+01:00",
  "giorno": "2026-12-18",
  "titolo": "Consigli di venerdì 18 dicembre",
  "consigli": [
@@ -485,8 +485,8 @@
     },
     {
      "inizio": "2026-12-15",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-17",
      "steps": [
       {
        "giorno": "2026-12-15",
@@ -590,6 +590,48 @@
        "q": 3.19,
        "p": 0.275,
        "stato": "confermato",
+       "esito": "ko",
+       "risultato": "0-2 · 111-108 · 115-122"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-18",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-18",
+       "data": "18/12",
+       "ora": "20:45",
+       "desc": "Lecce–Inter Over 2,5 + Thunder (2) + Rockets (2)",
+       "partita": "Inter + Oklahoma City Thunder + Houston Rockets",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Serie A",
+         "partita": "Lecce – Inter",
+         "pick": "Over 2,5",
+         "mercato": "Over/Under 2,5"
+        },
+        {
+         "lega": "NBA",
+         "partita": "Charlotte Hornets – Oklahoma City Thunder",
+         "pick": "2",
+         "mercato": "Vincente (testa a testa)"
+        },
+        {
+         "lega": "NBA",
+         "partita": "Memphis Grizzlies – Houston Rockets",
+         "pick": "2",
+         "mercato": "Vincente (testa a testa)"
+        }
+       ],
+       "q": 3.79,
+       "p": 0.237,
+       "stato": "provvisorio",
        "esito": "wait"
       }
      ]
