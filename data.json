@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-18T19:20:00+01:00",
+ "aggiornato": "2026-12-18T22:15:00+01:00",
  "giorno": "2026-12-18",
  "titolo": "Consigli di venerdì 18 dicembre",
  "consigli": [
@@ -47,7 +47,7 @@
     "DRatings: Thunder al 66,8%",
     "Fuori Holmgren, J. Williams, Caruso: già nelle quote"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true
   },
   {
@@ -373,7 +373,7 @@
        "mercato": "Vincente (testa a testa)",
        "q": 1.65,
        "p": 0.622,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
