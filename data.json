@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-19T16:15:00+01:00",
+ "aggiornato": "2026-12-19T18:20:00+01:00",
  "giorno": "2026-12-19",
  "titolo": "Consigli di sabato 19 dicembre",
  "consigli": [
@@ -26,7 +26,8 @@
    ],
    "stato": "confermato",
    "scalata": true,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "2-1"
   },
   {
    "id": "c19-bri",
@@ -75,7 +76,8 @@
    ],
    "stato": "confermato",
    "scalata": true,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "1-1"
   },
   {
    "id": "p19-bre",
@@ -124,7 +126,8 @@
    ],
    "stato": "confermato",
    "scalata": true,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "3-2"
   },
   {
    "id": "c19-swa",
@@ -216,8 +219,8 @@
     },
     {
      "inizio": "2026-12-15",
-     "fine": null,
-     "fine_data": null,
+     "fine": "riuscita",
+     "fine_data": "2026-12-19",
      "steps": [
       {
        "giorno": "2026-12-15",
@@ -291,7 +294,8 @@
        "q": 1.44,
        "p": 0.624,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ok",
+       "risultato": "2-1"
       }
      ]
     }
@@ -451,8 +455,8 @@
     },
     {
      "inizio": "2026-12-19",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-19",
      "steps": [
       {
        "giorno": "2026-12-19",
@@ -466,7 +470,8 @@
        "q": 1.53,
        "p": 0.611,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "1-1"
       }
      ]
     }
@@ -731,8 +736,8 @@
     },
     {
      "inizio": "2026-12-19",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-19",
      "steps": [
       {
        "giorno": "2026-12-19",
@@ -766,7 +771,8 @@
        "q": 3.46,
        "p": 0.222,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "2-1 · 1-1 · 3-2"
       }
      ]
     }
@@ -852,7 +858,8 @@
    "desc": "Manchester City – Hull City · Over 2,5",
    "q": 1.44,
    "p": 0.624,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "2-1"
   }
  ]
 }
