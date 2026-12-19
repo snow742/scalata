@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-19T08:20:00+01:00",
+ "aggiornato": "2026-12-19T11:15:00+01:00",
  "giorno": "2026-12-19",
  "titolo": "Consigli di sabato 19 dicembre",
  "consigli": [
@@ -48,7 +48,7 @@
     "Foresportia: GG al 54%",
     "Ultime 5: entrambe subiscono 2,2 gol a partita"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -96,7 +96,7 @@
     "Foresportia: Over 2,5 al 56%, xG totali 2,75",
     "Brentford: 2,4 gol fatti a partita nelle ultime 5"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true,
    "esito": "wait"
   },
@@ -144,7 +144,7 @@
     "Preston ultimo in classifica (24°)",
     "Foresportia più cauto: Swansea al 47,5%"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   }
