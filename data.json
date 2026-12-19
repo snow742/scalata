@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-19T11:15:00+01:00",
+ "aggiornato": "2026-12-19T13:15:00+01:00",
  "giorno": "2026-12-19",
  "titolo": "Consigli di sabato 19 dicembre",
  "consigli": [
@@ -24,7 +24,7 @@
     "Foresportia: Over 2,5 al 53%, xG totali 2,61",
     "City: 50 gol in 15 gare (30 fatti, 20 subiti)"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true,
    "esito": "wait"
   },
@@ -72,7 +72,7 @@
     "Foresportia: Over 2,5 al 58%, xG totali 2,82",
     "Coventry: 2,8 gol subiti a partita nelle ultime 5"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true,
    "esito": "wait"
   },
@@ -120,7 +120,7 @@
     "Foresportia: vittoria Southampton al 56%",
     "xG modello 1,74 contro 0,91"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true,
    "esito": "wait"
   },
@@ -287,7 +287,7 @@
        "mercato": "Over/Under 2,5",
        "q": 1.44,
        "p": 0.624,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
@@ -462,7 +462,7 @@
        "mercato": "Over/Under 2,5",
        "q": 1.53,
        "p": 0.611,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
@@ -762,7 +762,7 @@
        ],
        "q": 3.46,
        "p": 0.222,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
