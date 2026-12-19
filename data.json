@@ -777,6 +777,72 @@
      ]
     }
    ]
+  },
+  {
+   "id": "o20",
+   "nome": "Obiettivo 1000",
+   "desc": "50 € → 1.000 € (×20) · quote 1,40–1,70",
+   "base": 50,
+   "obiettivo": 20,
+   "basi": [
+    25,
+    50,
+    100,
+    150
+   ],
+   "n": 8,
+   "def": 0.6,
+   "cicli": [
+    {
+     "inizio": "2026-12-20",
+     "fine": null,
+     "fine_data": null,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "id": "o100",
+   "nome": "Obiettivo 5000",
+   "desc": "50 € → 5.000 € (×100) · quote 1,40–1,70",
+   "base": 50,
+   "obiettivo": 100,
+   "basi": [
+    25,
+    50,
+    100
+   ],
+   "n": 12,
+   "def": 0.6,
+   "cicli": [
+    {
+     "inizio": "2026-12-20",
+     "fine": null,
+     "fine_data": null,
+     "steps": []
+    }
+   ]
+  },
+  {
+   "id": "o200",
+   "nome": "Obiettivo 10.000",
+   "desc": "50 € → 10.000 € (×200) · quote 1,40–1,70",
+   "base": 50,
+   "obiettivo": 200,
+   "basi": [
+    25,
+    50
+   ],
+   "n": 14,
+   "def": 0.6,
+   "cicli": [
+    {
+     "inizio": "2026-12-20",
+     "fine": null,
+     "fine_data": null,
+     "steps": []
+    }
+   ]
   }
  ],
  "registro": [
