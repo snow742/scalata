@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-20T20:15:00+01:00",
+ "aggiornato": "2026-12-20T21:05:00+01:00",
  "giorno": "2026-12-20",
  "titolo": "Consigli di domenica 20 dicembre",
  "consigli": [
@@ -100,7 +100,8 @@
    ],
    "stato": "confermato",
    "scalata": true,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "1-0"
   },
   {
    "id": "p20-bri",
@@ -220,7 +221,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "0-2"
   },
   {
    "id": "l20-ray",
@@ -339,7 +341,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "1-0"
   },
   {
    "id": "a20-tor",
@@ -410,7 +413,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "2-0"
   },
   {
    "id": "b20-cat",
@@ -809,8 +813,8 @@
     },
     {
      "inizio": "2026-12-20",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-20",
      "steps": [
       {
        "giorno": "2026-12-20",
@@ -824,23 +828,10 @@
        "q": 1.53,
        "p": 0.624,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "1-0"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-20",
-      "data": "20/12",
-      "ora": "20:45",
-      "desc": "Atalanta – Napoli · X2",
-      "partita": "Atalanta – Napoli",
-      "lega": "Serie A",
-      "pick": "X2",
-      "mercato": "Doppia chance",
-      "q": 1.5,
-      "p": 0.636,
-      "stato": "confermato",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -1145,8 +1136,8 @@
     },
     {
      "inizio": "2026-12-20",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-20",
      "steps": [
       {
        "giorno": "2026-12-20",
@@ -1180,7 +1171,8 @@
        "q": 3.21,
        "p": 0.255,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "5-0 · 1-0 · –"
       }
      ]
     }
