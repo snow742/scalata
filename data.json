@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-20T15:00:00+01:00",
+ "aggiornato": "2026-12-20T16:00:00+01:00",
  "giorno": "2026-12-20",
  "titolo": "Consigli di domenica 20 dicembre",
  "consigli": [
@@ -96,7 +96,7 @@
     "Foresportia: X2 al 66%",
     "Getafe: 0 gol fatti nelle ultime 5"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true,
    "esito": "wait"
   },
@@ -213,7 +213,7 @@
     "Under 1,62 / Over 2,30: Under senza margine al 59%",
     "Foresportia: Under 2,5 al 52,5%"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -239,7 +239,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "3-2"
   },
   {
    "id": "s20-cas",
@@ -285,7 +286,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "3-2"
   },
   {
    "id": "p20-for",
@@ -375,7 +377,7 @@
     "GG 1,67 / NG 2,10: GG senza margine al 56%",
     "Foresportia: GG al 51%"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -398,7 +400,7 @@
     "Quote 1,75 / 3,70 / 4,75: 1 senza margine al 54%",
     "Modello non trovato: solo mercato"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -797,7 +799,7 @@
        "mercato": "Doppia chance",
        "q": 1.53,
        "p": 0.624,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
