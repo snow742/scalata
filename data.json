@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-20T16:00:00+01:00",
+ "aggiornato": "2026-12-20T17:10:00+01:00",
  "giorno": "2026-12-20",
  "titolo": "Consigli di domenica 20 dicembre",
  "consigli": [
@@ -122,7 +122,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "4-0"
   },
   {
    "id": "p20-sun",
@@ -192,7 +193,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "1-2"
   },
   {
    "id": "a20-gen",
@@ -310,7 +312,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "2-1"
   },
   {
    "id": "s20-and",
@@ -331,7 +334,7 @@
     "Quote 1,58 / 3,75 / 5,50: 1 senza margine al 59%",
     "Foresportia più cauto: Andorra al 45%"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -356,7 +359,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "1-0"
   },
   {
    "id": "p20-ars2",
@@ -425,7 +429,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "1-1"
   }
  ],
  "tris": [
@@ -1155,7 +1160,7 @@
        ],
        "q": 3.21,
        "p": 0.255,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
