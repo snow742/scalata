@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-20T23:05:00+01:00",
+ "aggiornato": "2026-12-21T00:00:00+01:00",
  "giorno": "2026-12-20",
  "titolo": "Consigli di domenica 20 dicembre",
  "consigli": [
@@ -271,7 +271,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "1-0"
   },
   {
    "id": "l20-ray2",
