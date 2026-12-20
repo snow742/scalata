@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-20T18:05:00+01:00",
+ "aggiornato": "2026-12-20T19:00:00+01:00",
  "giorno": "2026-12-20",
  "titolo": "Consigli di domenica 20 dicembre",
  "consigli": [
@@ -48,7 +48,7 @@
     "Foresportia: X2 al 68%",
     "Napoli: 0,6 gol subiti a partita nelle ultime 5"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true,
    "esito": "wait"
   },
@@ -264,7 +264,7 @@
     "Over 1,67 / Under 2,15: Over senza margine al 56%",
     "Foresportia: Over 2,5 al 58%, xG totali 2,81"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -609,7 +609,7 @@
       "mercato": "Doppia chance",
       "q": 1.5,
       "p": 0.636,
-      "stato": "provvisorio",
+      "stato": "confermato",
       "esito": "wait"
      }
     }
@@ -820,7 +820,7 @@
       "mercato": "Doppia chance",
       "q": 1.5,
       "p": 0.636,
-      "stato": "provvisorio",
+      "stato": "confermato",
       "esito": "wait"
      }
     }
@@ -1214,7 +1214,7 @@
       "mercato": "Doppia chance",
       "q": 1.5,
       "p": 0.636,
-      "stato": "provvisorio",
+      "stato": "confermato",
       "esito": "wait"
      }
     }
@@ -1265,7 +1265,7 @@
       "mercato": "Doppia chance",
       "q": 1.5,
       "p": 0.636,
-      "stato": "provvisorio",
+      "stato": "confermato",
       "esito": "wait"
      }
     }
@@ -1315,7 +1315,7 @@
       "mercato": "Doppia chance",
       "q": 1.5,
       "p": 0.636,
-      "stato": "provvisorio",
+      "stato": "confermato",
       "esito": "wait"
      }
     }
