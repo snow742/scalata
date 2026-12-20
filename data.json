@@ -1,164 +1,434 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-19T18:20:00+01:00",
- "giorno": "2026-12-19",
- "titolo": "Consigli di sabato 19 dicembre",
+ "aggiornato": "2026-12-20T01:15:00+01:00",
+ "giorno": "2026-12-20",
+ "titolo": "Consigli di domenica 20 dicembre",
  "consigli": [
   {
-   "id": "p19-mci",
-   "giorno": "2026-12-19",
+   "id": "b20-pal",
+   "giorno": "2026-12-20",
+   "lega": "Serie B",
+   "fase": "Stagione regolare",
+   "data": "Dom 20/12",
+   "ora": "17:15",
+   "casa": "Palermo",
+   "osp": "Virtus Entella",
+   "mercato": "Esito finale 1X2",
+   "pick": "1",
+   "gioco": "Vince il Palermo",
+   "segno": "1",
+   "q": 1.4,
+   "p": 0.643,
+   "pros": [
+    "Quote 1,40 / 4,20 / 6,50: 1 senza margine al 65%",
+    "Foresportia: vittoria Palermo al 63%",
+    "Palermo 1° con 2,4 gol a partita nelle ultime 5"
+   ],
+   "stato": "provvisorio",
+   "scalata": true,
+   "esito": "wait"
+  },
+  {
+   "id": "a20-ata",
+   "giorno": "2026-12-20",
+   "lega": "Serie A",
+   "fase": "Stagione regolare",
+   "data": "Dom 20/12",
+   "ora": "20:45",
+   "casa": "Atalanta",
+   "osp": "Napoli",
+   "mercato": "Doppia chance",
+   "pick": "X2",
+   "gioco": "Napoli o pareggio",
+   "segno": "X2",
+   "q": 1.5,
+   "p": 0.636,
+   "pros": [
+    "Quote 2,50 / 3,75 / 2,60: X2 senza margine al 62%",
+    "Foresportia: X2 al 68%",
+    "Napoli: 0,6 gol subiti a partita nelle ultime 5"
+   ],
+   "stato": "provvisorio",
+   "scalata": true,
+   "esito": "wait"
+  },
+  {
+   "id": "p20-ars",
+   "giorno": "2026-12-20",
    "lega": "Premier League",
    "fase": "Stagione regolare",
-   "data": "Sab 19/12",
-   "ora": "16:00",
-   "casa": "Manchester City",
-   "osp": "Hull City",
+   "data": "Dom 20/12",
+   "ora": "17:30",
+   "casa": "Arsenal",
+   "osp": "Manchester United",
    "mercato": "Over/Under 2,5",
    "pick": "Over 2,5",
    "gioco": "Almeno 3 gol",
    "segno": "Over 2,5",
    "q": 1.44,
-   "p": 0.624,
+   "p": 0.628,
    "pros": [
     "Over 1,44 / Under 2,75: Over senza margine al 66%",
-    "Foresportia: Over 2,5 al 53%, xG totali 2,61",
-    "City: 50 gol in 15 gare (30 fatti, 20 subiti)"
+    "Foresportia: Over 2,5 al 55%, xG totali 2,67",
+    "United: 2,6 gol subiti a partita nelle ultime 5"
    ],
-   "stato": "confermato",
+   "stato": "provvisorio",
    "scalata": true,
-   "esito": "ok",
-   "risultato": "2-1"
+   "esito": "wait"
   },
   {
-   "id": "c19-bri",
-   "giorno": "2026-12-19",
-   "lega": "Championship",
+   "id": "l20-get",
+   "giorno": "2026-12-20",
+   "lega": "Liga",
    "fase": "Stagione regolare",
-   "data": "Sab 19/12",
-   "ora": "13:30",
-   "casa": "Bristol City",
-   "osp": "Cardiff City",
-   "mercato": "GG/NG",
-   "pick": "GG",
-   "gioco": "Segnano entrambe",
-   "segno": "GG",
-   "q": 1.44,
-   "p": 0.619,
+   "data": "Dom 20/12",
+   "ora": "18:30",
+   "casa": "Getafe",
+   "osp": "Levante",
+   "mercato": "Doppia chance",
+   "pick": "X2",
+   "gioco": "Levante o pareggio",
+   "segno": "X2",
+   "q": 1.53,
+   "p": 0.624,
    "pros": [
-    "GG 1,44 / NG 2,62: GG senza margine al 65%",
-    "Foresportia: GG al 54%",
-    "Ultime 5: entrambe subiscono 2,2 gol a partita"
+    "Quote 2,45 / 3,10 / 3,10: X2 senza margine al 61%",
+    "Foresportia: X2 al 66%",
+    "Getafe: 0 gol fatti nelle ultime 5"
    ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "1-4"
+   "stato": "provvisorio",
+   "scalata": true,
+   "esito": "wait"
   },
   {
-   "id": "p19-bou",
-   "giorno": "2026-12-19",
+   "id": "p20-bri",
+   "giorno": "2026-12-20",
    "lega": "Premier League",
    "fase": "Stagione regolare",
-   "data": "Sab 19/12",
-   "ora": "16:00",
-   "casa": "Bournemouth",
-   "osp": "Coventry City",
+   "data": "Dom 20/12",
+   "ora": "15:00",
+   "casa": "Brighton & Hove Albion",
+   "osp": "Ipswich Town",
    "mercato": "Over/Under 2,5",
    "pick": "Over 2,5",
    "gioco": "Almeno 3 gol",
    "segno": "Over 2,5",
    "q": 1.53,
-   "p": 0.611,
+   "p": 0.617,
    "pros": [
     "Over 1,53 / Under 2,50: Over senza margine al 62%",
-    "Foresportia: Over 2,5 al 58%, xG totali 2,82",
-    "Coventry: 2,8 gol subiti a partita nelle ultime 5"
+    "Foresportia: Over 2,5 al 61%, xG totali 2,94",
+    "Ipswich: 2,2 gol subiti a partita nelle ultime 5"
    ],
-   "stato": "confermato",
-   "scalata": true,
-   "esito": "ko",
-   "risultato": "1-1"
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
   },
   {
-   "id": "p19-bre",
-   "giorno": "2026-12-19",
+   "id": "p20-sun",
+   "giorno": "2026-12-20",
    "lega": "Premier League",
    "fase": "Stagione regolare",
-   "data": "Sab 19/12",
-   "ora": "13:30",
-   "casa": "Brentford",
-   "osp": "Newcastle United",
+   "data": "Dom 20/12",
+   "ora": "15:00",
+   "casa": "Sunderland",
+   "osp": "Crystal Palace",
+   "mercato": "Doppia chance",
+   "pick": "X2",
+   "gioco": "Crystal Palace o pareggio",
+   "segno": "X2",
+   "q": 1.57,
+   "p": 0.586,
+   "pros": [
+    "Quote 2,30 / 3,30 / 3,20: X2 senza margine al 59%",
+    "Modello non trovato: solo mercato"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "a20-fio",
+   "giorno": "2026-12-20",
+   "lega": "Serie A",
+   "fase": "Stagione regolare",
+   "data": "Dom 20/12",
+   "ora": "12:30",
+   "casa": "Fiorentina",
+   "osp": "Bologna",
+   "mercato": "Doppia chance",
+   "pick": "X2",
+   "gioco": "Bologna o pareggio",
+   "segno": "X2",
+   "q": 1.62,
+   "p": 0.579,
+   "pros": [
+    "Quote 2,25 / 3,30 / 3,25: X2 senza margine al 58%",
+    "Modello non trovato: solo mercato"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "a20-ven",
+   "giorno": "2026-12-20",
+   "lega": "Serie A",
+   "fase": "Stagione regolare",
+   "data": "Dom 20/12",
+   "ora": "15:00",
+   "casa": "Venezia",
+   "osp": "Monza",
+   "mercato": "Doppia chance",
+   "pick": "X2",
+   "gioco": "Monza o pareggio",
+   "segno": "X2",
+   "q": 1.62,
+   "p": 0.577,
+   "pros": [
+    "Quote 2,25 / 3,40 / 3,20: X2 senza margine al 58%",
+    "Modello non trovato: solo mercato"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "a20-gen",
+   "giorno": "2026-12-20",
+   "lega": "Serie A",
+   "fase": "Stagione regolare",
+   "data": "Dom 20/12",
+   "ora": "18:00",
+   "casa": "Genoa",
+   "osp": "Udinese",
+   "mercato": "Over/Under 2,5",
+   "pick": "Under 2,5",
+   "gioco": "Al massimo 2 gol",
+   "segno": "Under 2,5",
+   "q": 1.62,
+   "p": 0.571,
+   "pros": [
+    "Under 1,62 / Over 2,30: Under senza margine al 59%",
+    "Foresportia: Under 2,5 al 52,5%"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "l20-ray",
+   "giorno": "2026-12-20",
+   "lega": "Liga",
+   "fase": "Stagione regolare",
+   "data": "Dom 20/12",
+   "ora": "14:00",
+   "casa": "Rayo Vallecano",
+   "osp": "Malaga",
+   "mercato": "Esito finale 1X2",
+   "pick": "1",
+   "gioco": "Vince il Rayo",
+   "segno": "1",
+   "q": 1.6,
+   "p": 0.57,
+   "pros": [
+    "Quote 1,60 / 4,20 / 5,00: 1 senza margine al 59%",
+    "Foresportia: Rayo al 52%",
+    "Malaga ultimo, 3,8 gol subiti a partita nelle ultime 5"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "s20-cas",
+   "giorno": "2026-12-20",
+   "lega": "Segunda División",
+   "fase": "Stagione regolare",
+   "data": "Dom 20/12",
+   "ora": "21:00",
+   "casa": "Castellón",
+   "osp": "Granada",
    "mercato": "Over/Under 2,5",
    "pick": "Over 2,5",
    "gioco": "Almeno 3 gol",
    "segno": "Over 2,5",
-   "q": 1.57,
-   "p": 0.592,
+   "q": 1.67,
+   "p": 0.567,
    "pros": [
-    "Over 1,57 / Under 2,37: Over senza margine al 60%",
-    "Foresportia: Over 2,5 al 56%, xG totali 2,75",
-    "Brentford: 2,4 gol fatti a partita nelle ultime 5"
+    "Over 1,67 / Under 2,15: Over senza margine al 56%",
+    "Foresportia: Over 2,5 al 58%, xG totali 2,81"
    ],
-   "stato": "confermato",
-   "scalata": true,
-   "esito": "ok",
-   "risultato": "1-4"
-  },
-  {
-   "id": "c19-sou",
-   "giorno": "2026-12-19",
-   "lega": "Championship",
-   "fase": "Stagione regolare",
-   "data": "Sab 19/12",
-   "ora": "16:00",
-   "casa": "Southampton",
-   "osp": "Blackburn Rovers",
-   "mercato": "Esito finale 1X2",
-   "pick": "1",
-   "gioco": "Vince il Southampton",
-   "segno": "1",
-   "q": 1.57,
-   "p": 0.582,
-   "pros": [
-    "Quote 1,57 / 4,33 / 4,75: 1 senza margine al 59%",
-    "Foresportia: vittoria Southampton al 56%",
-    "xG modello 1,74 contro 0,91"
-   ],
-   "stato": "confermato",
-   "scalata": true,
-   "esito": "ok",
-   "risultato": "3-2"
-  },
-  {
-   "id": "c19-swa",
-   "giorno": "2026-12-19",
-   "lega": "Championship",
-   "fase": "Stagione regolare",
-   "data": "Sab 19/12",
-   "ora": "13:30",
-   "casa": "Swansea City",
-   "osp": "Preston North End",
-   "mercato": "Esito finale 1X2",
-   "pick": "1",
-   "gioco": "Vince lo Swansea",
-   "segno": "1",
-   "q": 1.51,
-   "p": 0.581,
-   "pros": [
-    "Quote 1,51 / 4,33 / 5,50: 1 senza margine al 62%",
-    "Preston ultimo in classifica (24°)",
-    "Foresportia più cauto: Swansea al 47,5%"
-   ],
-   "stato": "confermato",
+   "stato": "provvisorio",
    "scalata": false,
-   "esito": "ko",
-   "risultato": "1-1"
+   "esito": "wait"
+  },
+  {
+   "id": "l20-ray2",
+   "giorno": "2026-12-20",
+   "lega": "Liga",
+   "fase": "Stagione regolare",
+   "data": "Dom 20/12",
+   "ora": "14:00",
+   "casa": "Rayo Vallecano",
+   "osp": "Malaga",
+   "mercato": "Over/Under 2,5",
+   "pick": "Over 2,5",
+   "gioco": "Almeno 3 gol",
+   "segno": "Over 2,5",
+   "q": 1.67,
+   "p": 0.553,
+   "pros": [
+    "Over 1,67 / Under 2,20: Over senza margine al 57%",
+    "Foresportia: Over 2,5 al 50%"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "p20-for",
+   "giorno": "2026-12-20",
+   "lega": "Premier League",
+   "fase": "Stagione regolare",
+   "data": "Dom 20/12",
+   "ora": "15:00",
+   "casa": "Nottingham Forest",
+   "osp": "Everton",
+   "mercato": "Doppia chance",
+   "pick": "X2",
+   "gioco": "Everton o pareggio",
+   "segno": "X2",
+   "q": 1.7,
+   "p": 0.553,
+   "pros": [
+    "Quote 2,10 / 3,30 / 3,50: X2 senza margine al 55%",
+    "Modello non trovato: solo mercato"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "s20-and",
+   "giorno": "2026-12-20",
+   "lega": "Segunda División",
+   "fase": "Stagione regolare",
+   "data": "Dom 20/12",
+   "ora": "18:30",
+   "casa": "Andorra",
+   "osp": "Cádiz",
+   "mercato": "Esito finale 1X2",
+   "pick": "1",
+   "gioco": "Vince l'Andorra",
+   "segno": "1",
+   "q": 1.58,
+   "p": 0.552,
+   "pros": [
+    "Quote 1,58 / 3,75 / 5,50: 1 senza margine al 59%",
+    "Foresportia più cauto: Andorra al 45%"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "a20-tor",
+   "giorno": "2026-12-20",
+   "lega": "Serie A",
+   "fase": "Stagione regolare",
+   "data": "Dom 20/12",
+   "ora": "15:00",
+   "casa": "Torino",
+   "osp": "Cagliari",
+   "mercato": "Over/Under 2,5",
+   "pick": "Under 2,5",
+   "gioco": "Al massimo 2 gol",
+   "segno": "Under 2,5",
+   "q": 1.73,
+   "p": 0.549,
+   "pros": [
+    "Under 1,73 / Over 2,10: Under senza margine al 55%",
+    "Modello non trovato: solo mercato"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "p20-ars2",
+   "giorno": "2026-12-20",
+   "lega": "Premier League",
+   "fase": "Stagione regolare",
+   "data": "Dom 20/12",
+   "ora": "17:30",
+   "casa": "Arsenal",
+   "osp": "Manchester United",
+   "mercato": "GG/NG",
+   "pick": "GG",
+   "gioco": "Segnano entrambe",
+   "segno": "GG",
+   "q": 1.67,
+   "p": 0.547,
+   "pros": [
+    "GG 1,67 / NG 2,10: GG senza margine al 56%",
+    "Foresportia: GG al 51%"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "l20-ala",
+   "giorno": "2026-12-20",
+   "lega": "Liga",
+   "fase": "Stagione regolare",
+   "data": "Dom 20/12",
+   "ora": "18:30",
+   "casa": "Alavés",
+   "osp": "Elche",
+   "mercato": "Esito finale 1X2",
+   "pick": "1",
+   "gioco": "Vince l'Alavés",
+   "segno": "1",
+   "q": 1.75,
+   "p": 0.544,
+   "pros": [
+    "Quote 1,75 / 3,70 / 4,75: 1 senza margine al 54%",
+    "Modello non trovato: solo mercato"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "b20-cat",
+   "giorno": "2026-12-20",
+   "lega": "Serie B",
+   "fase": "Stagione regolare",
+   "data": "Dom 20/12",
+   "ora": "15:00",
+   "casa": "Catanzaro",
+   "osp": "Arezzo",
+   "mercato": "Esito finale 1X2",
+   "pick": "1",
+   "gioco": "Vince il Catanzaro",
+   "segno": "1",
+   "q": 1.76,
+   "p": 0.533,
+   "pros": [
+    "Quote 1,76 / 3,50 / 4,75: 1 senza margine al 53%",
+    "Modello non trovato: solo mercato"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
   }
  ],
  "tris": [
-  "p19-mci",
-  "p19-bou",
-  "c19-sou"
+  "b20-pal",
+  "l20-get",
+  "a20-ata"
  ],
  "scalate": [
   {
@@ -298,6 +568,41 @@
        "risultato": "2-1"
       }
      ]
+    },
+    {
+     "inizio": "2026-12-20",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-20",
+       "data": "20/12",
+       "ora": "17:15",
+       "desc": "Palermo – Virtus Entella · 1",
+       "partita": "Palermo – Virtus Entella",
+       "lega": "Serie B",
+       "pick": "1",
+       "mercato": "Esito finale 1X2",
+       "q": 1.4,
+       "p": 0.643,
+       "stato": "provvisorio",
+       "esito": "wait"
+      }
+     ],
+     "prossimo": {
+      "giorno": "2026-12-20",
+      "data": "20/12",
+      "ora": "20:45",
+      "desc": "Atalanta – Napoli · X2",
+      "partita": "Atalanta – Napoli",
+      "lega": "Serie A",
+      "pick": "X2",
+      "mercato": "Doppia chance",
+      "q": 1.5,
+      "p": 0.636,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
@@ -474,6 +779,41 @@
        "risultato": "1-1"
       }
      ]
+    },
+    {
+     "inizio": "2026-12-20",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-20",
+       "data": "20/12",
+       "ora": "18:30",
+       "desc": "Getafe – Levante · X2",
+       "partita": "Getafe – Levante",
+       "lega": "Liga",
+       "pick": "X2",
+       "mercato": "Doppia chance",
+       "q": 1.53,
+       "p": 0.624,
+       "stato": "provvisorio",
+       "esito": "wait"
+      }
+     ],
+     "prossimo": {
+      "giorno": "2026-12-20",
+      "data": "20/12",
+      "ora": "20:45",
+      "desc": "Atalanta – Napoli · X2",
+      "partita": "Atalanta – Napoli",
+      "lega": "Serie A",
+      "pick": "X2",
+      "mercato": "Doppia chance",
+      "q": 1.5,
+      "p": 0.636,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
@@ -775,6 +1115,47 @@
        "risultato": "2-1 · 1-1 · 3-2"
       }
      ]
+    },
+    {
+     "inizio": "2026-12-20",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-20",
+       "data": "20/12",
+       "ora": "17:15",
+       "desc": "Palermo (1) + Getafe–Levante X2 + Atalanta–Napoli X2",
+       "partita": "Palermo + Levante + Napoli",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Serie B",
+         "partita": "Palermo – Virtus Entella",
+         "pick": "1",
+         "mercato": "Esito finale 1X2"
+        },
+        {
+         "lega": "Liga",
+         "partita": "Getafe – Levante",
+         "pick": "X2",
+         "mercato": "Doppia chance"
+        },
+        {
+         "lega": "Serie A",
+         "partita": "Atalanta – Napoli",
+         "pick": "X2",
+         "mercato": "Doppia chance"
+        }
+       ],
+       "q": 3.21,
+       "p": 0.255,
+       "stato": "provvisorio",
+       "esito": "wait"
+      }
+     ]
     }
    ]
   },
@@ -797,7 +1178,36 @@
      "inizio": "2026-12-20",
      "fine": null,
      "fine_data": null,
-     "steps": []
+     "steps": [
+      {
+       "giorno": "2026-12-20",
+       "data": "20/12",
+       "ora": "17:15",
+       "desc": "Palermo – Virtus Entella · 1",
+       "partita": "Palermo – Virtus Entella",
+       "lega": "Serie B",
+       "pick": "1",
+       "mercato": "Esito finale 1X2",
+       "q": 1.4,
+       "p": 0.643,
+       "stato": "provvisorio",
+       "esito": "wait"
+      }
+     ],
+     "prossimo": {
+      "giorno": "2026-12-20",
+      "data": "20/12",
+      "ora": "20:45",
+      "desc": "Atalanta – Napoli · X2",
+      "partita": "Atalanta – Napoli",
+      "lega": "Serie A",
+      "pick": "X2",
+      "mercato": "Doppia chance",
+      "q": 1.5,
+      "p": 0.636,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
@@ -819,7 +1229,36 @@
      "inizio": "2026-12-20",
      "fine": null,
      "fine_data": null,
-     "steps": []
+     "steps": [
+      {
+       "giorno": "2026-12-20",
+       "data": "20/12",
+       "ora": "17:15",
+       "desc": "Palermo – Virtus Entella · 1",
+       "partita": "Palermo – Virtus Entella",
+       "lega": "Serie B",
+       "pick": "1",
+       "mercato": "Esito finale 1X2",
+       "q": 1.4,
+       "p": 0.643,
+       "stato": "provvisorio",
+       "esito": "wait"
+      }
+     ],
+     "prossimo": {
+      "giorno": "2026-12-20",
+      "data": "20/12",
+      "ora": "20:45",
+      "desc": "Atalanta – Napoli · X2",
+      "partita": "Atalanta – Napoli",
+      "lega": "Serie A",
+      "pick": "X2",
+      "mercato": "Doppia chance",
+      "q": 1.5,
+      "p": 0.636,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
@@ -840,7 +1279,36 @@
      "inizio": "2026-12-20",
      "fine": null,
      "fine_data": null,
-     "steps": []
+     "steps": [
+      {
+       "giorno": "2026-12-20",
+       "data": "20/12",
+       "ora": "17:15",
+       "desc": "Palermo – Virtus Entella · 1",
+       "partita": "Palermo – Virtus Entella",
+       "lega": "Serie B",
+       "pick": "1",
+       "mercato": "Esito finale 1X2",
+       "q": 1.4,
+       "p": 0.643,
+       "stato": "provvisorio",
+       "esito": "wait"
+      }
+     ],
+     "prossimo": {
+      "giorno": "2026-12-20",
+      "data": "20/12",
+      "ora": "20:45",
+      "desc": "Atalanta – Napoli · X2",
+      "partita": "Atalanta – Napoli",
+      "lega": "Serie A",
+      "pick": "X2",
+      "mercato": "Doppia chance",
+      "q": 1.5,
+      "p": 0.636,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   }
@@ -926,6 +1394,14 @@
    "p": 0.624,
    "esito": "ok",
    "risultato": "2-1"
+  },
+  {
+   "giorno": "2026-12-20",
+   "data": "20/12",
+   "desc": "Palermo – Virtus Entella · 1",
+   "q": 1.4,
+   "p": 0.643,
+   "esito": "wait"
   }
  ]
 }
