@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-20T21:05:00+01:00",
+ "aggiornato": "2026-12-20T23:05:00+01:00",
  "giorno": "2026-12-20",
  "titolo": "Consigli di domenica 20 dicembre",
  "consigli": [
@@ -51,7 +51,8 @@
    ],
    "stato": "confermato",
    "scalata": true,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "2-2"
   },
   {
    "id": "p20-ars",
@@ -617,20 +618,35 @@
        "q": 1.5,
        "p": 0.636,
        "stato": "confermato",
+       "esito": "ok",
+       "risultato": "2-2"
+      },
+      {
+       "giorno": "2026-12-21",
+       "data": "21/12",
+       "ora": "02:00",
+       "desc": "Milwaukee Bucks – Golden State Warriors · 2",
+       "partita": "Milwaukee Bucks – Golden State Warriors",
+       "lega": "NBA",
+       "pick": "2",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.49,
+       "p": 0.655,
+       "stato": "provvisorio",
        "esito": "wait"
       }
      ],
      "prossimo": {
       "giorno": "2026-12-21",
       "data": "21/12",
-      "ora": "02:00",
-      "desc": "Milwaukee Bucks – Golden State Warriors · 2",
-      "partita": "Milwaukee Bucks – Golden State Warriors",
-      "lega": "NBA",
-      "pick": "2",
-      "mercato": "Vincente (testa a testa)",
-      "q": 1.49,
-      "p": 0.655,
+      "ora": "21:00",
+      "desc": "Chelsea – Aston Villa · Over 2,5",
+      "partita": "Chelsea – Aston Villa",
+      "lega": "Premier League",
+      "pick": "Over 2,5",
+      "mercato": "Over/Under 2,5",
+      "q": 1.5,
+      "p": 0.636,
       "stato": "provvisorio",
       "esito": "wait"
      }
@@ -1225,20 +1241,35 @@
        "q": 1.5,
        "p": 0.636,
        "stato": "confermato",
+       "esito": "ok",
+       "risultato": "2-2"
+      },
+      {
+       "giorno": "2026-12-21",
+       "data": "21/12",
+       "ora": "02:00",
+       "desc": "Milwaukee Bucks – Golden State Warriors · 2",
+       "partita": "Milwaukee Bucks – Golden State Warriors",
+       "lega": "NBA",
+       "pick": "2",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.49,
+       "p": 0.655,
+       "stato": "provvisorio",
        "esito": "wait"
       }
      ],
      "prossimo": {
       "giorno": "2026-12-21",
       "data": "21/12",
-      "ora": "02:00",
-      "desc": "Milwaukee Bucks – Golden State Warriors · 2",
-      "partita": "Milwaukee Bucks – Golden State Warriors",
-      "lega": "NBA",
-      "pick": "2",
-      "mercato": "Vincente (testa a testa)",
-      "q": 1.49,
-      "p": 0.655,
+      "ora": "21:00",
+      "desc": "Chelsea – Aston Villa · Over 2,5",
+      "partita": "Chelsea – Aston Villa",
+      "lega": "Premier League",
+      "pick": "Over 2,5",
+      "mercato": "Over/Under 2,5",
+      "q": 1.5,
+      "p": 0.636,
       "stato": "provvisorio",
       "esito": "wait"
      }
@@ -1291,20 +1322,35 @@
        "q": 1.5,
        "p": 0.636,
        "stato": "confermato",
+       "esito": "ok",
+       "risultato": "2-2"
+      },
+      {
+       "giorno": "2026-12-21",
+       "data": "21/12",
+       "ora": "02:00",
+       "desc": "Milwaukee Bucks – Golden State Warriors · 2",
+       "partita": "Milwaukee Bucks – Golden State Warriors",
+       "lega": "NBA",
+       "pick": "2",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.49,
+       "p": 0.655,
+       "stato": "provvisorio",
        "esito": "wait"
       }
      ],
      "prossimo": {
       "giorno": "2026-12-21",
       "data": "21/12",
-      "ora": "02:00",
-      "desc": "Milwaukee Bucks – Golden State Warriors · 2",
-      "partita": "Milwaukee Bucks – Golden State Warriors",
-      "lega": "NBA",
-      "pick": "2",
-      "mercato": "Vincente (testa a testa)",
-      "q": 1.49,
-      "p": 0.655,
+      "ora": "21:00",
+      "desc": "Chelsea – Aston Villa · Over 2,5",
+      "partita": "Chelsea – Aston Villa",
+      "lega": "Premier League",
+      "pick": "Over 2,5",
+      "mercato": "Over/Under 2,5",
+      "q": 1.5,
+      "p": 0.636,
       "stato": "provvisorio",
       "esito": "wait"
      }
@@ -1356,20 +1402,35 @@
        "q": 1.5,
        "p": 0.636,
        "stato": "confermato",
+       "esito": "ok",
+       "risultato": "2-2"
+      },
+      {
+       "giorno": "2026-12-21",
+       "data": "21/12",
+       "ora": "02:00",
+       "desc": "Milwaukee Bucks – Golden State Warriors · 2",
+       "partita": "Milwaukee Bucks – Golden State Warriors",
+       "lega": "NBA",
+       "pick": "2",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.49,
+       "p": 0.655,
+       "stato": "provvisorio",
        "esito": "wait"
       }
      ],
      "prossimo": {
       "giorno": "2026-12-21",
       "data": "21/12",
-      "ora": "02:00",
-      "desc": "Milwaukee Bucks – Golden State Warriors · 2",
-      "partita": "Milwaukee Bucks – Golden State Warriors",
-      "lega": "NBA",
-      "pick": "2",
-      "mercato": "Vincente (testa a testa)",
-      "q": 1.49,
-      "p": 0.655,
+      "ora": "21:00",
+      "desc": "Chelsea – Aston Villa · Over 2,5",
+      "partita": "Chelsea – Aston Villa",
+      "lega": "Premier League",
+      "pick": "Over 2,5",
+      "mercato": "Over/Under 2,5",
+      "q": 1.5,
+      "p": 0.636,
       "stato": "provvisorio",
       "esito": "wait"
      }
