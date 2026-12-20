@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-20T12:00:00+01:00",
+ "aggiornato": "2026-12-20T13:00:00+01:00",
  "giorno": "2026-12-20",
  "titolo": "Consigli di domenica 20 dicembre",
  "consigli": [
@@ -120,7 +120,7 @@
     "Foresportia: Over 2,5 al 61%, xG totali 2,94",
     "Ipswich: 2,2 gol subiti a partita nelle ultime 5"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -143,7 +143,7 @@
     "Quote 2,30 / 3,30 / 3,20: X2 senza margine al 59%",
     "Modello non trovato: solo mercato"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -189,7 +189,7 @@
     "Quote 2,25 / 3,40 / 3,20: X2 senza margine al 58%",
     "Modello non trovato: solo mercato"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -305,7 +305,7 @@
     "Quote 2,10 / 3,30 / 3,50: X2 senza margine al 55%",
     "Modello non trovato: solo mercato"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -351,7 +351,7 @@
     "Under 1,73 / Over 2,10: Under senza margine al 55%",
     "Modello non trovato: solo mercato"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -420,7 +420,7 @@
     "Quote 1,76 / 3,50 / 4,75: 1 senza margine al 53%",
     "Modello non trovato: solo mercato"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   }
