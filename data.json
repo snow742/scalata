@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-20T19:00:00+01:00",
+ "aggiornato": "2026-12-20T20:15:00+01:00",
  "giorno": "2026-12-20",
  "titolo": "Consigli di domenica 20 dicembre",
  "consigli": [
@@ -26,7 +26,8 @@
    ],
    "stato": "confermato",
    "scalata": true,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "5-0"
   },
   {
    "id": "a20-ata",
@@ -74,7 +75,8 @@
    ],
    "stato": "confermato",
    "scalata": true,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "3-2"
   },
   {
    "id": "l20-get",
@@ -384,7 +386,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "3-2"
   },
   {
    "id": "l20-ala",
@@ -595,21 +598,36 @@
        "q": 1.4,
        "p": 0.643,
        "stato": "confermato",
+       "esito": "ok",
+       "risultato": "5-0"
+      },
+      {
+       "giorno": "2026-12-20",
+       "data": "20/12",
+       "ora": "20:45",
+       "desc": "Atalanta – Napoli · X2",
+       "partita": "Atalanta – Napoli",
+       "lega": "Serie A",
+       "pick": "X2",
+       "mercato": "Doppia chance",
+       "q": 1.5,
+       "p": 0.636,
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
      "prossimo": {
-      "giorno": "2026-12-20",
-      "data": "20/12",
-      "ora": "20:45",
-      "desc": "Atalanta – Napoli · X2",
-      "partita": "Atalanta – Napoli",
-      "lega": "Serie A",
-      "pick": "X2",
-      "mercato": "Doppia chance",
-      "q": 1.5,
-      "p": 0.636,
-      "stato": "confermato",
+      "giorno": "2026-12-21",
+      "data": "21/12",
+      "ora": "02:00",
+      "desc": "Milwaukee Bucks – Golden State Warriors · 2",
+      "partita": "Milwaukee Bucks – Golden State Warriors",
+      "lega": "NBA",
+      "pick": "2",
+      "mercato": "Vincente (testa a testa)",
+      "q": 1.49,
+      "p": 0.655,
+      "stato": "provvisorio",
       "esito": "wait"
      }
     }
@@ -1200,21 +1218,36 @@
        "q": 1.4,
        "p": 0.643,
        "stato": "confermato",
+       "esito": "ok",
+       "risultato": "5-0"
+      },
+      {
+       "giorno": "2026-12-20",
+       "data": "20/12",
+       "ora": "20:45",
+       "desc": "Atalanta – Napoli · X2",
+       "partita": "Atalanta – Napoli",
+       "lega": "Serie A",
+       "pick": "X2",
+       "mercato": "Doppia chance",
+       "q": 1.5,
+       "p": 0.636,
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
      "prossimo": {
-      "giorno": "2026-12-20",
-      "data": "20/12",
-      "ora": "20:45",
-      "desc": "Atalanta – Napoli · X2",
-      "partita": "Atalanta – Napoli",
-      "lega": "Serie A",
-      "pick": "X2",
-      "mercato": "Doppia chance",
-      "q": 1.5,
-      "p": 0.636,
-      "stato": "confermato",
+      "giorno": "2026-12-21",
+      "data": "21/12",
+      "ora": "02:00",
+      "desc": "Milwaukee Bucks – Golden State Warriors · 2",
+      "partita": "Milwaukee Bucks – Golden State Warriors",
+      "lega": "NBA",
+      "pick": "2",
+      "mercato": "Vincente (testa a testa)",
+      "q": 1.49,
+      "p": 0.655,
+      "stato": "provvisorio",
       "esito": "wait"
      }
     }
@@ -1251,21 +1284,36 @@
        "q": 1.4,
        "p": 0.643,
        "stato": "confermato",
+       "esito": "ok",
+       "risultato": "5-0"
+      },
+      {
+       "giorno": "2026-12-20",
+       "data": "20/12",
+       "ora": "20:45",
+       "desc": "Atalanta – Napoli · X2",
+       "partita": "Atalanta – Napoli",
+       "lega": "Serie A",
+       "pick": "X2",
+       "mercato": "Doppia chance",
+       "q": 1.5,
+       "p": 0.636,
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
      "prossimo": {
-      "giorno": "2026-12-20",
-      "data": "20/12",
-      "ora": "20:45",
-      "desc": "Atalanta – Napoli · X2",
-      "partita": "Atalanta – Napoli",
-      "lega": "Serie A",
-      "pick": "X2",
-      "mercato": "Doppia chance",
-      "q": 1.5,
-      "p": 0.636,
-      "stato": "confermato",
+      "giorno": "2026-12-21",
+      "data": "21/12",
+      "ora": "02:00",
+      "desc": "Milwaukee Bucks – Golden State Warriors · 2",
+      "partita": "Milwaukee Bucks – Golden State Warriors",
+      "lega": "NBA",
+      "pick": "2",
+      "mercato": "Vincente (testa a testa)",
+      "q": 1.49,
+      "p": 0.655,
+      "stato": "provvisorio",
       "esito": "wait"
      }
     }
@@ -1301,21 +1349,36 @@
        "q": 1.4,
        "p": 0.643,
        "stato": "confermato",
+       "esito": "ok",
+       "risultato": "5-0"
+      },
+      {
+       "giorno": "2026-12-20",
+       "data": "20/12",
+       "ora": "20:45",
+       "desc": "Atalanta – Napoli · X2",
+       "partita": "Atalanta – Napoli",
+       "lega": "Serie A",
+       "pick": "X2",
+       "mercato": "Doppia chance",
+       "q": 1.5,
+       "p": 0.636,
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
      "prossimo": {
-      "giorno": "2026-12-20",
-      "data": "20/12",
-      "ora": "20:45",
-      "desc": "Atalanta – Napoli · X2",
-      "partita": "Atalanta – Napoli",
-      "lega": "Serie A",
-      "pick": "X2",
-      "mercato": "Doppia chance",
-      "q": 1.5,
-      "p": 0.636,
-      "stato": "confermato",
+      "giorno": "2026-12-21",
+      "data": "21/12",
+      "ora": "02:00",
+      "desc": "Milwaukee Bucks – Golden State Warriors · 2",
+      "partita": "Milwaukee Bucks – Golden State Warriors",
+      "lega": "NBA",
+      "pick": "2",
+      "mercato": "Vincente (testa a testa)",
+      "q": 1.49,
+      "p": 0.655,
+      "stato": "provvisorio",
       "esito": "wait"
      }
     }
@@ -1410,7 +1473,8 @@
    "desc": "Palermo – Virtus Entella · 1",
    "q": 1.4,
    "p": 0.643,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "5-0"
   }
  ]
 }
