@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-20T17:10:00+01:00",
+ "aggiornato": "2026-12-20T18:05:00+01:00",
  "giorno": "2026-12-20",
  "titolo": "Consigli di domenica 20 dicembre",
  "consigli": [
@@ -146,7 +146,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "2-2"
   },
   {
    "id": "a20-fio",
