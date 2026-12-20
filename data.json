@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-20T13:00:00+01:00",
+ "aggiornato": "2026-12-20T15:00:00+01:00",
  "giorno": "2026-12-20",
  "titolo": "Consigli di domenica 20 dicembre",
  "consigli": [
@@ -24,7 +24,7 @@
     "Foresportia: vittoria Palermo al 63%",
     "Palermo 1° con 2,4 gol a partita nelle ultime 5"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true,
    "esito": "wait"
   },
@@ -72,7 +72,7 @@
     "Foresportia: Over 2,5 al 55%, xG totali 2,67",
     "United: 2,6 gol subiti a partita nelle ultime 5"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true,
    "esito": "wait"
   },
@@ -168,7 +168,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "1-3"
   },
   {
    "id": "a20-ven",
@@ -585,7 +586,7 @@
        "mercato": "Esito finale 1X2",
        "q": 1.4,
        "p": 0.643,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -1190,7 +1191,7 @@
        "mercato": "Esito finale 1X2",
        "q": 1.4,
        "p": 0.643,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -1241,7 +1242,7 @@
        "mercato": "Esito finale 1X2",
        "q": 1.4,
        "p": 0.643,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -1291,7 +1292,7 @@
        "mercato": "Esito finale 1X2",
        "q": 1.4,
        "p": 0.643,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
