@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-21T12:57:00+01:00",
+ "aggiornato": "2026-12-21T17:20:00+01:00",
  "giorno": "2026-12-21",
  "titolo": "Consigli di lunedì 21 dicembre",
  "consigli": [
@@ -13,38 +13,16 @@
    "ora": "01:30",
    "casa": "Miami Heat",
    "osp": "Chicago Bulls",
-   "mercato": "Vincente",
-   "pick": "1",
-   "gioco": "Vincono i Miami Heat",
-   "segno": "1",
-   "q": 1.45,
-   "p": 0.67,
+   "mercato": "Handicap",
+   "pick": "Heat -3,5",
+   "gioco": "Heat vincono con almeno 4 punti di scarto",
+   "segno": "Heat -3,5",
+   "q": 1.42,
+   "p": 0.66,
    "pros": [
-    "Quota 1,45 sul vincente Heat",
-    "Heat favoriti in casa a Miami"
-   ],
-   "stato": "provvisorio",
-   "scalata": true
-  },
-  {
-   "id": "r21-cra",
-   "giorno": "2026-12-21",
-   "lega": "Liga 1 Romania",
-   "fase": "Stagione regolare",
-   "data": "Lun 21/12",
-   "ora": "19:00",
-   "casa": "Universitatea Craiova",
-   "osp": "Otelul Galati",
-   "mercato": "Esito finale 1X2",
-   "pick": "1",
-   "gioco": "Vince l'Universitatea Craiova",
-   "segno": "1",
-   "q": 1.44,
-   "p": 0.662,
-   "pros": [
-    "Quote 1,44 / 4,70 / 7,70: 1 senza margine al 67%",
-    "Foresportia: vittoria Craiova al 64%",
-    "Craiova 1ª, 8 vittorie su 9 in casa"
+    "Linea principale Heat -8,5, vincente Heat a 1,32",
+    "Bulls senza Caleb Wilson e Jalen Smith",
+    "Heat 19-9, in forma"
    ],
    "stato": "provvisorio",
    "scalata": true
@@ -85,15 +63,15 @@
    "pick": "GG",
    "gioco": "Segnano entrambe",
    "segno": "GG",
-   "q": 1.5,
-   "p": 0.617,
+   "q": 1.48,
+   "p": 0.625,
    "pros": [
-    "Quote GG 1,50 / NG 2,50: GG senza margine al 62%",
-    "Foresportia: GG al 59%",
+    "Quote GG 1,48 / NG 2,60: GG senza margine al 64%",
+    "GG nel 60% delle 30 gare stagionali delle due",
     "GG in 4 delle ultime 5 di entrambe"
    ],
    "stato": "provvisorio",
-   "scalata": false
+   "scalata": true
   },
   {
    "id": "p21-che",
@@ -281,9 +259,9 @@
   }
  ],
  "tris": [
-  "r21-cra",
   "p21-che",
-  "n22-mia"
+  "n22-mia",
+  "n22-mem"
  ],
  "scalate": [
   {
@@ -462,14 +440,14 @@
       {
        "giorno": "2026-12-21",
        "data": "21/12",
-       "ora": "19:00",
-       "desc": "Universitatea Craiova – Otelul Galati · 1",
-       "partita": "Universitatea Craiova – Otelul Galati",
-       "lega": "Liga 1 Romania",
-       "pick": "1",
-       "mercato": "Esito finale 1X2",
-       "q": 1.44,
-       "p": 0.662,
+       "ora": "21:00",
+       "desc": "Chelsea – Aston Villa · GG",
+       "partita": "Chelsea – Aston Villa",
+       "lega": "Premier League",
+       "pick": "GG",
+       "mercato": "GG/NG",
+       "q": 1.48,
+       "p": 0.625,
        "stato": "provvisorio",
        "esito": "wait"
       }
@@ -478,13 +456,13 @@
       "giorno": "2026-12-22",
       "data": "22/12",
       "ora": "01:30",
-      "desc": "Miami Heat – Chicago Bulls · 1",
+      "desc": "Miami Heat – Chicago Bulls · Heat -3,5",
       "partita": "Miami Heat – Chicago Bulls",
       "lega": "NBA",
-      "pick": "1",
-      "mercato": "Vincente",
-      "q": 1.45,
-      "p": 0.67,
+      "pick": "Heat -3,5",
+      "mercato": "Handicap",
+      "q": 1.42,
+      "p": 0.66,
       "stato": "provvisorio",
       "esito": "wait"
      }
@@ -1073,19 +1051,13 @@
       {
        "giorno": "2026-12-21",
        "data": "21/12",
-       "ora": "19:00",
-       "desc": "Craiova (1) + Chelsea–Aston Villa Over 2,5 + Heat (1)",
-       "partita": "Universitatea Craiova + Chelsea + Miami Heat",
+       "ora": "21:00",
+       "desc": "Chelsea–Aston Villa Over 2,5 + Heat -3,5 + Grizzlies (2)",
+       "partita": "Chelsea + Miami Heat + Memphis Grizzlies",
        "lega": "Mix",
        "pick": "Tris",
        "mercato": "Tris",
        "legs": [
-        {
-         "lega": "Liga 1 Romania",
-         "partita": "Universitatea Craiova – Otelul Galati",
-         "pick": "1",
-         "mercato": "Esito finale 1X2"
-        },
         {
          "lega": "Premier League",
          "partita": "Chelsea – Aston Villa",
@@ -1095,12 +1067,18 @@
         {
          "lega": "NBA",
          "partita": "Miami Heat – Chicago Bulls",
-         "pick": "1",
+         "pick": "Heat -3,5",
+         "mercato": "Handicap"
+        },
+        {
+         "lega": "NBA",
+         "partita": "New Orleans Pelicans – Memphis Grizzlies",
+         "pick": "2",
          "mercato": "Vincente"
         }
        ],
-       "q": 3.19,
-       "p": 0.272,
+       "q": 3.37,
+       "p": 0.254,
        "stato": "provvisorio",
        "esito": "wait"
       }
@@ -1161,14 +1139,14 @@
       {
        "giorno": "2026-12-21",
        "data": "21/12",
-       "ora": "19:00",
-       "desc": "Universitatea Craiova – Otelul Galati · 1",
-       "partita": "Universitatea Craiova – Otelul Galati",
-       "lega": "Liga 1 Romania",
-       "pick": "1",
-       "mercato": "Esito finale 1X2",
-       "q": 1.44,
-       "p": 0.662,
+       "ora": "21:00",
+       "desc": "Chelsea – Aston Villa · GG",
+       "partita": "Chelsea – Aston Villa",
+       "lega": "Premier League",
+       "pick": "GG",
+       "mercato": "GG/NG",
+       "q": 1.48,
+       "p": 0.625,
        "stato": "provvisorio",
        "esito": "wait"
       }
@@ -1177,13 +1155,13 @@
       "giorno": "2026-12-22",
       "data": "22/12",
       "ora": "01:30",
-      "desc": "Miami Heat – Chicago Bulls · 1",
+      "desc": "Miami Heat – Chicago Bulls · Heat -3,5",
       "partita": "Miami Heat – Chicago Bulls",
       "lega": "NBA",
-      "pick": "1",
-      "mercato": "Vincente",
-      "q": 1.45,
-      "p": 0.67,
+      "pick": "Heat -3,5",
+      "mercato": "Handicap",
+      "q": 1.42,
+      "p": 0.66,
       "stato": "provvisorio",
       "esito": "wait"
      }
@@ -1242,14 +1220,14 @@
       {
        "giorno": "2026-12-21",
        "data": "21/12",
-       "ora": "19:00",
-       "desc": "Universitatea Craiova – Otelul Galati · 1",
-       "partita": "Universitatea Craiova – Otelul Galati",
-       "lega": "Liga 1 Romania",
-       "pick": "1",
-       "mercato": "Esito finale 1X2",
-       "q": 1.44,
-       "p": 0.662,
+       "ora": "21:00",
+       "desc": "Chelsea – Aston Villa · GG",
+       "partita": "Chelsea – Aston Villa",
+       "lega": "Premier League",
+       "pick": "GG",
+       "mercato": "GG/NG",
+       "q": 1.48,
+       "p": 0.625,
        "stato": "provvisorio",
        "esito": "wait"
       }
@@ -1258,13 +1236,13 @@
       "giorno": "2026-12-22",
       "data": "22/12",
       "ora": "01:30",
-      "desc": "Miami Heat – Chicago Bulls · 1",
+      "desc": "Miami Heat – Chicago Bulls · Heat -3,5",
       "partita": "Miami Heat – Chicago Bulls",
       "lega": "NBA",
-      "pick": "1",
-      "mercato": "Vincente",
-      "q": 1.45,
-      "p": 0.67,
+      "pick": "Heat -3,5",
+      "mercato": "Handicap",
+      "q": 1.42,
+      "p": 0.66,
       "stato": "provvisorio",
       "esito": "wait"
      }
@@ -1322,14 +1300,14 @@
       {
        "giorno": "2026-12-21",
        "data": "21/12",
-       "ora": "19:00",
-       "desc": "Universitatea Craiova – Otelul Galati · 1",
-       "partita": "Universitatea Craiova – Otelul Galati",
-       "lega": "Liga 1 Romania",
-       "pick": "1",
-       "mercato": "Esito finale 1X2",
-       "q": 1.44,
-       "p": 0.662,
+       "ora": "21:00",
+       "desc": "Chelsea – Aston Villa · GG",
+       "partita": "Chelsea – Aston Villa",
+       "lega": "Premier League",
+       "pick": "GG",
+       "mercato": "GG/NG",
+       "q": 1.48,
+       "p": 0.625,
        "stato": "provvisorio",
        "esito": "wait"
       }
@@ -1338,13 +1316,13 @@
       "giorno": "2026-12-22",
       "data": "22/12",
       "ora": "01:30",
-      "desc": "Miami Heat – Chicago Bulls · 1",
+      "desc": "Miami Heat – Chicago Bulls · Heat -3,5",
       "partita": "Miami Heat – Chicago Bulls",
       "lega": "NBA",
-      "pick": "1",
-      "mercato": "Vincente",
-      "q": 1.45,
-      "p": 0.67,
+      "pick": "Heat -3,5",
+      "mercato": "Handicap",
+      "q": 1.42,
+      "p": 0.66,
       "stato": "provvisorio",
       "esito": "wait"
      }
@@ -1446,9 +1424,9 @@
   {
    "giorno": "2026-12-21",
    "data": "21/12",
-   "desc": "Universitatea Craiova – Otelul Galati · 1",
-   "q": 1.44,
-   "p": 0.662,
+   "desc": "Miami Heat – Chicago Bulls · Heat -3,5",
+   "q": 1.42,
+   "p": 0.66,
    "esito": "wait"
   }
  ]
