@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-21T10:57:00+01:00",
+ "aggiornato": "2026-12-21T12:57:00+01:00",
  "giorno": "2026-12-21",
  "titolo": "Consigli di lunedì 21 dicembre",
  "consigli": [
@@ -45,6 +45,29 @@
     "Quote 1,44 / 4,70 / 7,70: 1 senza margine al 67%",
     "Foresportia: vittoria Craiova al 64%",
     "Craiova 1ª, 8 vittorie su 9 in casa"
+   ],
+   "stato": "provvisorio",
+   "scalata": true
+  },
+  {
+   "id": "n22-mem",
+   "giorno": "2026-12-21",
+   "lega": "NBA",
+   "fase": "Stagione regolare",
+   "data": "Mar 22/12",
+   "ora": "02:00",
+   "casa": "New Orleans Pelicans",
+   "osp": "Memphis Grizzlies",
+   "mercato": "Vincente",
+   "pick": "2",
+   "gioco": "Vince Memphis in trasferta",
+   "segno": "2",
+   "q": 1.55,
+   "p": 0.627,
+   "pros": [
+    "Grizzlies 19-11, Pelicans 8-22",
+    "Pelicans 4 sconfitte di fila",
+    "Diff. punti +5,6 contro -6,0"
    ],
    "stato": "provvisorio",
    "scalata": true
@@ -683,7 +706,21 @@
        "stato": "provvisorio",
        "esito": "wait"
       }
-     ]
+     ],
+     "prossimo": {
+      "giorno": "2026-12-22",
+      "data": "22/12",
+      "ora": "02:00",
+      "desc": "New Orleans Pelicans – Memphis Grizzlies · 2",
+      "partita": "New Orleans Pelicans – Memphis Grizzlies",
+      "lega": "NBA",
+      "pick": "2",
+      "mercato": "Vincente",
+      "q": 1.55,
+      "p": 0.627,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
