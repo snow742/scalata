@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-21T21:05:00+01:00",
+ "aggiornato": "2026-12-21T23:10:00+01:00",
  "giorno": "2026-12-21",
  "titolo": "Consigli di lunedì 21 dicembre",
  "consigli": [
@@ -24,7 +24,7 @@
     "Bulls senza Caleb Wilson e Jalen Smith",
     "Heat 19-9, in forma"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true
   },
   {
@@ -47,7 +47,7 @@
     "Pelicans 4 sconfitte di fila",
     "Diff. punti +5,6 contro -6,0"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true
   },
   {
@@ -117,7 +117,9 @@
     "Celta B subisce 1,7 gol a partita"
    ],
    "stato": "confermato",
-   "scalata": false
+   "scalata": false,
+   "esito": "ok",
+   "risultato": "1-3"
   },
   {
    "id": "l21-ath2",
@@ -259,7 +261,9 @@
     "Celta B: 1,3 segnati e 1,7 subiti a partita"
    ],
    "stato": "confermato",
-   "scalata": false
+   "scalata": false,
+   "esito": "ok",
+   "risultato": "1-3"
   }
  ],
  "tris": [
@@ -467,7 +471,7 @@
       "mercato": "Handicap",
       "q": 1.42,
       "p": 0.66,
-      "stato": "provvisorio",
+      "stato": "confermato",
       "esito": "wait"
      }
     }
@@ -700,7 +704,7 @@
       "mercato": "Vincente",
       "q": 1.55,
       "p": 0.627,
-      "stato": "provvisorio",
+      "stato": "confermato",
       "esito": "wait"
      }
     }
@@ -1166,7 +1170,7 @@
       "mercato": "Handicap",
       "q": 1.42,
       "p": 0.66,
-      "stato": "provvisorio",
+      "stato": "confermato",
       "esito": "wait"
      }
     }
@@ -1247,7 +1251,7 @@
       "mercato": "Handicap",
       "q": 1.42,
       "p": 0.66,
-      "stato": "provvisorio",
+      "stato": "confermato",
       "esito": "wait"
      }
     }
@@ -1327,7 +1331,7 @@
       "mercato": "Handicap",
       "q": 1.42,
       "p": 0.66,
-      "stato": "provvisorio",
+      "stato": "confermato",
       "esito": "wait"
      }
     }
