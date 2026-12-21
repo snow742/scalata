@@ -1,453 +1,241 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-21T00:00:00+01:00",
- "giorno": "2026-12-20",
- "titolo": "Consigli di domenica 20 dicembre",
+ "aggiornato": "2026-12-21T01:15:00+01:00",
+ "giorno": "2026-12-21",
+ "titolo": "Consigli di lunedì 21 dicembre",
  "consigli": [
   {
-   "id": "b20-pal",
-   "giorno": "2026-12-20",
-   "lega": "Serie B",
+   "id": "r21-cra",
+   "giorno": "2026-12-21",
+   "lega": "Liga 1 Romania",
    "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "17:15",
-   "casa": "Palermo",
-   "osp": "Virtus Entella",
+   "data": "Lun 21/12",
+   "ora": "19:00",
+   "casa": "Universitatea Craiova",
+   "osp": "Otelul Galati",
    "mercato": "Esito finale 1X2",
    "pick": "1",
-   "gioco": "Vince il Palermo",
+   "gioco": "Vince l'Universitatea Craiova",
    "segno": "1",
-   "q": 1.4,
-   "p": 0.643,
-   "pros": [
-    "Quote 1,40 / 4,20 / 6,50: 1 senza margine al 65%",
-    "Foresportia: vittoria Palermo al 63%",
-    "Palermo 1° con 2,4 gol a partita nelle ultime 5"
-   ],
-   "stato": "confermato",
-   "scalata": true,
-   "esito": "ok",
-   "risultato": "5-0"
-  },
-  {
-   "id": "a20-ata",
-   "giorno": "2026-12-20",
-   "lega": "Serie A",
-   "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "20:45",
-   "casa": "Atalanta",
-   "osp": "Napoli",
-   "mercato": "Doppia chance",
-   "pick": "X2",
-   "gioco": "Napoli o pareggio",
-   "segno": "X2",
-   "q": 1.5,
-   "p": 0.636,
-   "pros": [
-    "Quote 2,50 / 3,75 / 2,60: X2 senza margine al 62%",
-    "Foresportia: X2 al 68%",
-    "Napoli: 0,6 gol subiti a partita nelle ultime 5"
-   ],
-   "stato": "confermato",
-   "scalata": true,
-   "esito": "ok",
-   "risultato": "2-2"
-  },
-  {
-   "id": "p20-ars",
-   "giorno": "2026-12-20",
-   "lega": "Premier League",
-   "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "17:30",
-   "casa": "Arsenal",
-   "osp": "Manchester United",
-   "mercato": "Over/Under 2,5",
-   "pick": "Over 2,5",
-   "gioco": "Almeno 3 gol",
-   "segno": "Over 2,5",
    "q": 1.44,
-   "p": 0.628,
+   "p": 0.662,
    "pros": [
-    "Over 1,44 / Under 2,75: Over senza margine al 66%",
-    "Foresportia: Over 2,5 al 55%, xG totali 2,67",
-    "United: 2,6 gol subiti a partita nelle ultime 5"
+    "Quote 1,44 / 4,70 / 7,70: 1 senza margine al 67%",
+    "Foresportia: vittoria Craiova al 64%",
+    "Craiova 1ª, 8 vittorie su 9 in casa"
    ],
-   "stato": "confermato",
-   "scalata": true,
-   "esito": "ok",
-   "risultato": "3-2"
+   "stato": "provvisorio",
+   "scalata": true
   },
   {
-   "id": "l20-get",
-   "giorno": "2026-12-20",
-   "lega": "Liga",
-   "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "18:30",
-   "casa": "Getafe",
-   "osp": "Levante",
-   "mercato": "Doppia chance",
-   "pick": "X2",
-   "gioco": "Levante o pareggio",
-   "segno": "X2",
-   "q": 1.53,
-   "p": 0.624,
-   "pros": [
-    "Quote 2,45 / 3,10 / 3,10: X2 senza margine al 61%",
-    "Foresportia: X2 al 66%",
-    "Getafe: 0 gol fatti nelle ultime 5"
-   ],
-   "stato": "confermato",
-   "scalata": true,
-   "esito": "ko",
-   "risultato": "1-0"
-  },
-  {
-   "id": "p20-bri",
-   "giorno": "2026-12-20",
+   "id": "p21-che2",
+   "giorno": "2026-12-21",
    "lega": "Premier League",
    "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "15:00",
-   "casa": "Brighton & Hove Albion",
-   "osp": "Ipswich Town",
-   "mercato": "Over/Under 2,5",
-   "pick": "Over 2,5",
-   "gioco": "Almeno 3 gol",
-   "segno": "Over 2,5",
-   "q": 1.53,
-   "p": 0.617,
-   "pros": [
-    "Over 1,53 / Under 2,50: Over senza margine al 62%",
-    "Foresportia: Over 2,5 al 61%, xG totali 2,94",
-    "Ipswich: 2,2 gol subiti a partita nelle ultime 5"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "4-0"
-  },
-  {
-   "id": "p20-sun",
-   "giorno": "2026-12-20",
-   "lega": "Premier League",
-   "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "15:00",
-   "casa": "Sunderland",
-   "osp": "Crystal Palace",
-   "mercato": "Doppia chance",
-   "pick": "X2",
-   "gioco": "Crystal Palace o pareggio",
-   "segno": "X2",
-   "q": 1.57,
-   "p": 0.586,
-   "pros": [
-    "Quote 2,30 / 3,30 / 3,20: X2 senza margine al 59%",
-    "Modello non trovato: solo mercato"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "2-2"
-  },
-  {
-   "id": "a20-fio",
-   "giorno": "2026-12-20",
-   "lega": "Serie A",
-   "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "12:30",
-   "casa": "Fiorentina",
-   "osp": "Bologna",
-   "mercato": "Doppia chance",
-   "pick": "X2",
-   "gioco": "Bologna o pareggio",
-   "segno": "X2",
-   "q": 1.62,
-   "p": 0.579,
-   "pros": [
-    "Quote 2,25 / 3,30 / 3,25: X2 senza margine al 58%",
-    "Modello non trovato: solo mercato"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "1-3"
-  },
-  {
-   "id": "a20-ven",
-   "giorno": "2026-12-20",
-   "lega": "Serie A",
-   "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "15:00",
-   "casa": "Venezia",
-   "osp": "Monza",
-   "mercato": "Doppia chance",
-   "pick": "X2",
-   "gioco": "Monza o pareggio",
-   "segno": "X2",
-   "q": 1.62,
-   "p": 0.577,
-   "pros": [
-    "Quote 2,25 / 3,40 / 3,20: X2 senza margine al 58%",
-    "Modello non trovato: solo mercato"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "1-2"
-  },
-  {
-   "id": "a20-gen",
-   "giorno": "2026-12-20",
-   "lega": "Serie A",
-   "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "18:00",
-   "casa": "Genoa",
-   "osp": "Udinese",
-   "mercato": "Over/Under 2,5",
-   "pick": "Under 2,5",
-   "gioco": "Al massimo 2 gol",
-   "segno": "Under 2,5",
-   "q": 1.62,
-   "p": 0.571,
-   "pros": [
-    "Under 1,62 / Over 2,30: Under senza margine al 59%",
-    "Foresportia: Under 2,5 al 52,5%"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "0-2"
-  },
-  {
-   "id": "l20-ray",
-   "giorno": "2026-12-20",
-   "lega": "Liga",
-   "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "14:00",
-   "casa": "Rayo Vallecano",
-   "osp": "Malaga",
-   "mercato": "Esito finale 1X2",
-   "pick": "1",
-   "gioco": "Vince il Rayo",
-   "segno": "1",
-   "q": 1.6,
-   "p": 0.57,
-   "pros": [
-    "Quote 1,60 / 4,20 / 5,00: 1 senza margine al 59%",
-    "Foresportia: Rayo al 52%",
-    "Malaga ultimo, 3,8 gol subiti a partita nelle ultime 5"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "3-2"
-  },
-  {
-   "id": "s20-cas",
-   "giorno": "2026-12-20",
-   "lega": "Segunda División",
-   "fase": "Stagione regolare",
-   "data": "Dom 20/12",
+   "data": "Lun 21/12",
    "ora": "21:00",
-   "casa": "Castellón",
-   "osp": "Granada",
-   "mercato": "Over/Under 2,5",
-   "pick": "Over 2,5",
-   "gioco": "Almeno 3 gol",
-   "segno": "Over 2,5",
-   "q": 1.67,
-   "p": 0.567,
-   "pros": [
-    "Over 1,67 / Under 2,15: Over senza margine al 56%",
-    "Foresportia: Over 2,5 al 58%, xG totali 2,81"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ko",
-   "risultato": "1-0"
-  },
-  {
-   "id": "l20-ray2",
-   "giorno": "2026-12-20",
-   "lega": "Liga",
-   "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "14:00",
-   "casa": "Rayo Vallecano",
-   "osp": "Malaga",
-   "mercato": "Over/Under 2,5",
-   "pick": "Over 2,5",
-   "gioco": "Almeno 3 gol",
-   "segno": "Over 2,5",
-   "q": 1.67,
-   "p": 0.553,
-   "pros": [
-    "Over 1,67 / Under 2,20: Over senza margine al 57%",
-    "Foresportia: Over 2,5 al 50%"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "3-2"
-  },
-  {
-   "id": "p20-for",
-   "giorno": "2026-12-20",
-   "lega": "Premier League",
-   "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "15:00",
-   "casa": "Nottingham Forest",
-   "osp": "Everton",
-   "mercato": "Doppia chance",
-   "pick": "X2",
-   "gioco": "Everton o pareggio",
-   "segno": "X2",
-   "q": 1.7,
-   "p": 0.553,
-   "pros": [
-    "Quote 2,10 / 3,30 / 3,50: X2 senza margine al 55%",
-    "Modello non trovato: solo mercato"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ko",
-   "risultato": "2-1"
-  },
-  {
-   "id": "s20-and",
-   "giorno": "2026-12-20",
-   "lega": "Segunda División",
-   "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "18:30",
-   "casa": "Andorra",
-   "osp": "Cádiz",
-   "mercato": "Esito finale 1X2",
-   "pick": "1",
-   "gioco": "Vince l'Andorra",
-   "segno": "1",
-   "q": 1.58,
-   "p": 0.552,
-   "pros": [
-    "Quote 1,58 / 3,75 / 5,50: 1 senza margine al 59%",
-    "Foresportia più cauto: Andorra al 45%"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "1-0"
-  },
-  {
-   "id": "a20-tor",
-   "giorno": "2026-12-20",
-   "lega": "Serie A",
-   "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "15:00",
-   "casa": "Torino",
-   "osp": "Cagliari",
-   "mercato": "Over/Under 2,5",
-   "pick": "Under 2,5",
-   "gioco": "Al massimo 2 gol",
-   "segno": "Under 2,5",
-   "q": 1.73,
-   "p": 0.549,
-   "pros": [
-    "Under 1,73 / Over 2,10: Under senza margine al 55%",
-    "Modello non trovato: solo mercato"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "1-0"
-  },
-  {
-   "id": "p20-ars2",
-   "giorno": "2026-12-20",
-   "lega": "Premier League",
-   "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "17:30",
-   "casa": "Arsenal",
-   "osp": "Manchester United",
+   "casa": "Chelsea",
+   "osp": "Aston Villa",
    "mercato": "GG/NG",
    "pick": "GG",
    "gioco": "Segnano entrambe",
    "segno": "GG",
+   "q": 1.5,
+   "p": 0.617,
+   "pros": [
+    "Quote GG 1,50 / NG 2,50: GG senza margine al 62%",
+    "Foresportia: GG al 59%",
+    "GG in 4 delle ultime 5 di entrambe"
+   ],
+   "stato": "provvisorio",
+   "scalata": false
+  },
+  {
+   "id": "p21-che",
+   "giorno": "2026-12-21",
+   "lega": "Premier League",
+   "fase": "Stagione regolare",
+   "data": "Lun 21/12",
+   "ora": "21:00",
+   "casa": "Chelsea",
+   "osp": "Aston Villa",
+   "mercato": "Over/Under 2,5",
+   "pick": "Over 2,5",
+   "gioco": "Almeno 3 gol nella partita",
+   "segno": "Over 2,5",
+   "q": 1.53,
+   "p": 0.614,
+   "pros": [
+    "Quote 1,53 / 2,50: Over senza margine al 62%",
+    "Foresportia: Over 2,5 al 59,5% (xG totali 2,92)",
+    "Chelsea Over 2,5 in 5 delle ultime 5"
+   ],
+   "stato": "provvisorio",
+   "scalata": true
+  },
+  {
+   "id": "s21-cel",
+   "giorno": "2026-12-21",
+   "lega": "Segunda División",
+   "fase": "Stagione regolare",
+   "data": "Lun 21/12",
+   "ora": "20:30",
+   "casa": "Celta Fortuna",
+   "osp": "Eldense",
+   "mercato": "GG/NG",
+   "pick": "GG",
+   "gioco": "Segnano entrambe",
+   "segno": "GG",
+   "q": 1.62,
+   "p": 0.57,
+   "pros": [
+    "Quote GG 1,62 / NG 2,20: GG senza margine al 58%",
+    "Modello Kickoff: GG al 55%",
+    "Celta B subisce 1,7 gol a partita"
+   ],
+   "stato": "provvisorio",
+   "scalata": false
+  },
+  {
+   "id": "l21-ath2",
+   "giorno": "2026-12-21",
+   "lega": "Liga",
+   "fase": "Stagione regolare",
+   "data": "Lun 21/12",
+   "ora": "21:00",
+   "casa": "Athletic Club",
+   "osp": "Real Betis",
+   "mercato": "GG/NG",
+   "pick": "GG",
+   "gioco": "Segnano entrambe",
+   "segno": "GG",
+   "q": 1.62,
+   "p": 0.566,
+   "pros": [
+    "Quote GG 1,62 / NG 2,20: GG senza margine al 58%",
+    "Foresportia: GG al 54%",
+    "Betis in trasferta: 1,5 segnati e 1,7 subiti"
+   ],
+   "stato": "provvisorio",
+   "scalata": false
+  },
+  {
+   "id": "k21-itt",
+   "giorno": "2026-12-21",
+   "lega": "Saudi Pro League",
+   "fase": "Stagione regolare",
+   "data": "Lun 21/12",
+   "ora": "18:00",
+   "casa": "Al-Ittihad",
+   "osp": "Al-Shabab",
+   "mercato": "Doppia chance",
+   "pick": "X2",
+   "gioco": "Non vince l'Al-Ittihad",
+   "segno": "X2",
+   "q": 1.94,
+   "p": 0.547,
+   "pros": [
+    "Quote 2,10 / 3,76 / 3,04: X2 senza margine al 56%",
+    "Al-Shabab: 5 vittorie nelle ultime 6",
+    "Al-Ittihad senza vittorie da 3 partite"
+   ],
+   "stato": "provvisorio",
+   "scalata": false
+  },
+  {
+   "id": "l21-ath",
+   "giorno": "2026-12-21",
+   "lega": "Liga",
+   "fase": "Stagione regolare",
+   "data": "Lun 21/12",
+   "ora": "21:00",
+   "casa": "Athletic Club",
+   "osp": "Real Betis",
+   "mercato": "Over/Under 2,5",
+   "pick": "Over 2,5",
+   "gioco": "Almeno 3 gol nella partita",
+   "segno": "Over 2,5",
    "q": 1.67,
    "p": 0.547,
    "pros": [
-    "GG 1,67 / NG 2,10: GG senza margine al 56%",
-    "Foresportia: GG al 51%"
+    "Quote 1,67 / 2,20: Over senza margine al 57%",
+    "Athletic: 15 gol segnati nelle ultime 5",
+    "Foresportia più prudente: Over al 48%"
    ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "3-2"
+   "stato": "provvisorio",
+   "scalata": false
   },
   {
-   "id": "l20-ala",
-   "giorno": "2026-12-20",
-   "lega": "Liga",
+   "id": "p21-avl",
+   "giorno": "2026-12-21",
+   "lega": "Premier League",
    "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "18:30",
-   "casa": "Alavés",
-   "osp": "Elche",
-   "mercato": "Esito finale 1X2",
-   "pick": "1",
-   "gioco": "Vince l'Alavés",
-   "segno": "1",
+   "data": "Lun 21/12",
+   "ora": "21:00",
+   "casa": "Chelsea",
+   "osp": "Aston Villa",
+   "mercato": "Doppia chance",
+   "pick": "X2",
+   "gioco": "Non vince il Chelsea",
+   "segno": "X2",
    "q": 1.75,
-   "p": 0.544,
+   "p": 0.546,
    "pros": [
-    "Quote 1,75 / 3,70 / 4,75: 1 senza margine al 54%",
-    "Modello non trovato: solo mercato"
+    "Quote 1X2 2,00 / 3,80 / 3,40: X2 al 53%",
+    "Foresportia: X2 al 60%",
+    "Villa imbattuta in campionato da 11 turni"
    ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "2-0"
+   "stato": "provvisorio",
+   "scalata": false
   },
   {
-   "id": "b20-cat",
-   "giorno": "2026-12-20",
-   "lega": "Serie B",
+   "id": "r21-cra2",
+   "giorno": "2026-12-21",
+   "lega": "Liga 1 Romania",
    "fase": "Stagione regolare",
-   "data": "Dom 20/12",
-   "ora": "15:00",
-   "casa": "Catanzaro",
-   "osp": "Arezzo",
-   "mercato": "Esito finale 1X2",
-   "pick": "1",
-   "gioco": "Vince il Catanzaro",
-   "segno": "1",
-   "q": 1.76,
-   "p": 0.533,
+   "data": "Lun 21/12",
+   "ora": "19:00",
+   "casa": "Universitatea Craiova",
+   "osp": "Otelul Galati",
+   "mercato": "Over/Under 2,5",
+   "pick": "Over 2,5",
+   "gioco": "Almeno 3 gol nella partita",
+   "segno": "Over 2,5",
+   "q": 1.8,
+   "p": 0.525,
    "pros": [
-    "Quote 1,76 / 3,50 / 4,75: 1 senza margine al 53%",
-    "Modello non trovato: solo mercato"
+    "Quote 1,80 / 2,02: Over senza margine al 53%",
+    "Foresportia: Over 2,5 al 51%",
+    "xG attesi totali 2,62"
    ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ko",
-   "risultato": "1-1"
+   "stato": "provvisorio",
+   "scalata": false
+  },
+  {
+   "id": "s21-cel2",
+   "giorno": "2026-12-21",
+   "lega": "Segunda División",
+   "fase": "Stagione regolare",
+   "data": "Lun 21/12",
+   "ora": "20:30",
+   "casa": "Celta Fortuna",
+   "osp": "Eldense",
+   "mercato": "Over/Under 2,5",
+   "pick": "Over 2,5",
+   "gioco": "Almeno 3 gol nella partita",
+   "segno": "Over 2,5",
+   "q": 1.85,
+   "p": 0.515,
+   "pros": [
+    "Quote 1,85 / 1,95: Over senza margine al 51%",
+    "Modello Kickoff: Over 2,5 al 52%",
+    "Celta B: 1,3 segnati e 1,7 subiti a partita"
+   ],
+   "stato": "provvisorio",
+   "scalata": false
   }
  ],
- "tris": [
-  "b20-pal",
-  "l20-get",
-  "a20-ata"
- ],
+ "tris": null,
  "scalate": [
   {
    "id": "pru",
@@ -625,32 +413,18 @@
       {
        "giorno": "2026-12-21",
        "data": "21/12",
-       "ora": "02:00",
-       "desc": "Milwaukee Bucks – Golden State Warriors · 2",
-       "partita": "Milwaukee Bucks – Golden State Warriors",
-       "lega": "NBA",
-       "pick": "2",
-       "mercato": "Vincente (testa a testa)",
-       "q": 1.49,
-       "p": 0.655,
+       "ora": "19:00",
+       "desc": "Universitatea Craiova – Otelul Galati · 1",
+       "partita": "Universitatea Craiova – Otelul Galati",
+       "lega": "Liga 1 Romania",
+       "pick": "1",
+       "mercato": "Esito finale 1X2",
+       "q": 1.44,
+       "p": 0.662,
        "stato": "provvisorio",
        "esito": "wait"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-21",
-      "data": "21/12",
-      "ora": "21:00",
-      "desc": "Chelsea – Aston Villa · Over 2,5",
-      "partita": "Chelsea – Aston Villa",
-      "lega": "Premier League",
-      "pick": "Over 2,5",
-      "mercato": "Over/Under 2,5",
-      "q": 1.5,
-      "p": 0.636,
-      "stato": "provvisorio",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -847,6 +621,27 @@
        "stato": "confermato",
        "esito": "ko",
        "risultato": "1-0"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-21",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-21",
+       "data": "21/12",
+       "ora": "21:00",
+       "desc": "Chelsea – Aston Villa · Over 2,5",
+       "partita": "Chelsea – Aston Villa",
+       "lega": "Premier League",
+       "pick": "Over 2,5",
+       "mercato": "Over/Under 2,5",
+       "q": 1.53,
+       "p": 0.614,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -1192,6 +987,12 @@
        "risultato": "5-0 · 1-0 · –"
       }
      ]
+    },
+    {
+     "inizio": "2026-12-21",
+     "fine": null,
+     "fine_data": null,
+     "steps": []
     }
    ]
   },
@@ -1248,32 +1049,18 @@
       {
        "giorno": "2026-12-21",
        "data": "21/12",
-       "ora": "02:00",
-       "desc": "Milwaukee Bucks – Golden State Warriors · 2",
-       "partita": "Milwaukee Bucks – Golden State Warriors",
-       "lega": "NBA",
-       "pick": "2",
-       "mercato": "Vincente (testa a testa)",
-       "q": 1.49,
-       "p": 0.655,
+       "ora": "19:00",
+       "desc": "Universitatea Craiova – Otelul Galati · 1",
+       "partita": "Universitatea Craiova – Otelul Galati",
+       "lega": "Liga 1 Romania",
+       "pick": "1",
+       "mercato": "Esito finale 1X2",
+       "q": 1.44,
+       "p": 0.662,
        "stato": "provvisorio",
        "esito": "wait"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-21",
-      "data": "21/12",
-      "ora": "21:00",
-      "desc": "Chelsea – Aston Villa · Over 2,5",
-      "partita": "Chelsea – Aston Villa",
-      "lega": "Premier League",
-      "pick": "Over 2,5",
-      "mercato": "Over/Under 2,5",
-      "q": 1.5,
-      "p": 0.636,
-      "stato": "provvisorio",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -1329,32 +1116,18 @@
       {
        "giorno": "2026-12-21",
        "data": "21/12",
-       "ora": "02:00",
-       "desc": "Milwaukee Bucks – Golden State Warriors · 2",
-       "partita": "Milwaukee Bucks – Golden State Warriors",
-       "lega": "NBA",
-       "pick": "2",
-       "mercato": "Vincente (testa a testa)",
-       "q": 1.49,
-       "p": 0.655,
+       "ora": "19:00",
+       "desc": "Universitatea Craiova – Otelul Galati · 1",
+       "partita": "Universitatea Craiova – Otelul Galati",
+       "lega": "Liga 1 Romania",
+       "pick": "1",
+       "mercato": "Esito finale 1X2",
+       "q": 1.44,
+       "p": 0.662,
        "stato": "provvisorio",
        "esito": "wait"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-21",
-      "data": "21/12",
-      "ora": "21:00",
-      "desc": "Chelsea – Aston Villa · Over 2,5",
-      "partita": "Chelsea – Aston Villa",
-      "lega": "Premier League",
-      "pick": "Over 2,5",
-      "mercato": "Over/Under 2,5",
-      "q": 1.5,
-      "p": 0.636,
-      "stato": "provvisorio",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -1409,32 +1182,18 @@
       {
        "giorno": "2026-12-21",
        "data": "21/12",
-       "ora": "02:00",
-       "desc": "Milwaukee Bucks – Golden State Warriors · 2",
-       "partita": "Milwaukee Bucks – Golden State Warriors",
-       "lega": "NBA",
-       "pick": "2",
-       "mercato": "Vincente (testa a testa)",
-       "q": 1.49,
-       "p": 0.655,
+       "ora": "19:00",
+       "desc": "Universitatea Craiova – Otelul Galati · 1",
+       "partita": "Universitatea Craiova – Otelul Galati",
+       "lega": "Liga 1 Romania",
+       "pick": "1",
+       "mercato": "Esito finale 1X2",
+       "q": 1.44,
+       "p": 0.662,
        "stato": "provvisorio",
        "esito": "wait"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-21",
-      "data": "21/12",
-      "ora": "21:00",
-      "desc": "Chelsea – Aston Villa · Over 2,5",
-      "partita": "Chelsea – Aston Villa",
-      "lega": "Premier League",
-      "pick": "Over 2,5",
-      "mercato": "Over/Under 2,5",
-      "q": 1.5,
-      "p": 0.636,
-      "stato": "provvisorio",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   }
@@ -1529,6 +1288,14 @@
    "p": 0.643,
    "esito": "ok",
    "risultato": "5-0"
+  },
+  {
+   "giorno": "2026-12-21",
+   "data": "21/12",
+   "desc": "Universitatea Craiova – Otelul Galati · 1",
+   "q": 1.44,
+   "p": 0.662,
+   "esito": "wait"
   }
  ]
 }
