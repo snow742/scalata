@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-21T19:05:00+01:00",
+ "aggiornato": "2026-12-21T21:05:00+01:00",
  "giorno": "2026-12-21",
  "titolo": "Consigli di lunedì 21 dicembre",
  "consigli": [
@@ -163,7 +163,9 @@
     "Al-Ittihad senza vittorie da 3 partite"
    ],
    "stato": "confermato",
-   "scalata": false
+   "scalata": false,
+   "esito": "ok",
+   "risultato": "4-4"
   },
   {
    "id": "l21-ath",
@@ -232,7 +234,9 @@
     "xG attesi totali 2,62"
    ],
    "stato": "confermato",
-   "scalata": false
+   "scalata": false,
+   "esito": "ok",
+   "risultato": "6-0"
   },
   {
    "id": "s21-cel2",
@@ -1079,7 +1083,7 @@
        ],
        "q": 3.37,
        "p": 0.254,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
