@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-21T18:00:00+01:00",
+ "aggiornato": "2026-12-21T19:05:00+01:00",
  "giorno": "2026-12-21",
  "titolo": "Consigli di lunedì 21 dicembre",
  "consigli": [
@@ -70,7 +70,7 @@
     "GG nel 60% delle 30 gare stagionali delle due",
     "GG in 4 delle ultime 5 di entrambe"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true
   },
   {
@@ -93,7 +93,7 @@
     "Foresportia: Over 2,5 al 59,5% (xG totali 2,92)",
     "Chelsea Over 2,5 in 5 delle ultime 5"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true
   },
   {
@@ -116,7 +116,7 @@
     "Modello Kickoff: GG al 55%",
     "Celta B subisce 1,7 gol a partita"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false
   },
   {
@@ -139,7 +139,7 @@
     "Foresportia: GG al 54%",
     "Betis in trasferta: 1,5 segnati e 1,7 subiti"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false
   },
   {
@@ -185,7 +185,7 @@
     "Athletic: 15 gol segnati nelle ultime 5",
     "Foresportia più prudente: Over al 48%"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false
   },
   {
@@ -208,7 +208,7 @@
     "Foresportia: X2 al 60%",
     "Villa imbattuta in campionato da 11 turni"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false
   },
   {
@@ -254,7 +254,7 @@
     "Modello Kickoff: Over 2,5 al 52%",
     "Celta B: 1,3 segnati e 1,7 subiti a partita"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false
   }
  ],
@@ -448,7 +448,7 @@
        "mercato": "GG/NG",
        "q": 1.48,
        "p": 0.625,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -681,7 +681,7 @@
        "mercato": "Over/Under 2,5",
        "q": 1.53,
        "p": 0.614,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -1147,7 +1147,7 @@
        "mercato": "GG/NG",
        "q": 1.48,
        "p": 0.625,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -1228,7 +1228,7 @@
        "mercato": "GG/NG",
        "q": 1.48,
        "p": 0.625,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -1308,7 +1308,7 @@
        "mercato": "GG/NG",
        "q": 1.48,
        "p": 0.625,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
