@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-21T23:10:00+01:00",
+ "aggiornato": "2026-12-21T23:59:00+01:00",
  "giorno": "2026-12-21",
  "titolo": "Consigli di lunedì 21 dicembre",
  "consigli": [
@@ -71,7 +71,9 @@
     "GG in 4 delle ultime 5 di entrambe"
    ],
    "stato": "confermato",
-   "scalata": true
+   "scalata": true,
+   "risultato": "0-2",
+   "esito": "ko"
   },
   {
    "id": "p21-che",
@@ -94,7 +96,9 @@
     "Chelsea Over 2,5 in 5 delle ultime 5"
    ],
    "stato": "confermato",
-   "scalata": true
+   "scalata": true,
+   "risultato": "0-2",
+   "esito": "ko"
   },
   {
    "id": "s21-cel",
@@ -142,7 +146,9 @@
     "Betis in trasferta: 1,5 segnati e 1,7 subiti"
    ],
    "stato": "confermato",
-   "scalata": false
+   "scalata": false,
+   "risultato": "2-1",
+   "esito": "ok"
   },
   {
    "id": "k21-itt",
@@ -190,7 +196,9 @@
     "Foresportia più prudente: Over al 48%"
    ],
    "stato": "confermato",
-   "scalata": false
+   "scalata": false,
+   "risultato": "2-1",
+   "esito": "ok"
   },
   {
    "id": "p21-avl",
@@ -213,7 +221,9 @@
     "Villa imbattuta in campionato da 11 turni"
    ],
    "stato": "confermato",
-   "scalata": false
+   "scalata": false,
+   "risultato": "0-2",
+   "esito": "ok"
   },
   {
    "id": "r21-cra2",
@@ -412,8 +422,8 @@
     },
     {
      "inizio": "2026-12-20",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-21",
      "steps": [
       {
        "giorno": "2026-12-20",
@@ -457,23 +467,10 @@
        "q": 1.48,
        "p": 0.625,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "0-2"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-22",
-      "data": "22/12",
-      "ora": "01:30",
-      "desc": "Miami Heat – Chicago Bulls · Heat -3,5",
-      "partita": "Miami Heat – Chicago Bulls",
-      "lega": "NBA",
-      "pick": "Heat -3,5",
-      "mercato": "Handicap",
-      "q": 1.42,
-      "p": 0.66,
-      "stato": "confermato",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -675,8 +672,8 @@
     },
     {
      "inizio": "2026-12-21",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-21",
      "steps": [
       {
        "giorno": "2026-12-21",
@@ -690,23 +687,10 @@
        "q": 1.53,
        "p": 0.614,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "0-2"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-22",
-      "data": "22/12",
-      "ora": "02:00",
-      "desc": "New Orleans Pelicans – Memphis Grizzlies · 2",
-      "partita": "New Orleans Pelicans – Memphis Grizzlies",
-      "lega": "NBA",
-      "pick": "2",
-      "mercato": "Vincente",
-      "q": 1.55,
-      "p": 0.627,
-      "stato": "confermato",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -1053,8 +1037,8 @@
     },
     {
      "inizio": "2026-12-21",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-21",
      "steps": [
       {
        "giorno": "2026-12-21",
@@ -1088,7 +1072,8 @@
        "q": 3.37,
        "p": 0.254,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "0-2"
       }
      ]
     }
@@ -1111,8 +1096,8 @@
    "cicli": [
     {
      "inizio": "2026-12-20",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-21",
      "steps": [
       {
        "giorno": "2026-12-20",
@@ -1156,23 +1141,10 @@
        "q": 1.48,
        "p": 0.625,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "0-2"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-22",
-      "data": "22/12",
-      "ora": "01:30",
-      "desc": "Miami Heat – Chicago Bulls · Heat -3,5",
-      "partita": "Miami Heat – Chicago Bulls",
-      "lega": "NBA",
-      "pick": "Heat -3,5",
-      "mercato": "Handicap",
-      "q": 1.42,
-      "p": 0.66,
-      "stato": "confermato",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -1192,8 +1164,8 @@
    "cicli": [
     {
      "inizio": "2026-12-20",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-21",
      "steps": [
       {
        "giorno": "2026-12-20",
@@ -1237,23 +1209,10 @@
        "q": 1.48,
        "p": 0.625,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "0-2"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-22",
-      "data": "22/12",
-      "ora": "01:30",
-      "desc": "Miami Heat – Chicago Bulls · Heat -3,5",
-      "partita": "Miami Heat – Chicago Bulls",
-      "lega": "NBA",
-      "pick": "Heat -3,5",
-      "mercato": "Handicap",
-      "q": 1.42,
-      "p": 0.66,
-      "stato": "confermato",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -1272,8 +1231,8 @@
    "cicli": [
     {
      "inizio": "2026-12-20",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-21",
      "steps": [
       {
        "giorno": "2026-12-20",
@@ -1317,23 +1276,10 @@
        "q": 1.48,
        "p": 0.625,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "0-2"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-22",
-      "data": "22/12",
-      "ora": "01:30",
-      "desc": "Miami Heat – Chicago Bulls · Heat -3,5",
-      "partita": "Miami Heat – Chicago Bulls",
-      "lega": "NBA",
-      "pick": "Heat -3,5",
-      "mercato": "Handicap",
-      "q": 1.42,
-      "p": 0.66,
-      "stato": "confermato",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   }
