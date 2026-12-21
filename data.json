@@ -1,9 +1,31 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-21T04:10:00+01:00",
+ "aggiornato": "2026-12-21T10:57:00+01:00",
  "giorno": "2026-12-21",
  "titolo": "Consigli di lunedì 21 dicembre",
  "consigli": [
+  {
+   "id": "n22-mia",
+   "giorno": "2026-12-21",
+   "lega": "NBA",
+   "fase": "Stagione regolare",
+   "data": "Mar 22/12",
+   "ora": "01:30",
+   "casa": "Miami Heat",
+   "osp": "Chicago Bulls",
+   "mercato": "Vincente",
+   "pick": "1",
+   "gioco": "Vincono i Miami Heat",
+   "segno": "1",
+   "q": 1.45,
+   "p": 0.67,
+   "pros": [
+    "Quota 1,45 sul vincente Heat",
+    "Heat favoriti in casa a Miami"
+   ],
+   "stato": "provvisorio",
+   "scalata": true
+  },
   {
    "id": "r21-cra",
    "giorno": "2026-12-21",
@@ -235,7 +257,11 @@
    "scalata": false
   }
  ],
- "tris": null,
+ "tris": [
+  "r21-cra",
+  "p21-che",
+  "n22-mia"
+ ],
  "scalate": [
   {
    "id": "pru",
@@ -1006,7 +1032,42 @@
      "inizio": "2026-12-21",
      "fine": null,
      "fine_data": null,
-     "steps": []
+     "steps": [
+      {
+       "giorno": "2026-12-21",
+       "data": "21/12",
+       "ora": "19:00",
+       "desc": "Craiova (1) + Chelsea–Aston Villa Over 2,5 + Heat (1)",
+       "partita": "Universitatea Craiova + Chelsea + Miami Heat",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Liga 1 Romania",
+         "partita": "Universitatea Craiova – Otelul Galati",
+         "pick": "1",
+         "mercato": "Esito finale 1X2"
+        },
+        {
+         "lega": "Premier League",
+         "partita": "Chelsea – Aston Villa",
+         "pick": "Over 2,5",
+         "mercato": "Over/Under 2,5"
+        },
+        {
+         "lega": "NBA",
+         "partita": "Miami Heat – Chicago Bulls",
+         "pick": "1",
+         "mercato": "Vincente"
+        }
+       ],
+       "q": 3.19,
+       "p": 0.272,
+       "stato": "provvisorio",
+       "esito": "wait"
+      }
+     ]
     }
    ]
   },
