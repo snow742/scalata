@@ -1,9 +1,79 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-23T05:10:00+01:00",
+ "aggiornato": "2026-12-23T17:15:00+01:00",
  "giorno": "2026-12-23",
  "titolo": "Consigli di mercoledì 23 dicembre",
  "consigli": [
+  {
+   "id": "n23-hou",
+   "giorno": "2026-12-23",
+   "lega": "NBA",
+   "fase": "Stagione regolare",
+   "data": "Gio 24/12",
+   "ora": "01:30",
+   "casa": "Philadelphia 76ers",
+   "osp": "Houston Rockets",
+   "mercato": "Vincente",
+   "pick": "2",
+   "gioco": "Vince Houston in trasferta",
+   "segno": "2",
+   "q": 1.42,
+   "p": 0.683,
+   "pros": [
+    "76ers senza Embiid e LeBron James",
+    "Rockets 21-8, 4 vinte nelle ultime 5 sfide dirette",
+    "Sixers 4 sconfitte nelle ultime 5"
+   ],
+   "stato": "provvisorio",
+   "scalata": true,
+   "esito": "wait"
+  },
+  {
+   "id": "n23-lal",
+   "giorno": "2026-12-23",
+   "lega": "NBA",
+   "fase": "Stagione regolare",
+   "data": "Gio 24/12",
+   "ora": "04:00",
+   "casa": "Los Angeles Lakers",
+   "osp": "Denver Nuggets",
+   "mercato": "Vincente",
+   "pick": "1",
+   "gioco": "Vincono i Lakers in casa",
+   "segno": "1",
+   "q": 1.55,
+   "p": 0.632,
+   "pros": [
+    "Lakers 5 vittorie di fila, 10-3 in casa",
+    "Doncic di nuovo disponibile",
+    "Lakers 4 vinte nelle ultime 5 sfide dirette"
+   ],
+   "stato": "provvisorio",
+   "scalata": true,
+   "esito": "wait"
+  },
+  {
+   "id": "n23-orl",
+   "giorno": "2026-12-23",
+   "lega": "NBA",
+   "fase": "Stagione regolare",
+   "data": "Gio 24/12",
+   "ora": "01:00",
+   "casa": "Orlando Magic",
+   "osp": "Charlotte Hornets",
+   "mercato": "Vincente",
+   "pick": "1",
+   "gioco": "Vince Orlando in casa",
+   "segno": "1",
+   "q": 1.65,
+   "p": 0.577,
+   "pros": [
+    "Magic favoriti in casa (quota 1,65)"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
   {
    "id": "n23-okc",
    "giorno": "2026-12-23",
@@ -241,6 +311,20 @@
        "stato": "confermato",
        "esito": "ok",
        "risultato": "128-122"
+      },
+      {
+       "giorno": "2026-12-23",
+       "data": "24/12",
+       "ora": "01:30",
+       "desc": "Philadelphia 76ers – Houston Rockets · 2",
+       "partita": "Philadelphia 76ers – Houston Rockets",
+       "lega": "NBA",
+       "pick": "2",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.42,
+       "p": 0.683,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -483,6 +567,20 @@
        "stato": "confermato",
        "esito": "ok",
        "risultato": "90-102"
+      },
+      {
+       "giorno": "2026-12-23",
+       "data": "24/12",
+       "ora": "04:00",
+       "desc": "Los Angeles Lakers – Denver Nuggets · 1",
+       "partita": "Los Angeles Lakers – Denver Nuggets",
+       "lega": "NBA",
+       "pick": "1",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.55,
+       "p": 0.632,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -965,6 +1063,20 @@
        "stato": "confermato",
        "esito": "ok",
        "risultato": "128-122"
+      },
+      {
+       "giorno": "2026-12-23",
+       "data": "24/12",
+       "ora": "01:30",
+       "desc": "Philadelphia 76ers – Houston Rockets · 2",
+       "partita": "Philadelphia 76ers – Houston Rockets",
+       "lega": "NBA",
+       "pick": "2",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.42,
+       "p": 0.683,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -1055,6 +1167,20 @@
        "stato": "confermato",
        "esito": "ok",
        "risultato": "128-122"
+      },
+      {
+       "giorno": "2026-12-23",
+       "data": "24/12",
+       "ora": "01:30",
+       "desc": "Philadelphia 76ers – Houston Rockets · 2",
+       "partita": "Philadelphia 76ers – Houston Rockets",
+       "lega": "NBA",
+       "pick": "2",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.42,
+       "p": 0.683,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -1144,6 +1270,20 @@
        "stato": "confermato",
        "esito": "ok",
        "risultato": "128-122"
+      },
+      {
+       "giorno": "2026-12-23",
+       "data": "24/12",
+       "ora": "01:30",
+       "desc": "Philadelphia 76ers – Houston Rockets · 2",
+       "partita": "Philadelphia 76ers – Houston Rockets",
+       "lega": "NBA",
+       "pick": "2",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.42,
+       "p": 0.683,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -1249,6 +1389,14 @@
    "p": 0.66,
    "esito": "ok",
    "risultato": "128-122"
+  },
+  {
+   "giorno": "2026-12-23",
+   "data": "24/12",
+   "desc": "Philadelphia 76ers – Houston Rockets · 2",
+   "q": 1.42,
+   "p": 0.683,
+   "esito": "wait"
   }
  ]
 }
