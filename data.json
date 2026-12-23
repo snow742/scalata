@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-23T18:10:00+01:00",
+ "aggiornato": "2026-12-23T23:05:00+01:00",
  "giorno": "2026-12-23",
  "titolo": "Consigli di mercoledì 23 dicembre",
  "consigli": [
@@ -24,7 +24,7 @@
     "Rockets 21-8, 4 vinte nelle ultime 5 sfide dirette",
     "Sixers 4 sconfitte nelle ultime 5"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true,
    "esito": "wait"
   },
@@ -70,7 +70,7 @@
    "pros": [
     "Magic favoriti in casa (quota 1,65)"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -323,7 +323,7 @@
        "mercato": "Vincente (testa a testa)",
        "q": 1.42,
        "p": 0.683,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -1103,7 +1103,7 @@
        "mercato": "Vincente (testa a testa)",
        "q": 1.42,
        "p": 0.683,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -1221,7 +1221,7 @@
        "mercato": "Vincente (testa a testa)",
        "q": 1.42,
        "p": 0.683,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -1338,7 +1338,7 @@
        "mercato": "Vincente (testa a testa)",
        "q": 1.42,
        "p": 0.683,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
