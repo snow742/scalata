@@ -1,8 +1,8 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-23T23:05:00+01:00",
- "giorno": "2026-12-23",
- "titolo": "Consigli di mercoledì 23 dicembre",
+ "aggiornato": "2026-12-24T01:05:00+01:00",
+ "giorno": "2026-12-24",
+ "titolo": "Consigli di giovedì 24 dicembre",
  "consigli": [
   {
    "id": "n23-hou",
@@ -48,7 +48,7 @@
     "Doncic di nuovo disponibile",
     "Lakers 4 vinte nelle ultime 5 sfide dirette"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true,
    "esito": "wait"
   },
@@ -593,7 +593,7 @@
        "mercato": "Vincente (testa a testa)",
        "q": 1.55,
        "p": 0.632,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
