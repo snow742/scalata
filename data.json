@@ -1,109 +1,134 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-24T07:05:00+01:00",
- "giorno": "2026-12-24",
- "titolo": "Consigli di giovedì 24 dicembre",
+ "aggiornato": "2026-12-25T01:10:00+01:00",
+ "giorno": "2026-12-25",
+ "titolo": "Consigli di venerdì 25 dicembre",
  "consigli": [
   {
-   "id": "n23-hou",
-   "giorno": "2026-12-23",
+   "id": "n25-bos",
+   "giorno": "2026-12-25",
    "lega": "NBA",
    "fase": "Stagione regolare",
-   "data": "Gio 24/12",
-   "ora": "01:30",
-   "casa": "Philadelphia 76ers",
-   "osp": "Houston Rockets",
-   "mercato": "Vincente",
-   "pick": "2",
-   "gioco": "Vince Houston in trasferta",
-   "segno": "2",
-   "q": 1.42,
-   "p": 0.683,
-   "pros": [
-    "76ers senza Embiid e LeBron James",
-    "Rockets 21-8, 4 vinte nelle ultime 5 sfide dirette",
-    "Sixers 4 sconfitte nelle ultime 5"
-   ],
-   "stato": "confermato",
-   "scalata": true,
-   "esito": "ok",
-   "risultato": "97-124"
-  },
-  {
-   "id": "n23-lal",
-   "giorno": "2026-12-23",
-   "lega": "NBA",
-   "fase": "Stagione regolare",
-   "data": "Gio 24/12",
-   "ora": "04:00",
-   "casa": "Los Angeles Lakers",
-   "osp": "Denver Nuggets",
-   "mercato": "Vincente",
+   "data": "Ven 25/12",
+   "ora": "20:30",
+   "casa": "Boston Celtics",
+   "osp": "Miami Heat",
+   "mercato": "Vincente (testa a testa)",
    "pick": "1",
-   "gioco": "Vincono i Lakers in casa",
+   "gioco": "Vince Boston in casa",
    "segno": "1",
-   "q": 1.55,
-   "p": 0.632,
+   "q": 1.42,
+   "p": 0.694,
    "pros": [
-    "Lakers 5 vittorie di fila, 10-3 in casa",
-    "Doncic di nuovo disponibile",
-    "Lakers 4 vinte nelle ultime 5 sfide dirette"
+    "Celtics -6,5 nello spread",
+    "Heat senza Tyler Herro",
+    "Modello numberFire: Celtics 74%"
    ],
-   "stato": "confermato",
+   "stato": "provvisorio",
    "scalata": true,
-   "esito": "ko",
-   "risultato": "110-132"
+   "esito": "wait"
   },
   {
-   "id": "n23-orl",
-   "giorno": "2026-12-23",
+   "id": "n25-min",
+   "giorno": "2026-12-25",
    "lega": "NBA",
    "fase": "Stagione regolare",
-   "data": "Gio 24/12",
-   "ora": "01:00",
-   "casa": "Orlando Magic",
-   "osp": "Charlotte Hornets",
-   "mercato": "Vincente",
+   "data": "Sab 26/12",
+   "ora": "02:00",
+   "casa": "Minnesota Timberwolves",
+   "osp": "Oklahoma City Thunder",
+   "mercato": "Vincente (testa a testa)",
    "pick": "1",
-   "gioco": "Vince Orlando in casa",
+   "gioco": "Vince Minnesota in casa",
+   "segno": "1",
+   "q": 1.47,
+   "p": 0.644,
+   "pros": [
+    "Thunder senza J. Williams, Holmgren e Wallace",
+    "Wolves -5,5 anche senza Edwards",
+    "Modello numberFire: Wolves 61%"
+   ],
+   "stato": "provvisorio",
+   "scalata": true,
+   "esito": "wait"
+  },
+  {
+   "id": "n25-lal",
+   "giorno": "2026-12-25",
+   "lega": "NBA",
+   "fase": "Stagione regolare",
+   "data": "Ven 25/12",
+   "ora": "23:00",
+   "casa": "Los Angeles Lakers",
+   "osp": "Philadelphia 76ers",
+   "mercato": "Vincente (testa a testa)",
+   "pick": "1",
+   "gioco": "Vince Los Angeles in casa",
    "segno": "1",
    "q": 1.65,
-   "p": 0.577,
+   "p": 0.618,
    "pros": [
-    "Magic favoriti in casa (quota 1,65)"
+    "76ers senza Embiid, LeBron in dubbio",
+    "Modello numberFire: Lakers 72,5%",
+    "Lakers -3,5 nello spread"
    ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ko",
-   "risultato": "114-129"
+   "stato": "provvisorio",
+   "scalata": true,
+   "esito": "wait"
   },
   {
-   "id": "n23-okc",
-   "giorno": "2026-12-23",
+   "id": "n25-sas",
+   "giorno": "2026-12-25",
    "lega": "NBA",
    "fase": "Stagione regolare",
-   "data": "Mer 23/12",
-   "ora": "02:00",
-   "casa": "Oklahoma City Thunder",
-   "osp": "Detroit Pistons",
-   "mercato": "Vincente",
-   "pick": "1",
-   "gioco": "Vince Oklahoma City in casa",
-   "segno": "1",
-   "q": 1.83,
-   "p": 0.524,
+   "data": "Ven 25/12",
+   "ora": "18:00",
+   "casa": "New York Knicks",
+   "osp": "San Antonio Spurs",
+   "mercato": "Vincente (testa a testa)",
+   "pick": "2",
+   "gioco": "Vince San Antonio in trasferta",
+   "segno": "2",
+   "q": 1.5,
+   "p": 0.617,
    "pros": [
-    "Thunder 4 vittorie nelle ultime 5",
-    "Pistons senza Cunningham e Duren",
-    "Pistons 1 vittoria nelle ultime 5"
+    "Brunson in dubbio (polso)",
+    "Spurs -4,5 nello spread",
+    "Modello numberFire: Spurs 55%"
    ],
-   "stato": "confermato",
+   "stato": "provvisorio",
+   "scalata": true,
+   "esito": "wait"
+  },
+  {
+   "id": "n25-den",
+   "giorno": "2026-12-25",
+   "lega": "NBA",
+   "fase": "Stagione regolare",
+   "data": "Sab 26/12",
+   "ora": "04:30",
+   "casa": "Golden State Warriors",
+   "osp": "Denver Nuggets",
+   "mercato": "Vincente (testa a testa)",
+   "pick": "2",
+   "gioco": "Vince Denver in trasferta",
+   "segno": "2",
+   "q": 1.65,
+   "p": 0.562,
+   "pros": [
+    "Nuggets -3,5 nello spread",
+    "Modello numberFire: 50-50"
+   ],
+   "stato": "provvisorio",
    "scalata": false,
-   "esito": "ko",
-   "risultato": "117-127"
+   "esito": "wait"
   }
  ],
- "tris": null,
+ "tris": [
+  "n25-bos",
+  "n25-min",
+  "n25-lal"
+ ],
  "scalate": [
   {
    "id": "pru",
@@ -339,12 +364,26 @@
        "lega": "NBA",
        "pick": "1",
        "mercato": "Vincente (testa a testa)",
-       "q": 1.43,
-       "p": 0.674,
+       "q": 1.42,
+       "p": 0.694,
        "stato": "provvisorio",
        "esito": "wait"
       }
-     ]
+     ],
+     "prossimo": {
+      "giorno": "2026-12-25",
+      "data": "26/12",
+      "ora": "02:00",
+      "desc": "Minnesota Timberwolves – Oklahoma City Thunder · 1",
+      "partita": "Minnesota Timberwolves – Oklahoma City Thunder",
+      "lega": "NBA",
+      "pick": "1",
+      "mercato": "Vincente (testa a testa)",
+      "q": 1.47,
+      "p": 0.644,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
@@ -610,19 +649,33 @@
      "steps": [
       {
        "giorno": "2026-12-25",
-       "data": "26/12",
-       "ora": "02:00",
-       "desc": "Minnesota Timberwolves – Oklahoma City Thunder · 1",
-       "partita": "Minnesota Timberwolves – Oklahoma City Thunder",
+       "data": "25/12",
+       "ora": "18:00",
+       "desc": "New York Knicks – San Antonio Spurs · 2",
+       "partita": "New York Knicks – San Antonio Spurs",
        "lega": "NBA",
-       "pick": "1",
+       "pick": "2",
        "mercato": "Vincente (testa a testa)",
-       "q": 1.65,
-       "p": 0.602,
+       "q": 1.5,
+       "p": 0.617,
        "stato": "provvisorio",
        "esito": "wait"
       }
-     ]
+     ],
+     "prossimo": {
+      "giorno": "2026-12-25",
+      "data": "25/12",
+      "ora": "23:00",
+      "desc": "Los Angeles Lakers – Philadelphia 76ers · 1",
+      "partita": "Los Angeles Lakers – Philadelphia 76ers",
+      "lega": "NBA",
+      "pick": "1",
+      "mercato": "Vincente (testa a testa)",
+      "q": 1.65,
+      "p": 0.618,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
@@ -1013,7 +1066,42 @@
      "inizio": "2026-12-22",
      "fine": null,
      "fine_data": null,
-     "steps": []
+     "steps": [
+      {
+       "giorno": "2026-12-25",
+       "data": "25/12",
+       "ora": "20:30",
+       "desc": "Celtics (1) + Timberwolves (1) + Lakers (1)",
+       "partita": "Boston Celtics + Minnesota Timberwolves + Los Angeles Lakers",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "NBA",
+         "partita": "Boston Celtics – Miami Heat",
+         "pick": "1",
+         "mercato": "Vincente (testa a testa)"
+        },
+        {
+         "lega": "NBA",
+         "partita": "Minnesota Timberwolves – Oklahoma City Thunder",
+         "pick": "1",
+         "mercato": "Vincente (testa a testa)"
+        },
+        {
+         "lega": "NBA",
+         "partita": "Los Angeles Lakers – Philadelphia 76ers",
+         "pick": "1",
+         "mercato": "Vincente (testa a testa)"
+        }
+       ],
+       "q": 3.44,
+       "p": 0.276,
+       "stato": "provvisorio",
+       "esito": "wait"
+      }
+     ]
     }
    ]
   },
@@ -1128,8 +1216,8 @@
        "lega": "NBA",
        "pick": "1",
        "mercato": "Vincente (testa a testa)",
-       "q": 1.43,
-       "p": 0.674,
+       "q": 1.42,
+       "p": 0.694,
        "stato": "provvisorio",
        "esito": "wait"
       }
@@ -1143,8 +1231,8 @@
       "lega": "NBA",
       "pick": "1",
       "mercato": "Vincente (testa a testa)",
-      "q": 1.63,
-      "p": 0.6,
+      "q": 1.47,
+      "p": 0.644,
       "stato": "provvisorio",
       "esito": "wait"
      }
@@ -1261,8 +1349,8 @@
        "lega": "NBA",
        "pick": "1",
        "mercato": "Vincente (testa a testa)",
-       "q": 1.43,
-       "p": 0.674,
+       "q": 1.42,
+       "p": 0.694,
        "stato": "provvisorio",
        "esito": "wait"
       }
@@ -1276,8 +1364,8 @@
       "lega": "NBA",
       "pick": "1",
       "mercato": "Vincente (testa a testa)",
-      "q": 1.63,
-      "p": 0.6,
+      "q": 1.47,
+      "p": 0.644,
       "stato": "provvisorio",
       "esito": "wait"
      }
@@ -1393,8 +1481,8 @@
        "lega": "NBA",
        "pick": "1",
        "mercato": "Vincente (testa a testa)",
-       "q": 1.43,
-       "p": 0.674,
+       "q": 1.42,
+       "p": 0.694,
        "stato": "provvisorio",
        "esito": "wait"
       }
@@ -1408,8 +1496,8 @@
       "lega": "NBA",
       "pick": "1",
       "mercato": "Vincente (testa a testa)",
-      "q": 1.63,
-      "p": 0.6,
+      "q": 1.47,
+      "p": 0.644,
       "stato": "provvisorio",
       "esito": "wait"
      }
@@ -1525,6 +1613,14 @@
    "p": 0.683,
    "esito": "ok",
    "risultato": "97-124"
+  },
+  {
+   "giorno": "2026-12-25",
+   "data": "25/12",
+   "desc": "Boston Celtics – Miami Heat · 1",
+   "q": 1.42,
+   "p": 0.694,
+   "esito": "wait"
   }
  ]
 }
