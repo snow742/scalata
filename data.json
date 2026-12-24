@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-24T05:15:00+01:00",
+ "aggiornato": "2026-12-24T07:05:00+01:00",
  "giorno": "2026-12-24",
  "titolo": "Consigli di giovedì 24 dicembre",
  "consigli": [
@@ -51,7 +51,8 @@
    ],
    "stato": "confermato",
    "scalata": true,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "110-132"
   },
   {
    "id": "n23-orl",
@@ -567,8 +568,8 @@
     },
     {
      "inizio": "2026-12-22",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-23",
      "steps": [
       {
        "giorno": "2026-12-22",
@@ -597,23 +598,31 @@
        "q": 1.55,
        "p": 0.632,
        "stato": "confermato",
+       "esito": "ko",
+       "risultato": "110-132"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-24",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-25",
+       "data": "26/12",
+       "ora": "02:00",
+       "desc": "Minnesota Timberwolves – Oklahoma City Thunder · 1",
+       "partita": "Minnesota Timberwolves – Oklahoma City Thunder",
+       "lega": "NBA",
+       "pick": "1",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.65,
+       "p": 0.602,
+       "stato": "provvisorio",
        "esito": "wait"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-25",
-      "data": "26/12",
-      "ora": "02:00",
-      "desc": "Minnesota Timberwolves – Oklahoma City Thunder · 1",
-      "partita": "Minnesota Timberwolves – Oklahoma City Thunder",
-      "lega": "NBA",
-      "pick": "1",
-      "mercato": "Vincente (testa a testa)",
-      "q": 1.65,
-      "p": 0.602,
-      "stato": "provvisorio",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
