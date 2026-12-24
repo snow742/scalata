@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-24T01:05:00+01:00",
+ "aggiornato": "2026-12-24T05:15:00+01:00",
  "giorno": "2026-12-24",
  "titolo": "Consigli di giovedì 24 dicembre",
  "consigli": [
@@ -26,7 +26,8 @@
    ],
    "stato": "confermato",
    "scalata": true,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "97-124"
   },
   {
    "id": "n23-lal",
@@ -72,7 +73,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "114-129"
   },
   {
    "id": "n23-okc",
@@ -324,23 +326,24 @@
        "q": 1.42,
        "p": 0.683,
        "stato": "confermato",
+       "esito": "ok",
+       "risultato": "97-124"
+      },
+      {
+       "giorno": "2026-12-25",
+       "data": "25/12",
+       "ora": "20:30",
+       "desc": "Boston Celtics – Miami Heat · 1",
+       "partita": "Boston Celtics – Miami Heat",
+       "lega": "NBA",
+       "pick": "1",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.43,
+       "p": 0.674,
+       "stato": "provvisorio",
        "esito": "wait"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-25",
-      "data": "25/12",
-      "ora": "20:30",
-      "desc": "Boston Celtics – Miami Heat · 1",
-      "partita": "Boston Celtics – Miami Heat",
-      "lega": "NBA",
-      "pick": "1",
-      "mercato": "Vincente (testa a testa)",
-      "q": 1.43,
-      "p": 0.674,
-      "stato": "provvisorio",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -1104,20 +1107,35 @@
        "q": 1.42,
        "p": 0.683,
        "stato": "confermato",
+       "esito": "ok",
+       "risultato": "97-124"
+      },
+      {
+       "giorno": "2026-12-25",
+       "data": "25/12",
+       "ora": "20:30",
+       "desc": "Boston Celtics – Miami Heat · 1",
+       "partita": "Boston Celtics – Miami Heat",
+       "lega": "NBA",
+       "pick": "1",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.43,
+       "p": 0.674,
+       "stato": "provvisorio",
        "esito": "wait"
       }
      ],
      "prossimo": {
       "giorno": "2026-12-25",
-      "data": "25/12",
-      "ora": "20:30",
-      "desc": "Boston Celtics – Miami Heat · 1",
-      "partita": "Boston Celtics – Miami Heat",
+      "data": "26/12",
+      "ora": "02:00",
+      "desc": "Minnesota Timberwolves – Oklahoma City Thunder · 1",
+      "partita": "Minnesota Timberwolves – Oklahoma City Thunder",
       "lega": "NBA",
       "pick": "1",
       "mercato": "Vincente (testa a testa)",
-      "q": 1.43,
-      "p": 0.674,
+      "q": 1.63,
+      "p": 0.6,
       "stato": "provvisorio",
       "esito": "wait"
      }
@@ -1222,20 +1240,35 @@
        "q": 1.42,
        "p": 0.683,
        "stato": "confermato",
+       "esito": "ok",
+       "risultato": "97-124"
+      },
+      {
+       "giorno": "2026-12-25",
+       "data": "25/12",
+       "ora": "20:30",
+       "desc": "Boston Celtics – Miami Heat · 1",
+       "partita": "Boston Celtics – Miami Heat",
+       "lega": "NBA",
+       "pick": "1",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.43,
+       "p": 0.674,
+       "stato": "provvisorio",
        "esito": "wait"
       }
      ],
      "prossimo": {
       "giorno": "2026-12-25",
-      "data": "25/12",
-      "ora": "20:30",
-      "desc": "Boston Celtics – Miami Heat · 1",
-      "partita": "Boston Celtics – Miami Heat",
+      "data": "26/12",
+      "ora": "02:00",
+      "desc": "Minnesota Timberwolves – Oklahoma City Thunder · 1",
+      "partita": "Minnesota Timberwolves – Oklahoma City Thunder",
       "lega": "NBA",
       "pick": "1",
       "mercato": "Vincente (testa a testa)",
-      "q": 1.43,
-      "p": 0.674,
+      "q": 1.63,
+      "p": 0.6,
       "stato": "provvisorio",
       "esito": "wait"
      }
@@ -1339,20 +1372,35 @@
        "q": 1.42,
        "p": 0.683,
        "stato": "confermato",
+       "esito": "ok",
+       "risultato": "97-124"
+      },
+      {
+       "giorno": "2026-12-25",
+       "data": "25/12",
+       "ora": "20:30",
+       "desc": "Boston Celtics – Miami Heat · 1",
+       "partita": "Boston Celtics – Miami Heat",
+       "lega": "NBA",
+       "pick": "1",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.43,
+       "p": 0.674,
+       "stato": "provvisorio",
        "esito": "wait"
       }
      ],
      "prossimo": {
       "giorno": "2026-12-25",
-      "data": "25/12",
-      "ora": "20:30",
-      "desc": "Boston Celtics – Miami Heat · 1",
-      "partita": "Boston Celtics – Miami Heat",
+      "data": "26/12",
+      "ora": "02:00",
+      "desc": "Minnesota Timberwolves – Oklahoma City Thunder · 1",
+      "partita": "Minnesota Timberwolves – Oklahoma City Thunder",
       "lega": "NBA",
       "pick": "1",
       "mercato": "Vincente (testa a testa)",
-      "q": 1.43,
-      "p": 0.674,
+      "q": 1.63,
+      "p": 0.6,
       "stato": "provvisorio",
       "esito": "wait"
      }
@@ -1466,7 +1514,8 @@
    "desc": "Philadelphia 76ers – Houston Rockets · 2",
    "q": 1.42,
    "p": 0.683,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "97-124"
   }
  ]
 }
