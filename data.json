@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-25T01:10:00+01:00",
+ "aggiornato": "2026-12-25T16:05:00+01:00",
  "giorno": "2026-12-25",
  "titolo": "Consigli di venerdì 25 dicembre",
  "consigli": [
@@ -96,7 +96,7 @@
     "Spurs -4,5 nello spread",
     "Modello numberFire: Spurs 55%"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true,
    "esito": "wait"
   },
@@ -658,7 +658,7 @@
        "mercato": "Vincente (testa a testa)",
        "q": 1.5,
        "p": 0.617,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
