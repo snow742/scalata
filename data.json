@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-25T16:05:00+01:00",
+ "aggiornato": "2026-12-25T18:05:00+01:00",
  "giorno": "2026-12-25",
  "titolo": "Consigli di venerdì 25 dicembre",
  "consigli": [
@@ -24,7 +24,7 @@
     "Heat senza Tyler Herro",
     "Modello numberFire: Celtics 74%"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true,
    "esito": "wait"
   },
@@ -366,7 +366,7 @@
        "mercato": "Vincente (testa a testa)",
        "q": 1.42,
        "p": 0.694,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -1098,7 +1098,7 @@
        ],
        "q": 3.44,
        "p": 0.276,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
@@ -1218,7 +1218,7 @@
        "mercato": "Vincente (testa a testa)",
        "q": 1.42,
        "p": 0.694,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -1351,7 +1351,7 @@
        "mercato": "Vincente (testa a testa)",
        "q": 1.42,
        "p": 0.694,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -1483,7 +1483,7 @@
        "mercato": "Vincente (testa a testa)",
        "q": 1.42,
        "p": 0.694,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
