@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-26T21:00:00+01:00",
+ "aggiornato": "2026-12-26T22:00:00+01:00",
  "giorno": "2026-12-26",
  "titolo": "Consigli di sabato 26 dicembre",
  "consigli": [
@@ -26,7 +26,8 @@
    ],
    "stato": "confermato",
    "scalata": true,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "123-113"
   },
   {
    "id": "c26-atl-nba",
@@ -687,8 +688,8 @@
     },
     {
      "inizio": "2026-12-26",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-26",
      "steps": [
       {
        "giorno": "2026-12-26",
@@ -702,23 +703,10 @@
        "q": 1.45,
        "p": 0.635,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "123-113"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-27",
-      "data": "27/12",
-      "ora": "20:00",
-      "desc": "Crystal Palace – Arsenal · 2",
-      "partita": "Crystal Palace – Arsenal",
-      "lega": "Premier League",
-      "pick": "2",
-      "mercato": "Esito finale 1X2",
-      "q": 1.44,
-      "p": 0.652,
-      "stato": "provvisorio",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -1494,7 +1482,7 @@
        "p": 0.249,
        "stato": "confermato",
        "esito": "ko",
-       "risultato": "2-2 · – · –"
+       "risultato": "2-2 · 123-113 · –"
       }
      ]
     }
@@ -2096,7 +2084,8 @@
    "desc": "Washington Wizards – Portland Trail Blazers · 2",
    "q": 1.45,
    "p": 0.635,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "123-113"
   }
  ]
 }
