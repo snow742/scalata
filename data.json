@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-26T16:00:00+01:00",
+ "aggiornato": "2026-12-26T17:00:00+01:00",
  "giorno": "2026-12-26",
  "titolo": "Consigli di sabato 26 dicembre",
  "consigli": [
@@ -24,7 +24,7 @@
     "Portland favorita -5,5 sullo spread",
     "Modello DRatings: Portland 55%"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true,
    "esito": "wait"
   },
@@ -689,7 +689,7 @@
        "mercato": "Vincente (testa a testa)",
        "q": 1.45,
        "p": 0.635,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
@@ -1651,7 +1651,7 @@
       "mercato": "Vincente (testa a testa)",
       "q": 1.45,
       "p": 0.635,
-      "stato": "provvisorio",
+      "stato": "confermato",
       "esito": "wait"
      }
     }
@@ -1821,7 +1821,7 @@
       "mercato": "Vincente (testa a testa)",
       "q": 1.45,
       "p": 0.635,
-      "stato": "provvisorio",
+      "stato": "confermato",
       "esito": "wait"
      }
     }
@@ -1990,7 +1990,7 @@
       "mercato": "Vincente (testa a testa)",
       "q": 1.45,
       "p": 0.635,
-      "stato": "provvisorio",
+      "stato": "confermato",
       "esito": "wait"
      }
     }
