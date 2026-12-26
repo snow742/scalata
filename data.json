@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-26T00:20:00+01:00",
+ "aggiornato": "2026-12-26T02:10:00+01:00",
  "giorno": "2026-12-26",
  "titolo": "Consigli di sabato 26 dicembre",
  "consigli": [
@@ -911,7 +911,7 @@
        "mercato": "Vincente (testa a testa)",
        "q": 1.52,
        "p": 0.642,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -1317,8 +1317,8 @@
     },
     {
      "inizio": "2026-12-22",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-25",
      "steps": [
       {
        "giorno": "2026-12-25",
@@ -1352,6 +1352,48 @@
        "q": 3.44,
        "p": 0.276,
        "stato": "confermato",
+       "esito": "ko",
+       "risultato": "131-85 · – · 104-126"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-26",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-26",
+       "data": "26/12",
+       "ora": "16:00",
+       "desc": "Wolverhampton (1) + Hull–Liverpool (Over 2,5) + Newcastle–Man City (GG)",
+       "partita": "Wolverhampton Wanderers + Hull City + Newcastle United",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Championship",
+         "partita": "Wolverhampton Wanderers – Swansea City",
+         "pick": "1",
+         "mercato": "Esito finale 1X2"
+        },
+        {
+         "lega": "Premier League",
+         "partita": "Hull City – Liverpool",
+         "pick": "Over 2,5",
+         "mercato": "Over/Under 2,5"
+        },
+        {
+         "lega": "Premier League",
+         "partita": "Newcastle United – Manchester City",
+         "pick": "GG",
+         "mercato": "GG/NG"
+        }
+       ],
+       "q": 3.38,
+       "p": 0.231,
+       "stato": "provvisorio",
        "esito": "wait"
       }
      ]
