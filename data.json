@@ -1,9 +1,57 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-26T02:10:00+01:00",
+ "aggiornato": "2026-12-26T05:10:00+01:00",
  "giorno": "2026-12-26",
  "titolo": "Consigli di sabato 26 dicembre",
  "consigli": [
+  {
+   "id": "c26-por-nba",
+   "giorno": "2026-12-26",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Sab 26/12",
+   "ora": "19:00",
+   "casa": "Washington Wizards",
+   "osp": "Portland Trail Blazers",
+   "mercato": "Vincente (testa a testa)",
+   "pick": "2",
+   "gioco": "Vince Portland in trasferta",
+   "segno": "2",
+   "q": 1.45,
+   "p": 0.635,
+   "pros": [
+    "Portland 17-13, Wizards 11-20",
+    "Portland favorita -5,5 sullo spread",
+    "Modello DRatings: Portland 55%"
+   ],
+   "stato": "provvisorio",
+   "scalata": true,
+   "esito": "wait"
+  },
+  {
+   "id": "c26-atl-nba",
+   "giorno": "2026-12-26",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Sab 26/12",
+   "ora": "21:30",
+   "casa": "Atlanta Hawks",
+   "osp": "Charlotte Hornets",
+   "mercato": "Vincente (testa a testa)",
+   "pick": "1",
+   "gioco": "Vince Atlanta in casa",
+   "segno": "1",
+   "q": 1.53,
+   "p": 0.635,
+   "pros": [
+    "Hawks 18-11, Hornets 11-18",
+    "Atlanta favorita -4,5 sullo spread",
+    "Modello DRatings: Hawks 65,5%"
+   ],
+   "stato": "provvisorio",
+   "scalata": true,
+   "esito": "wait"
+  },
   {
    "id": "c26-new-gg",
    "giorno": "2026-12-26",
@@ -559,8 +607,8 @@
     },
     {
      "inizio": "2026-12-22",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-25",
      "steps": [
       {
        "giorno": "2026-12-22",
@@ -619,6 +667,28 @@
        "q": 1.47,
        "p": 0.644,
        "stato": "confermato",
+       "esito": "ko",
+       "risultato": "107-114"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-26",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-26",
+       "data": "26/12",
+       "ora": "19:00",
+       "desc": "Washington Wizards – Portland Trail Blazers · 2",
+       "partita": "Washington Wizards – Portland Trail Blazers",
+       "lega": "NBA",
+       "pick": "2",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.45,
+       "p": 0.635,
+       "stato": "provvisorio",
        "esito": "wait"
       }
      ]
@@ -1469,8 +1539,8 @@
     },
     {
      "inizio": "2026-12-22",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-25",
      "steps": [
       {
        "giorno": "2026-12-22",
@@ -1529,20 +1599,42 @@
        "q": 1.47,
        "p": 0.644,
        "stato": "confermato",
+       "esito": "ko",
+       "risultato": "107-114"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-26",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-26",
+       "data": "26/12",
+       "ora": "16:00",
+       "desc": "Wolverhampton Wanderers – Swansea City · 1",
+       "partita": "Wolverhampton Wanderers – Swansea City",
+       "lega": "Championship",
+       "pick": "1",
+       "mercato": "Esito finale 1X2",
+       "q": 1.5,
+       "p": 0.617,
+       "stato": "provvisorio",
        "esito": "wait"
       }
      ],
      "prossimo": {
       "giorno": "2026-12-26",
       "data": "26/12",
-      "ora": "16:00",
-      "desc": "Wolverhampton Wanderers – Swansea City · 1",
-      "partita": "Wolverhampton Wanderers – Swansea City",
-      "lega": "Championship",
-      "pick": "1",
-      "mercato": "Esito finale 1X2",
-      "q": 1.5,
-      "p": 0.617,
+      "ora": "19:00",
+      "desc": "Washington Wizards – Portland Trail Blazers · 2",
+      "partita": "Washington Wizards – Portland Trail Blazers",
+      "lega": "NBA",
+      "pick": "2",
+      "mercato": "Vincente (testa a testa)",
+      "q": 1.45,
+      "p": 0.635,
       "stato": "provvisorio",
       "esito": "wait"
      }
@@ -1617,8 +1709,8 @@
     },
     {
      "inizio": "2026-12-22",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-25",
      "steps": [
       {
        "giorno": "2026-12-22",
@@ -1677,20 +1769,42 @@
        "q": 1.47,
        "p": 0.644,
        "stato": "confermato",
+       "esito": "ko",
+       "risultato": "107-114"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-26",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-26",
+       "data": "26/12",
+       "ora": "16:00",
+       "desc": "Wolverhampton Wanderers – Swansea City · 1",
+       "partita": "Wolverhampton Wanderers – Swansea City",
+       "lega": "Championship",
+       "pick": "1",
+       "mercato": "Esito finale 1X2",
+       "q": 1.5,
+       "p": 0.617,
+       "stato": "provvisorio",
        "esito": "wait"
       }
      ],
      "prossimo": {
       "giorno": "2026-12-26",
       "data": "26/12",
-      "ora": "16:00",
-      "desc": "Wolverhampton Wanderers – Swansea City · 1",
-      "partita": "Wolverhampton Wanderers – Swansea City",
-      "lega": "Championship",
-      "pick": "1",
-      "mercato": "Esito finale 1X2",
-      "q": 1.5,
-      "p": 0.617,
+      "ora": "19:00",
+      "desc": "Washington Wizards – Portland Trail Blazers · 2",
+      "partita": "Washington Wizards – Portland Trail Blazers",
+      "lega": "NBA",
+      "pick": "2",
+      "mercato": "Vincente (testa a testa)",
+      "q": 1.45,
+      "p": 0.635,
       "stato": "provvisorio",
       "esito": "wait"
      }
@@ -1764,8 +1878,8 @@
     },
     {
      "inizio": "2026-12-22",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-25",
      "steps": [
       {
        "giorno": "2026-12-22",
@@ -1824,20 +1938,42 @@
        "q": 1.47,
        "p": 0.644,
        "stato": "confermato",
+       "esito": "ko",
+       "risultato": "107-114"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-26",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-26",
+       "data": "26/12",
+       "ora": "16:00",
+       "desc": "Wolverhampton Wanderers – Swansea City · 1",
+       "partita": "Wolverhampton Wanderers – Swansea City",
+       "lega": "Championship",
+       "pick": "1",
+       "mercato": "Esito finale 1X2",
+       "q": 1.5,
+       "p": 0.617,
+       "stato": "provvisorio",
        "esito": "wait"
       }
      ],
      "prossimo": {
       "giorno": "2026-12-26",
       "data": "26/12",
-      "ora": "16:00",
-      "desc": "Wolverhampton Wanderers – Swansea City · 1",
-      "partita": "Wolverhampton Wanderers – Swansea City",
-      "lega": "Championship",
-      "pick": "1",
-      "mercato": "Esito finale 1X2",
-      "q": 1.5,
-      "p": 0.617,
+      "ora": "19:00",
+      "desc": "Washington Wizards – Portland Trail Blazers · 2",
+      "partita": "Washington Wizards – Portland Trail Blazers",
+      "lega": "NBA",
+      "pick": "2",
+      "mercato": "Vincente (testa a testa)",
+      "q": 1.45,
+      "p": 0.635,
       "stato": "provvisorio",
       "esito": "wait"
      }
@@ -1966,9 +2102,9 @@
   {
    "giorno": "2026-12-26",
    "data": "26/12",
-   "desc": "Wolverhampton Wanderers – Swansea City · 1",
-   "q": 1.5,
-   "p": 0.617,
+   "desc": "Washington Wizards – Portland Trail Blazers · 2",
+   "q": 1.45,
+   "p": 0.635,
    "esito": "wait"
   }
  ]
