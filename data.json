@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-26T17:00:00+01:00",
+ "aggiornato": "2026-12-26T18:05:00+01:00",
  "giorno": "2026-12-26",
  "titolo": "Consigli di sabato 26 dicembre",
  "consigli": [
@@ -98,7 +98,8 @@
    ],
    "stato": "confermato",
    "scalata": true,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "2-2"
   },
   {
    "id": "c26-new-ov",
@@ -170,7 +171,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "0-0"
   },
   {
    "id": "c26-hul-2",
@@ -291,7 +293,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "0-0"
   },
   {
    "id": "c26-eve-un",
@@ -315,7 +318,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "0-2"
   },
   {
    "id": "c26-whu",
@@ -953,8 +957,8 @@
     },
     {
      "inizio": "2026-12-24",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-26",
      "steps": [
       {
        "giorno": "2026-12-25",
@@ -998,23 +1002,10 @@
        "q": 1.5,
        "p": 0.617,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "2-2"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-26",
-      "data": "26/12",
-      "ora": "21:30",
-      "desc": "Atlanta Hawks – Charlotte Hornets · 1",
-      "partita": "Atlanta Hawks – Charlotte Hornets",
-      "lega": "NBA",
-      "pick": "1",
-      "mercato": "Vincente (testa a testa)",
-      "q": 1.53,
-      "p": 0.635,
-      "stato": "provvisorio",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -1445,8 +1436,8 @@
     },
     {
      "inizio": "2026-12-26",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-26",
      "steps": [
       {
        "giorno": "2026-12-26",
@@ -1480,7 +1471,8 @@
        "q": 3.33,
        "p": 0.249,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "2-2 · – · –"
       }
      ]
     }
@@ -1622,8 +1614,8 @@
     },
     {
      "inizio": "2026-12-26",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-26",
      "steps": [
       {
        "giorno": "2026-12-26",
@@ -1637,23 +1629,10 @@
        "q": 1.5,
        "p": 0.617,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "2-2"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-26",
-      "data": "26/12",
-      "ora": "19:00",
-      "desc": "Washington Wizards – Portland Trail Blazers · 2",
-      "partita": "Washington Wizards – Portland Trail Blazers",
-      "lega": "NBA",
-      "pick": "2",
-      "mercato": "Vincente (testa a testa)",
-      "q": 1.45,
-      "p": 0.635,
-      "stato": "confermato",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -1792,8 +1771,8 @@
     },
     {
      "inizio": "2026-12-26",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-26",
      "steps": [
       {
        "giorno": "2026-12-26",
@@ -1807,23 +1786,10 @@
        "q": 1.5,
        "p": 0.617,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "2-2"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-26",
-      "data": "26/12",
-      "ora": "19:00",
-      "desc": "Washington Wizards – Portland Trail Blazers · 2",
-      "partita": "Washington Wizards – Portland Trail Blazers",
-      "lega": "NBA",
-      "pick": "2",
-      "mercato": "Vincente (testa a testa)",
-      "q": 1.45,
-      "p": 0.635,
-      "stato": "confermato",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -1961,8 +1927,8 @@
     },
     {
      "inizio": "2026-12-26",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-26",
      "steps": [
       {
        "giorno": "2026-12-26",
@@ -1976,23 +1942,10 @@
        "q": 1.5,
        "p": 0.617,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "2-2"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-26",
-      "data": "26/12",
-      "ora": "19:00",
-      "desc": "Washington Wizards – Portland Trail Blazers · 2",
-      "partita": "Washington Wizards – Portland Trail Blazers",
-      "lega": "NBA",
-      "pick": "2",
-      "mercato": "Vincente (testa a testa)",
-      "q": 1.45,
-      "p": 0.635,
-      "stato": "confermato",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   }
