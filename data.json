@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-26T19:15:00+01:00",
+ "aggiornato": "2026-12-26T20:05:00+01:00",
  "giorno": "2026-12-26",
  "titolo": "Consigli di sabato 26 dicembre",
  "consigli": [
@@ -702,7 +702,21 @@
        "stato": "confermato",
        "esito": "wait"
       }
-     ]
+     ],
+     "prossimo": {
+      "giorno": "2026-12-27",
+      "data": "27/12",
+      "ora": "20:00",
+      "desc": "Crystal Palace – Arsenal · 2",
+      "partita": "Crystal Palace – Arsenal",
+      "lega": "Premier League",
+      "pick": "2",
+      "mercato": "Esito finale 1X2",
+      "q": 1.44,
+      "p": 0.652,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
