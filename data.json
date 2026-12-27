@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-27T21:59:00+01:00",
+ "aggiornato": "2026-12-27T23:59:00+01:00",
  "giorno": "2026-12-27",
  "titolo": "Consigli di domenica 27 dicembre",
  "consigli": [
@@ -45,12 +45,12 @@
    "q": 1.45,
    "p": 0.664,
    "pros": [
-    "Quote: Spurs -220, Hawks +180",
-    "Modello Dimers: Spurs 68%",
-    "Hawks senza Jalen Johnson e McCollum"
+    "Quote pre-notizia: Spurs -220, Hawks +180",
+    "Hawks senza Jalen Johnson e McCollum",
+    "Wembanyama fuori (caviglia): non da scalata"
    ],
    "stato": "provvisorio",
-   "scalata": true,
+   "scalata": false,
    "esito": "wait"
   },
   {
