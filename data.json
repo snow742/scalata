@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-27T18:10:00+01:00",
+ "aggiornato": "2026-12-27T20:05:00+01:00",
  "giorno": "2026-12-27",
  "titolo": "Consigli di domenica 27 dicembre",
  "consigli": [
@@ -26,7 +26,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "2-0"
   },
   {
    "id": "c27-sas",
@@ -147,7 +148,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "2-0"
   },
   {
    "id": "c27-mod-gg",
@@ -196,7 +198,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "2-0"
   },
   {
    "id": "c27-cre-gg",
@@ -414,7 +417,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "2-0"
   },
   {
    "id": "c27-pis",
@@ -437,7 +441,8 @@
    ],
    "stato": "provvisorio",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "2-0"
   }
  ],
  "tris": [
@@ -1071,8 +1076,8 @@
     },
     {
      "inizio": "2026-12-27",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-27",
      "steps": [
       {
        "giorno": "2026-12-27",
@@ -1101,23 +1106,10 @@
        "q": 1.6,
        "p": 0.59,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "2-0"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-27",
-      "data": "27/12",
-      "ora": "20:00",
-      "desc": "Crystal Palace – Arsenal · Under 3,5",
-      "partita": "Crystal Palace – Arsenal",
-      "lega": "Premier League",
-      "pick": "Under 3,5",
-      "mercato": "Over/Under 3,5",
-      "q": 1.53,
-      "p": 0.616,
-      "stato": "provvisorio",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -1590,8 +1582,8 @@
     },
     {
      "inizio": "2026-12-27",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-27",
      "steps": [
       {
        "giorno": "2026-12-27",
@@ -1625,7 +1617,8 @@
        "q": 3.66,
        "p": 0.225,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "1-3 · 2-0"
       }
      ]
     }
