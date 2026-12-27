@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-27T20:05:00+01:00",
+ "aggiornato": "2026-12-27T21:59:00+01:00",
  "giorno": "2026-12-27",
  "titolo": "Consigli di domenica 27 dicembre",
  "consigli": [
@@ -75,7 +75,8 @@
    ],
    "stato": "confermato",
    "scalata": true,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "1-1"
   },
   {
    "id": "c27-ars-u35",
@@ -99,7 +100,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "1-1"
   },
   {
    "id": "c27-cov-gg",
@@ -732,8 +734,8 @@
     },
     {
      "inizio": "2026-12-27",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-27",
      "steps": [
       {
        "giorno": "2026-12-27",
@@ -747,23 +749,10 @@
        "q": 1.44,
        "p": 0.638,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "1-1"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-27",
-      "data": "28/12",
-      "ora": "01:00",
-      "desc": "San Antonio Spurs – Atlanta Hawks · 1",
-      "partita": "San Antonio Spurs – Atlanta Hawks",
-      "lega": "NBA",
-      "pick": "1",
-      "mercato": "Vincente (testa a testa)",
-      "q": 1.45,
-      "p": 0.664,
-      "stato": "provvisorio",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -1782,8 +1771,8 @@
     },
     {
      "inizio": "2026-12-27",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-27",
      "steps": [
       {
        "giorno": "2026-12-27",
@@ -1812,23 +1801,10 @@
        "q": 1.44,
        "p": 0.638,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "1-1"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-27",
-      "data": "28/12",
-      "ora": "01:00",
-      "desc": "San Antonio Spurs – Atlanta Hawks · 1",
-      "partita": "San Antonio Spurs – Atlanta Hawks",
-      "lega": "NBA",
-      "pick": "1",
-      "mercato": "Vincente (testa a testa)",
-      "q": 1.45,
-      "p": 0.664,
-      "stato": "provvisorio",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -1989,8 +1965,8 @@
     },
     {
      "inizio": "2026-12-27",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-27",
      "steps": [
       {
        "giorno": "2026-12-27",
@@ -2019,23 +1995,10 @@
        "q": 1.44,
        "p": 0.638,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "1-1"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-27",
-      "data": "28/12",
-      "ora": "01:00",
-      "desc": "San Antonio Spurs – Atlanta Hawks · 1",
-      "partita": "San Antonio Spurs – Atlanta Hawks",
-      "lega": "NBA",
-      "pick": "1",
-      "mercato": "Vincente (testa a testa)",
-      "q": 1.45,
-      "p": 0.664,
-      "stato": "provvisorio",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   },
@@ -2195,8 +2158,8 @@
     },
     {
      "inizio": "2026-12-27",
-     "fine": null,
-     "fine_data": null,
+     "fine": "sbagliata",
+     "fine_data": "2026-12-27",
      "steps": [
       {
        "giorno": "2026-12-27",
@@ -2225,23 +2188,10 @@
        "q": 1.44,
        "p": 0.638,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ko",
+       "risultato": "1-1"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-27",
-      "data": "28/12",
-      "ora": "01:00",
-      "desc": "San Antonio Spurs – Atlanta Hawks · 1",
-      "partita": "San Antonio Spurs – Atlanta Hawks",
-      "lega": "NBA",
-      "pick": "1",
-      "mercato": "Vincente (testa a testa)",
-      "q": 1.45,
-      "p": 0.664,
-      "stato": "provvisorio",
-      "esito": "wait"
-     }
+     ]
     }
    ]
   }
@@ -2379,7 +2329,8 @@
    "desc": "Crystal Palace – Arsenal · 2",
    "q": 1.44,
    "p": 0.638,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "1-1"
   }
  ]
 }
