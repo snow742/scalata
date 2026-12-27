@@ -1,434 +1,416 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-26T23:05:00+01:00",
- "giorno": "2026-12-26",
- "titolo": "Consigli di sabato 26 dicembre",
+ "aggiornato": "2026-12-27T01:12:00+01:00",
+ "giorno": "2026-12-27",
+ "titolo": "Consigli di domenica 27 dicembre",
  "consigli": [
   {
-   "id": "c26-por-nba",
-   "giorno": "2026-12-26",
-   "lega": "NBA",
-   "fase": "Regular season",
-   "data": "Sab 26/12",
-   "ora": "19:00",
-   "casa": "Washington Wizards",
-   "osp": "Portland Trail Blazers",
-   "mercato": "Vincente (testa a testa)",
-   "pick": "2",
-   "gioco": "Vince Portland in trasferta",
-   "segno": "2",
-   "q": 1.45,
-   "p": 0.635,
+   "id": "c27-mun-u35",
+   "giorno": "2026-12-27",
+   "lega": "Premier League",
+   "fase": "Giornata 17",
+   "data": "Dom 27/12",
+   "ora": "17:30",
+   "casa": "Manchester United",
+   "osp": "Nottingham Forest",
+   "mercato": "Over/Under 3,5",
+   "pick": "Under 3,5",
+   "gioco": "Meno di 4 gol in totale",
+   "segno": "Under 3,5",
+   "q": 1.4,
+   "p": 0.667,
    "pros": [
-    "Portland 17-13, Wizards 11-20",
-    "Portland favorita -5,5 sullo spread",
-    "Modello DRatings: Portland 55%"
+    "Quote: Under 3,5 a 2/5, Over a 9/5",
+    "United senza Sesko, Forest senza Wood",
+    "Forest: 3 pareggi nelle ultime 5"
    ],
-   "stato": "confermato",
-   "scalata": true,
-   "esito": "ko",
-   "risultato": "123-113"
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
   },
   {
-   "id": "c26-atl-nba",
-   "giorno": "2026-12-26",
-   "lega": "NBA",
-   "fase": "Regular season",
-   "data": "Sab 26/12",
-   "ora": "21:30",
-   "casa": "Atlanta Hawks",
-   "osp": "Charlotte Hornets",
-   "mercato": "Vincente (testa a testa)",
-   "pick": "1",
-   "gioco": "Vince Atlanta in casa",
-   "segno": "1",
-   "q": 1.53,
-   "p": 0.635,
+   "id": "c27-ars",
+   "giorno": "2026-12-27",
+   "lega": "Premier League",
+   "fase": "Giornata 17",
+   "data": "Dom 27/12",
+   "ora": "20:00",
+   "casa": "Crystal Palace",
+   "osp": "Arsenal",
+   "mercato": "Esito finale 1X2",
+   "pick": "2",
+   "gioco": "Vince l'Arsenal in trasferta",
+   "segno": "2",
+   "q": 1.44,
+   "p": 0.638,
    "pros": [
-    "Hawks 18-11, Hornets 11-18",
-    "Atlanta favorita -4,5 sullo spread",
-    "Modello DRatings: Hawks 65,5%"
+    "Quote: Arsenal 4/9, Palace 6/1",
+    "Modello Foresportia: Arsenal 58%",
+    "Palace senza Mateta e Chilwell"
    ],
-   "stato": "confermato",
+   "stato": "provvisorio",
    "scalata": true,
    "esito": "wait"
   },
   {
-   "id": "c26-new-gg",
-   "giorno": "2026-12-26",
+   "id": "c27-ars-u35",
+   "giorno": "2026-12-27",
    "lega": "Premier League",
-   "fase": "Boxing Day",
-   "data": "Sab 26/12",
-   "ora": "21:00",
-   "casa": "Newcastle United",
-   "osp": "Manchester City",
+   "fase": "Giornata 17",
+   "data": "Dom 27/12",
+   "ora": "20:00",
+   "casa": "Crystal Palace",
+   "osp": "Arsenal",
+   "mercato": "Over/Under 3,5",
+   "pick": "Under 3,5",
+   "gioco": "Meno di 4 gol in totale",
+   "segno": "Under 3,5",
+   "q": 1.53,
+   "p": 0.616,
+   "pros": [
+    "Quote: Under 3,5 a 8/15",
+    "Palace imbattuto da 5 gare",
+    "Arsenal senza Saka"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "c27-cov-gg",
+   "giorno": "2026-12-27",
+   "lega": "Premier League",
+   "fase": "Giornata 17",
+   "data": "Dom 27/12",
+   "ora": "15:00",
+   "casa": "Coventry City",
+   "osp": "Chelsea",
    "mercato": "GG/NG",
    "pick": "GG",
    "gioco": "Segnano entrambe",
    "segno": "GG",
-   "q": 1.5,
-   "p": 0.619,
+   "q": 1.59,
+   "p": 0.598,
    "pros": [
-    "City a segno in 35 sfide di fila col Newcastle",
-    "Barnes 8 gol, Haaland 15",
-    "Modello KickOff: GG 60%; Wissa squalificato"
+    "Coventry 34 gol subiti, Chelsea 31",
+    "Modello Foresportia: GG 60%",
+    "Quote GG -170, NG +136"
    ],
-   "stato": "confermato",
+   "stato": "provvisorio",
    "scalata": false,
-   "esito": "ok",
-   "risultato": "1-2"
+   "esito": "wait"
   },
   {
-   "id": "c26-wol",
-   "giorno": "2026-12-26",
-   "lega": "Championship",
-   "fase": "Boxing Day",
-   "data": "Sab 26/12",
-   "ora": "16:00",
-   "casa": "Wolverhampton Wanderers",
-   "osp": "Swansea City",
-   "mercato": "Esito finale 1X2",
-   "pick": "1",
-   "gioco": "Vince il Wolves in casa",
-   "segno": "1",
-   "q": 1.5,
-   "p": 0.617,
-   "pros": [
-    "Wolves 2º in classifica, segna in 20 gare su 22",
-    "Swansea senza Idah e altri 6 infortunati",
-    "Modello KickOff: Wolves 60%"
-   ],
-   "stato": "confermato",
-   "scalata": true,
-   "esito": "ko",
-   "risultato": "2-2"
-  },
-  {
-   "id": "c26-new-ov",
-   "giorno": "2026-12-26",
+   "id": "c27-mun-gg",
+   "giorno": "2026-12-27",
    "lega": "Premier League",
-   "fase": "Boxing Day",
-   "data": "Sab 26/12",
-   "ora": "21:00",
-   "casa": "Newcastle United",
-   "osp": "Manchester City",
-   "mercato": "Over/Under 2,5",
-   "pick": "Over 2,5",
-   "gioco": "Almeno 3 gol",
-   "segno": "Over 2,5",
-   "q": 1.53,
-   "p": 0.61,
+   "fase": "Giornata 17",
+   "data": "Dom 27/12",
+   "ora": "17:30",
+   "casa": "Manchester United",
+   "osp": "Nottingham Forest",
+   "mercato": "GG/NG",
+   "pick": "GG",
+   "gioco": "Segnano entrambe",
+   "segno": "GG",
+   "q": 1.6,
+   "p": 0.59,
    "pros": [
-    "City in trasferta: 1,9 segnati e 1,3 subiti",
-    "Gol attesi KickOff: 1,3 + 1,7",
-    "Modello KickOff: Over 2,5 58%"
+    "Modello Foresportia: GG 62%",
+    "Quote GG 3/5, NG 6/5",
+    "Over 2,5 al 61% per il modello"
    ],
-   "stato": "confermato",
+   "stato": "provvisorio",
    "scalata": false,
-   "esito": "ok",
-   "risultato": "1-2"
+   "esito": "wait"
   },
   {
-   "id": "c26-hul-ov",
-   "giorno": "2026-12-26",
-   "lega": "Premier League",
-   "fase": "Boxing Day",
-   "data": "Sab 26/12",
-   "ora": "18:30",
-   "casa": "Hull City",
-   "osp": "Liverpool",
-   "mercato": "Over/Under 2,5",
-   "pick": "Over 2,5",
-   "gioco": "Almeno 3 gol",
-   "segno": "Over 2,5",
-   "q": 1.5,
-   "p": 0.605,
-   "pros": [
-    "Liverpool: 70 gol subiti nel 2026",
-    "Liverpool a segno da 6 gare di fila",
-    "Modello KickOff: Over 2,5 51%"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ko",
-   "risultato": "1-1"
-  },
-  {
-   "id": "c26-ips-ov",
-   "giorno": "2026-12-26",
-   "lega": "Premier League",
-   "fase": "Boxing Day",
-   "data": "Sab 26/12",
-   "ora": "16:00",
-   "casa": "Ipswich Town",
-   "osp": "Brentford",
-   "mercato": "Over/Under 2,5",
-   "pick": "Over 2,5",
-   "gioco": "Almeno 3 gol",
-   "segno": "Over 2,5",
-   "q": 1.57,
-   "p": 0.594,
-   "pros": [
-    "Ipswich subisce 2,2 gol a partita",
-    "Brentford 1,8 gol segnati a partita",
-    "Modello KickOff: Over 2,5 57%"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ko",
-   "risultato": "0-0"
-  },
-  {
-   "id": "c26-hul-2",
-   "giorno": "2026-12-26",
-   "lega": "Premier League",
-   "fase": "Boxing Day",
-   "data": "Sab 26/12",
-   "ora": "18:30",
-   "casa": "Hull City",
-   "osp": "Liverpool",
-   "mercato": "Esito finale 1X2",
-   "pick": "2",
-   "gioco": "Vince il Liverpool in trasferta",
-   "segno": "2",
-   "q": 1.48,
-   "p": 0.589,
-   "pros": [
-    "Liverpool ha vinto gli ultimi 8 Boxing Day",
-    "Hull imbattuto in casa (3V 5N)",
-    "Liverpool senza Araújo, Ekitiké, Gravenberch"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ko",
-   "risultato": "1-1"
-  },
-  {
-   "id": "c26-tot-gg",
-   "giorno": "2026-12-26",
-   "lega": "Premier League",
-   "fase": "Boxing Day",
-   "data": "Sab 26/12",
-   "ora": "16:00",
-   "casa": "Tottenham Hotspur",
-   "osp": "AFC Bournemouth",
+   "id": "c27-mod-gg",
+   "giorno": "2026-12-27",
+   "lega": "Serie B",
+   "fase": "Giornata 19",
+   "data": "Dom 27/12",
+   "ora": "12:30",
+   "casa": "Modena",
+   "osp": "Palermo",
    "mercato": "GG/NG",
    "pick": "GG",
    "gioco": "Segnano entrambe",
    "segno": "GG",
    "q": 1.62,
-   "p": 0.583,
+   "p": 0.581,
    "pros": [
-    "Bournemouth in trasferta: 1,7 segnati, 2,1 subiti",
-    "Spurs a segno in 17 delle ultime 20",
-    "Modello KickOff: GG 60%"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ko",
-   "risultato": "1-0"
-  },
-  {
-   "id": "c26-avl-x2",
-   "giorno": "2026-12-26",
-   "lega": "Premier League",
-   "fase": "Boxing Day",
-   "data": "Sab 26/12",
-   "ora": "13:30",
-   "casa": "Aston Villa",
-   "osp": "Leeds United",
-   "mercato": "Doppia chance",
-   "pick": "X2",
-   "gioco": "Leeds non perde",
-   "segno": "X2",
-   "q": 1.67,
-   "p": 0.57,
-   "pros": [
-    "Leeds 8 clean sheet nelle ultime 20",
-    "Pareggio 1-1 il risultato più probabile",
-    "Modello KickOff: X2 60%"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "1-1"
-  },
-  {
-   "id": "c26-qpr",
-   "giorno": "2026-12-26",
-   "lega": "Championship",
-   "fase": "Boxing Day",
-   "data": "Sab 26/12",
-   "ora": "16:00",
-   "casa": "Queens Park Rangers",
-   "osp": "Bristol City",
-   "mercato": "Esito finale 1X2",
-   "pick": "1",
-   "gioco": "Vince il QPR in casa",
-   "segno": "1",
-   "q": 1.67,
-   "p": 0.568,
-   "pros": [
-    "QPR favorito netto (4/6)",
-    "Pronostico Forebet: 2-0",
-    "Modello WaveBets: QPR 57%"
+    "Palermo 43 gol fatti, miglior attacco",
+    "Quote GG 1,62, NG 2,25",
+    "Modena 7 vittorie su 9 in casa"
    ],
    "stato": "provvisorio",
    "scalata": false,
-   "esito": "ko",
-   "risultato": "1-1"
+   "esito": "wait"
   },
   {
-   "id": "c26-ips-2",
-   "giorno": "2026-12-26",
-   "lega": "Premier League",
-   "fase": "Boxing Day",
-   "data": "Sab 26/12",
-   "ora": "16:00",
-   "casa": "Ipswich Town",
-   "osp": "Brentford",
-   "mercato": "Esito finale 1X2",
-   "pick": "2",
-   "gioco": "Vince il Brentford in trasferta",
-   "segno": "2",
-   "q": 1.65,
-   "p": 0.564,
+   "id": "c27-ces-gg",
+   "giorno": "2026-12-27",
+   "lega": "Serie B",
+   "fase": "Giornata 19",
+   "data": "Dom 27/12",
+   "ora": "17:15",
+   "casa": "Cesena",
+   "osp": "Pisa",
+   "mercato": "GG/NG",
+   "pick": "GG",
+   "gioco": "Segnano entrambe",
+   "segno": "GG",
+   "q": 1.6,
+   "p": 0.58,
    "pros": [
-    "Ipswich ha perso le ultime 4",
-    "Brentford ha vinto gli ultimi 3 precedenti",
-    "Modello KickOff: Brentford 54%"
+    "Modello Foresportia: GG 56%",
+    "Quote GG 1,60, NG 2,25",
+    "Difese in crisi: 1 vittoria in 6 a testa"
    ],
-   "stato": "confermato",
+   "stato": "provvisorio",
    "scalata": false,
-   "esito": "ko",
-   "risultato": "0-0"
+   "esito": "wait"
   },
   {
-   "id": "c26-eve-un",
-   "giorno": "2026-12-26",
-   "lega": "Premier League",
-   "fase": "Boxing Day",
-   "data": "Sab 26/12",
-   "ora": "16:00",
-   "casa": "Everton",
-   "osp": "Sunderland",
-   "mercato": "Over/Under 2,5",
-   "pick": "Under 2,5",
-   "gioco": "Al massimo 2 gol",
-   "segno": "Under 2,5",
-   "q": 1.67,
-   "p": 0.552,
+   "id": "c27-cre-gg",
+   "giorno": "2026-12-27",
+   "lega": "Serie B",
+   "fase": "Giornata 19",
+   "data": "Dom 27/12",
+   "ora": "15:00",
+   "casa": "Cremonese",
+   "osp": "Ascoli",
+   "mercato": "GG/NG",
+   "pick": "GG",
+   "gioco": "Segnano entrambe",
+   "segno": "GG",
+   "q": 1.61,
+   "p": 0.579,
    "pros": [
-    "Sunderland segna solo 0,9 gol a partita",
-    "Everton segna 1,1 gol a partita",
-    "Modello KickOff: Under 2,5 50%"
+    "Quote GG -163, NG +130",
+    "Modello Foresportia: GG 55%",
+    "Nessuna assenza segnalata"
    ],
-   "stato": "confermato",
+   "stato": "provvisorio",
    "scalata": false,
-   "esito": "ok",
-   "risultato": "0-2"
+   "esito": "wait"
   },
   {
-   "id": "c26-whu",
-   "giorno": "2026-12-26",
-   "lega": "Championship",
-   "fase": "Boxing Day",
-   "data": "Sab 26/12",
-   "ora": "16:00",
-   "casa": "West Ham United",
-   "osp": "Norwich City",
+   "id": "c27-man",
+   "giorno": "2026-12-27",
+   "lega": "Serie B",
+   "fase": "Giornata 19",
+   "data": "Dom 27/12",
+   "ora": "15:00",
+   "casa": "Mantova",
+   "osp": "Padova",
    "mercato": "Esito finale 1X2",
    "pick": "1",
-   "gioco": "Vince il West Ham in casa",
+   "gioco": "Vince il Mantova in casa",
+   "segno": "1",
+   "q": 1.56,
+   "p": 0.575,
+   "pros": [
+    "Mantova imbattuto nelle ultime 5",
+    "Mantova 30 gol fatti, Padova 19",
+    "Modello Foresportia: 1X al 74%"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "c27-cat-gg",
+   "giorno": "2026-12-27",
+   "lega": "Serie B",
+   "fase": "Giornata 19",
+   "data": "Dom 27/12",
+   "ora": "15:00",
+   "casa": "Catanzaro",
+   "osp": "Empoli",
+   "mercato": "GG/NG",
+   "pick": "GG",
+   "gioco": "Segnano entrambe",
+   "segno": "GG",
+   "q": 1.67,
+   "p": 0.574,
+   "pros": [
+    "Modello Foresportia: GG 59%",
+    "Empoli 34 gol subiti in 18 gare",
+    "Over 1,5 Empoli 5 su 5"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "c27-det",
+   "giorno": "2026-12-27",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Lun 28/12",
+   "ora": "01:00",
+   "casa": "Detroit Pistons",
+   "osp": "Portland Trail Blazers",
+   "mercato": "Vincente (testa a testa)",
+   "pick": "1",
+   "gioco": "Vincono i Pistons in casa",
    "segno": "1",
    "q": 1.71,
-   "p": 0.55,
+   "p": 0.563,
    "pros": [
-    "West Ham favorito (5/7)",
-    "Modello WaveBets: West Ham 55%"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ko",
-   "risultato": "1-1"
-  },
-  {
-   "id": "c26-cha-2",
-   "giorno": "2026-12-26",
-   "lega": "Championship",
-   "fase": "Boxing Day",
-   "data": "Sab 26/12",
-   "ora": "16:00",
-   "casa": "Charlton Athletic",
-   "osp": "Southampton",
-   "mercato": "Esito finale 1X2",
-   "pick": "2",
-   "gioco": "Vince il Southampton in trasferta",
-   "segno": "2",
-   "q": 1.86,
-   "p": 0.504,
-   "pros": [
-    "Southampton favorito in trasferta",
-    "Modello WaveBets: Southampton 50%"
+    "Pistons favoriti -3 sullo spread",
+    "Totale fissato a 216,5"
    ],
    "stato": "provvisorio",
    "scalata": false,
-   "esito": "ko",
-   "risultato": "2-1"
+   "esito": "wait"
   },
   {
-   "id": "c26-por",
-   "giorno": "2026-12-26",
-   "lega": "Championship",
-   "fase": "Boxing Day",
-   "data": "Sab 26/12",
-   "ora": "16:00",
-   "casa": "Portsmouth",
-   "osp": "Watford",
+   "id": "c27-che",
+   "giorno": "2026-12-27",
+   "lega": "Premier League",
+   "fase": "Giornata 17",
+   "data": "Dom 27/12",
+   "ora": "15:00",
+   "casa": "Coventry City",
+   "osp": "Chelsea",
+   "mercato": "Esito finale 1X2",
+   "pick": "2",
+   "gioco": "Vince il Chelsea in trasferta",
+   "segno": "2",
+   "q": 1.67,
+   "p": 0.561,
+   "pros": [
+    "Modello Foresportia: Chelsea 52%",
+    "Coventry 10 sconfitte in 16",
+    "Chelsea senza Reece James"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "c27-cre-ov",
+   "giorno": "2026-12-27",
+   "lega": "Serie B",
+   "fase": "Giornata 19",
+   "data": "Dom 27/12",
+   "ora": "15:00",
+   "casa": "Cremonese",
+   "osp": "Ascoli",
+   "mercato": "Over/Under 2,5",
+   "pick": "Over 2,5",
+   "gioco": "Almeno 3 gol in totale",
+   "segno": "Over 2,5",
+   "q": 1.7,
+   "p": 0.548,
+   "pros": [
+    "Quote Over 2,5 -143",
+    "Modello Foresportia: Over 53%"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "c27-man-gg",
+   "giorno": "2026-12-27",
+   "lega": "Serie B",
+   "fase": "Giornata 19",
+   "data": "Dom 27/12",
+   "ora": "15:00",
+   "casa": "Mantova",
+   "osp": "Padova",
+   "mercato": "GG/NG",
+   "pick": "GG",
+   "gioco": "Segnano entrambe",
+   "segno": "GG",
+   "q": 1.76,
+   "p": 0.54,
+   "pros": [
+    "Over 1,5 in tutte le ultime 5 di entrambe",
+    "Modello Foresportia: GG 55%"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "c27-cre",
+   "giorno": "2026-12-27",
+   "lega": "Serie B",
+   "fase": "Giornata 19",
+   "data": "Dom 27/12",
+   "ora": "15:00",
+   "casa": "Cremonese",
+   "osp": "Ascoli",
    "mercato": "Esito finale 1X2",
    "pick": "1",
-   "gioco": "Vince il Portsmouth in casa",
+   "gioco": "Vince la Cremonese in casa",
    "segno": "1",
-   "q": 1.92,
-   "p": 0.491,
+   "q": 2.05,
+   "p": 0.458,
    "pros": [
-    "Pronostico Forebet: 2-1",
-    "Modello WaveBets: Portsmouth 49%"
+    "Modello Foresportia: Cremonese 41%",
+    "Cremonese favorita a +105"
    ],
    "stato": "provvisorio",
    "scalata": false,
-   "esito": "ko",
-   "risultato": "4-4"
+   "esito": "wait"
   },
   {
-   "id": "c26-lin-2",
-   "giorno": "2026-12-26",
-   "lega": "Championship",
-   "fase": "Boxing Day",
-   "data": "Sab 26/12",
-   "ora": "16:00",
-   "casa": "Lincoln City",
-   "osp": "West Bromwich Albion",
+   "id": "c27-mun",
+   "giorno": "2026-12-27",
+   "lega": "Premier League",
+   "fase": "Giornata 17",
+   "data": "Dom 27/12",
+   "ora": "17:30",
+   "casa": "Manchester United",
+   "osp": "Nottingham Forest",
    "mercato": "Esito finale 1X2",
-   "pick": "2",
-   "gioco": "Vince il West Brom in trasferta",
-   "segno": "2",
-   "q": 1.96,
-   "p": 0.481,
+   "pick": "1",
+   "gioco": "Vince lo United in casa",
+   "segno": "1",
+   "q": 2.1,
+   "p": 0.444,
    "pros": [
-    "Pronostico Forebet: 0-1",
-    "Modello WaveBets: West Brom 48%"
+    "Modello Foresportia: United 39%",
+    "United senza Sesko e Ugarte"
    ],
    "stato": "provvisorio",
    "scalata": false,
-   "esito": "ko",
-   "risultato": "0-0"
+   "esito": "wait"
+  },
+  {
+   "id": "c27-pis",
+   "giorno": "2026-12-27",
+   "lega": "Serie B",
+   "fase": "Giornata 19",
+   "data": "Dom 27/12",
+   "ora": "17:15",
+   "casa": "Cesena",
+   "osp": "Pisa",
+   "mercato": "Esito finale 1X2",
+   "pick": "2",
+   "gioco": "Vince il Pisa in trasferta",
+   "segno": "2",
+   "q": 2.2,
+   "p": 0.415,
+   "pros": [
+    "Pisa favorito a 2,20",
+    "Modello Foresportia: Pisa 36%"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
   }
  ],
  "tris": [
-  "c26-wol",
-  "c26-por-nba",
-  "c26-atl-nba"
+  "c27-cov-gg",
+  "c27-mun-gg",
+  "c27-ars"
  ],
  "scalate": [
   {
@@ -707,6 +689,27 @@
        "stato": "confermato",
        "esito": "ko",
        "risultato": "123-113"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-27",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-27",
+       "data": "27/12",
+       "ora": "20:00",
+       "desc": "Crystal Palace – Arsenal · 2",
+       "partita": "Crystal Palace – Arsenal",
+       "lega": "Premier League",
+       "pick": "2",
+       "mercato": "Esito finale 1X2",
+       "q": 1.44,
+       "p": 0.638,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -1018,6 +1021,41 @@
        "risultato": "2-2"
       }
      ]
+    },
+    {
+     "inizio": "2026-12-27",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-27",
+       "data": "27/12",
+       "ora": "15:00",
+       "desc": "Coventry City – Chelsea · GG",
+       "partita": "Coventry City – Chelsea",
+       "lega": "Premier League",
+       "pick": "GG",
+       "mercato": "GG/NG",
+       "q": 1.59,
+       "p": 0.598,
+       "stato": "provvisorio",
+       "esito": "wait"
+      }
+     ],
+     "prossimo": {
+      "giorno": "2026-12-27",
+      "data": "27/12",
+      "ora": "17:30",
+      "desc": "Manchester United – Nottingham Forest · GG",
+      "partita": "Manchester United – Nottingham Forest",
+      "lega": "Premier League",
+      "pick": "GG",
+      "mercato": "GG/NG",
+      "q": 1.6,
+      "p": 0.59,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
@@ -1484,7 +1522,48 @@
        "p": 0.249,
        "stato": "confermato",
        "esito": "ko",
-       "risultato": "2-2 · 123-113 · –"
+       "risultato": "2-2 · 123-113 · 107-111"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-27",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-27",
+       "data": "27/12",
+       "ora": "15:00",
+       "desc": "Coventry–Chelsea (GG) + Man United–Forest (GG) + Palace–Arsenal (2)",
+       "partita": "Coventry City + Manchester United + Arsenal",
+       "lega": "Mix",
+       "pick": "Tris",
+       "mercato": "Tris",
+       "legs": [
+        {
+         "lega": "Premier League",
+         "partita": "Coventry City – Chelsea",
+         "pick": "GG",
+         "mercato": "GG/NG"
+        },
+        {
+         "lega": "Premier League",
+         "partita": "Manchester United – Nottingham Forest",
+         "pick": "GG",
+         "mercato": "GG/NG"
+        },
+        {
+         "lega": "Premier League",
+         "partita": "Crystal Palace – Arsenal",
+         "pick": "2",
+         "mercato": "Esito finale 1X2"
+        }
+       ],
+       "q": 3.66,
+       "p": 0.225,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -1645,6 +1724,41 @@
        "risultato": "2-2"
       }
      ]
+    },
+    {
+     "inizio": "2026-12-27",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-27",
+       "data": "27/12",
+       "ora": "15:00",
+       "desc": "Coventry City – Chelsea · GG",
+       "partita": "Coventry City – Chelsea",
+       "lega": "Premier League",
+       "pick": "GG",
+       "mercato": "GG/NG",
+       "q": 1.59,
+       "p": 0.598,
+       "stato": "provvisorio",
+       "esito": "wait"
+      }
+     ],
+     "prossimo": {
+      "giorno": "2026-12-27",
+      "data": "27/12",
+      "ora": "20:00",
+      "desc": "Crystal Palace – Arsenal · 2",
+      "partita": "Crystal Palace – Arsenal",
+      "lega": "Premier League",
+      "pick": "2",
+      "mercato": "Esito finale 1X2",
+      "q": 1.44,
+      "p": 0.638,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
@@ -1802,6 +1916,41 @@
        "risultato": "2-2"
       }
      ]
+    },
+    {
+     "inizio": "2026-12-27",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-27",
+       "data": "27/12",
+       "ora": "15:00",
+       "desc": "Coventry City – Chelsea · GG",
+       "partita": "Coventry City – Chelsea",
+       "lega": "Premier League",
+       "pick": "GG",
+       "mercato": "GG/NG",
+       "q": 1.59,
+       "p": 0.598,
+       "stato": "provvisorio",
+       "esito": "wait"
+      }
+     ],
+     "prossimo": {
+      "giorno": "2026-12-27",
+      "data": "27/12",
+      "ora": "20:00",
+      "desc": "Crystal Palace – Arsenal · 2",
+      "partita": "Crystal Palace – Arsenal",
+      "lega": "Premier League",
+      "pick": "2",
+      "mercato": "Esito finale 1X2",
+      "q": 1.44,
+      "p": 0.638,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
@@ -1958,6 +2107,41 @@
        "risultato": "2-2"
       }
      ]
+    },
+    {
+     "inizio": "2026-12-27",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-27",
+       "data": "27/12",
+       "ora": "15:00",
+       "desc": "Coventry City – Chelsea · GG",
+       "partita": "Coventry City – Chelsea",
+       "lega": "Premier League",
+       "pick": "GG",
+       "mercato": "GG/NG",
+       "q": 1.59,
+       "p": 0.598,
+       "stato": "provvisorio",
+       "esito": "wait"
+      }
+     ],
+     "prossimo": {
+      "giorno": "2026-12-27",
+      "data": "27/12",
+      "ora": "20:00",
+      "desc": "Crystal Palace – Arsenal · 2",
+      "partita": "Crystal Palace – Arsenal",
+      "lega": "Premier League",
+      "pick": "2",
+      "mercato": "Esito finale 1X2",
+      "q": 1.44,
+      "p": 0.638,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   }
@@ -2088,6 +2272,14 @@
    "p": 0.635,
    "esito": "ko",
    "risultato": "123-113"
+  },
+  {
+   "giorno": "2026-12-27",
+   "data": "27/12",
+   "desc": "Crystal Palace – Arsenal · 2",
+   "q": 1.44,
+   "p": 0.638,
+   "esito": "wait"
   }
  ]
 }
