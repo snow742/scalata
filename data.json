@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-27T09:59:00+01:00",
+ "aggiornato": "2026-12-27T13:05:00+01:00",
  "giorno": "2026-12-27",
  "titolo": "Consigli di domenica 27 dicembre",
  "consigli": [
@@ -96,7 +96,7 @@
     "Modello Foresportia: GG 60%",
     "Quote GG -170, NG +136"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -192,7 +192,7 @@
     "Modello Foresportia: GG 55%",
     "Nessuna assenza segnalata"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -287,7 +287,7 @@
     "Coventry 10 sconfitte in 16",
     "Chelsea senza Reece James"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -310,7 +310,7 @@
     "Quote Over 2,5 -143",
     "Modello Foresportia: Over 53%"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -356,7 +356,7 @@
     "Modello Foresportia: Cremonese 41%",
     "Cremonese favorita a +105"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -1038,7 +1038,7 @@
        "mercato": "GG/NG",
        "q": 1.59,
        "p": 0.598,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -1562,7 +1562,7 @@
        ],
        "q": 3.66,
        "p": 0.225,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
@@ -1741,7 +1741,7 @@
        "mercato": "GG/NG",
        "q": 1.59,
        "p": 0.598,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -1933,7 +1933,7 @@
        "mercato": "GG/NG",
        "q": 1.59,
        "p": 0.598,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
@@ -2124,7 +2124,7 @@
        "mercato": "GG/NG",
        "q": 1.59,
        "p": 0.598,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ],
