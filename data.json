@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-27T17:10:00+01:00",
+ "aggiornato": "2026-12-27T18:10:00+01:00",
  "giorno": "2026-12-27",
  "titolo": "Consigli di domenica 27 dicembre",
  "consigli": [
@@ -29,6 +29,30 @@
    "esito": "wait"
   },
   {
+   "id": "c27-sas",
+   "giorno": "2026-12-27",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Lun 28/12",
+   "ora": "01:00",
+   "casa": "San Antonio Spurs",
+   "osp": "Atlanta Hawks",
+   "mercato": "Vincente (testa a testa)",
+   "pick": "1",
+   "gioco": "Vincono gli Spurs in casa",
+   "segno": "1",
+   "q": 1.45,
+   "p": 0.664,
+   "pros": [
+    "Quote: Spurs -220, Hawks +180",
+    "Modello Dimers: Spurs 68%",
+    "Hawks senza Jalen Johnson e McCollum"
+   ],
+   "stato": "provvisorio",
+   "scalata": true,
+   "esito": "wait"
+  },
+  {
    "id": "c27-ars",
    "giorno": "2026-12-27",
    "lega": "Premier League",
@@ -48,7 +72,7 @@
     "Modello Foresportia: Arsenal 58%",
     "Palace senza Mateta e Chilwell"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true,
    "esito": "wait"
   },
@@ -72,7 +96,7 @@
     "Palace imbattuto da 5 gare",
     "Arsenal senza Saka"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -221,7 +245,8 @@
    ],
    "stato": "provvisorio",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "1-0"
   },
   {
    "id": "c27-cat-gg",
@@ -245,7 +270,8 @@
    ],
    "stato": "provvisorio",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "0-0"
   },
   {
    "id": "c27-det",
@@ -340,7 +366,8 @@
    ],
    "stato": "provvisorio",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "1-0"
   },
   {
    "id": "c27-cre",
@@ -714,10 +741,24 @@
        "mercato": "Esito finale 1X2",
        "q": 1.44,
        "p": 0.638,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
-     ]
+     ],
+     "prossimo": {
+      "giorno": "2026-12-27",
+      "data": "28/12",
+      "ora": "01:00",
+      "desc": "San Antonio Spurs – Atlanta Hawks · 1",
+      "partita": "San Antonio Spurs – Atlanta Hawks",
+      "lega": "NBA",
+      "pick": "1",
+      "mercato": "Vincente (testa a testa)",
+      "q": 1.45,
+      "p": 0.664,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
@@ -1777,10 +1818,24 @@
        "mercato": "Esito finale 1X2",
        "q": 1.44,
        "p": 0.638,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
-     ]
+     ],
+     "prossimo": {
+      "giorno": "2026-12-27",
+      "data": "28/12",
+      "ora": "01:00",
+      "desc": "San Antonio Spurs – Atlanta Hawks · 1",
+      "partita": "San Antonio Spurs – Atlanta Hawks",
+      "lega": "NBA",
+      "pick": "1",
+      "mercato": "Vincente (testa a testa)",
+      "q": 1.45,
+      "p": 0.664,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
@@ -1970,10 +2025,24 @@
        "mercato": "Esito finale 1X2",
        "q": 1.44,
        "p": 0.638,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
-     ]
+     ],
+     "prossimo": {
+      "giorno": "2026-12-27",
+      "data": "28/12",
+      "ora": "01:00",
+      "desc": "San Antonio Spurs – Atlanta Hawks · 1",
+      "partita": "San Antonio Spurs – Atlanta Hawks",
+      "lega": "NBA",
+      "pick": "1",
+      "mercato": "Vincente (testa a testa)",
+      "q": 1.45,
+      "p": 0.664,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
@@ -2162,10 +2231,24 @@
        "mercato": "Esito finale 1X2",
        "q": 1.44,
        "p": 0.638,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
-     ]
+     ],
+     "prossimo": {
+      "giorno": "2026-12-27",
+      "data": "28/12",
+      "ora": "01:00",
+      "desc": "San Antonio Spurs – Atlanta Hawks · 1",
+      "partita": "San Antonio Spurs – Atlanta Hawks",
+      "lega": "NBA",
+      "pick": "1",
+      "mercato": "Vincente (testa a testa)",
+      "q": 1.45,
+      "p": 0.664,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   }
