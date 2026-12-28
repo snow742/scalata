@@ -1,457 +1,422 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-27T23:59:00+01:00",
- "giorno": "2026-12-27",
- "titolo": "Consigli di domenica 27 dicembre",
+ "aggiornato": "2026-12-28T01:15:00+01:00",
+ "giorno": "2026-12-28",
+ "titolo": "Consigli di lunedì 28 dicembre",
  "consigli": [
   {
-   "id": "c27-mun-u35",
-   "giorno": "2026-12-27",
-   "lega": "Premier League",
-   "fase": "Giornata 17",
-   "data": "Dom 27/12",
-   "ora": "17:30",
-   "casa": "Manchester United",
-   "osp": "Nottingham Forest",
-   "mercato": "Over/Under 3,5",
-   "pick": "Under 3,5",
-   "gioco": "Meno di 4 gol in totale",
-   "segno": "Under 3,5",
-   "q": 1.4,
-   "p": 0.667,
-   "pros": [
-    "Quote: Under 3,5 a 2/5, Over a 9/5",
-    "United senza Sesko, Forest senza Wood",
-    "Forest: 3 pareggi nelle ultime 5"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "2-0"
-  },
-  {
-   "id": "c27-sas",
-   "giorno": "2026-12-27",
+   "id": "c28-tor",
+   "giorno": "2026-12-28",
    "lega": "NBA",
    "fase": "Regular season",
-   "data": "Lun 28/12",
-   "ora": "01:00",
-   "casa": "San Antonio Spurs",
-   "osp": "Atlanta Hawks",
+   "data": "Mar 29/12",
+   "ora": "01:30",
+   "casa": "Toronto Raptors",
+   "osp": "New Orleans Pelicans",
    "mercato": "Vincente (testa a testa)",
    "pick": "1",
-   "gioco": "Vincono gli Spurs in casa",
+   "gioco": "Vincono i Raptors in casa",
    "segno": "1",
-   "q": 1.45,
-   "p": 0.664,
+   "q": 1.51,
+   "p": 0.657,
    "pros": [
-    "Quote pre-notizia: Spurs -220, Hawks +180",
-    "Hawks senza Jalen Johnson e McCollum",
-    "Wembanyama fuori (caviglia): non da scalata"
-   ],
-   "stato": "provvisorio",
-   "scalata": false,
-   "esito": "wait"
-  },
-  {
-   "id": "c27-ars",
-   "giorno": "2026-12-27",
-   "lega": "Premier League",
-   "fase": "Giornata 17",
-   "data": "Dom 27/12",
-   "ora": "20:00",
-   "casa": "Crystal Palace",
-   "osp": "Arsenal",
-   "mercato": "Esito finale 1X2",
-   "pick": "2",
-   "gioco": "Vince l'Arsenal in trasferta",
-   "segno": "2",
-   "q": 1.44,
-   "p": 0.638,
-   "pros": [
-    "Quote: Arsenal 4/9, Palace 6/1",
-    "Modello Foresportia: Arsenal 58%",
-    "Palace senza Mateta e Chilwell"
+    "Quote: Raptors -194, Pelicans +175",
+    "Modelli: BettingNews 69%, Statz 62%",
+    "Barnes fuori dal 16/12, già nelle quote"
    ],
    "stato": "confermato",
    "scalata": true,
-   "esito": "ko",
-   "risultato": "1-1"
+   "esito": "wait"
   },
   {
-   "id": "c27-ars-u35",
-   "giorno": "2026-12-27",
+   "id": "c29-tot-x2",
+   "giorno": "2026-12-29",
    "lega": "Premier League",
-   "fase": "Giornata 17",
-   "data": "Dom 27/12",
-   "ora": "20:00",
-   "casa": "Crystal Palace",
-   "osp": "Arsenal",
-   "mercato": "Over/Under 3,5",
-   "pick": "Under 3,5",
-   "gioco": "Meno di 4 gol in totale",
-   "segno": "Under 3,5",
-   "q": 1.53,
-   "p": 0.616,
+   "fase": "Giornata 18",
+   "data": "Mar 29/12",
+   "ora": "20:30",
+   "casa": "Tottenham Hotspur",
+   "osp": "Brighton & Hove Albion",
+   "mercato": "Doppia chance",
+   "pick": "X2",
+   "gioco": "Brighton o pareggio",
+   "segno": "X2",
+   "q": 1.47,
+   "p": 0.654,
    "pros": [
-    "Quote: Under 3,5 a 8/15",
-    "Palace imbattuto da 5 gare",
-    "Arsenal senza Saka"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "1-1"
-  },
-  {
-   "id": "c27-cov-gg",
-   "giorno": "2026-12-27",
-   "lega": "Premier League",
-   "fase": "Giornata 17",
-   "data": "Dom 27/12",
-   "ora": "15:00",
-   "casa": "Coventry City",
-   "osp": "Chelsea",
-   "mercato": "GG/NG",
-   "pick": "GG",
-   "gioco": "Segnano entrambe",
-   "segno": "GG",
-   "q": 1.59,
-   "p": 0.598,
-   "pros": [
-    "Coventry 34 gol subiti, Chelsea 31",
-    "Modello Foresportia: GG 60%",
-    "Quote GG -170, NG +136"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "1-3"
-  },
-  {
-   "id": "c27-mun-gg",
-   "giorno": "2026-12-27",
-   "lega": "Premier League",
-   "fase": "Giornata 17",
-   "data": "Dom 27/12",
-   "ora": "17:30",
-   "casa": "Manchester United",
-   "osp": "Nottingham Forest",
-   "mercato": "GG/NG",
-   "pick": "GG",
-   "gioco": "Segnano entrambe",
-   "segno": "GG",
-   "q": 1.6,
-   "p": 0.59,
-   "pros": [
-    "Modello Foresportia: GG 62%",
-    "Quote GG 3/5, NG 6/5",
-    "Over 2,5 al 61% per il modello"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ko",
-   "risultato": "2-0"
-  },
-  {
-   "id": "c27-mod-gg",
-   "giorno": "2026-12-27",
-   "lega": "Serie B",
-   "fase": "Giornata 19",
-   "data": "Dom 27/12",
-   "ora": "12:30",
-   "casa": "Modena",
-   "osp": "Palermo",
-   "mercato": "GG/NG",
-   "pick": "GG",
-   "gioco": "Segnano entrambe",
-   "segno": "GG",
-   "q": 1.62,
-   "p": 0.581,
-   "pros": [
-    "Palermo 43 gol fatti, miglior attacco",
-    "Quote GG 1,62, NG 2,25",
-    "Modena 7 vittorie su 9 in casa"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "1-1"
-  },
-  {
-   "id": "c27-ces-gg",
-   "giorno": "2026-12-27",
-   "lega": "Serie B",
-   "fase": "Giornata 19",
-   "data": "Dom 27/12",
-   "ora": "17:15",
-   "casa": "Cesena",
-   "osp": "Pisa",
-   "mercato": "GG/NG",
-   "pick": "GG",
-   "gioco": "Segnano entrambe",
-   "segno": "GG",
-   "q": 1.6,
-   "p": 0.58,
-   "pros": [
-    "Modello Foresportia: GG 56%",
-    "Quote GG 1,60, NG 2,25",
-    "Difese in crisi: 1 vittoria in 6 a testa"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ko",
-   "risultato": "2-0"
-  },
-  {
-   "id": "c27-cre-gg",
-   "giorno": "2026-12-27",
-   "lega": "Serie B",
-   "fase": "Giornata 19",
-   "data": "Dom 27/12",
-   "ora": "15:00",
-   "casa": "Cremonese",
-   "osp": "Ascoli",
-   "mercato": "GG/NG",
-   "pick": "GG",
-   "gioco": "Segnano entrambe",
-   "segno": "GG",
-   "q": 1.61,
-   "p": 0.579,
-   "pros": [
-    "Quote GG -163, NG +130",
-    "Modello Foresportia: GG 55%",
-    "Nessuna assenza segnalata"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "1-1"
-  },
-  {
-   "id": "c27-man",
-   "giorno": "2026-12-27",
-   "lega": "Serie B",
-   "fase": "Giornata 19",
-   "data": "Dom 27/12",
-   "ora": "15:00",
-   "casa": "Mantova",
-   "osp": "Padova",
-   "mercato": "Esito finale 1X2",
-   "pick": "1",
-   "gioco": "Vince il Mantova in casa",
-   "segno": "1",
-   "q": 1.56,
-   "p": 0.575,
-   "pros": [
-    "Mantova imbattuto nelle ultime 5",
-    "Mantova 30 gol fatti, Padova 19",
-    "Modello Foresportia: 1X al 74%"
+    "Quote 1X2: 2,77 · 3,45 · 2,50",
+    "Modello Foresportia: X2 65%",
+    "Oddslot: modello per Brighton o pari"
    ],
    "stato": "provvisorio",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "1-0"
+   "scalata": true,
+   "esito": "wait"
   },
   {
-   "id": "c27-cat-gg",
-   "giorno": "2026-12-27",
-   "lega": "Serie B",
-   "fase": "Giornata 19",
-   "data": "Dom 27/12",
-   "ora": "15:00",
-   "casa": "Catanzaro",
-   "osp": "Empoli",
-   "mercato": "GG/NG",
-   "pick": "GG",
-   "gioco": "Segnano entrambe",
-   "segno": "GG",
-   "q": 1.67,
-   "p": 0.574,
+   "id": "c29-tot-1x",
+   "giorno": "2026-12-29",
+   "lega": "Premier League",
+   "fase": "Giornata 18",
+   "data": "Mar 29/12",
+   "ora": "20:30",
+   "casa": "Tottenham Hotspur",
+   "osp": "Brighton & Hove Albion",
+   "mercato": "Doppia chance",
+   "pick": "1X",
+   "gioco": "Tottenham o pareggio",
+   "segno": "1X",
+   "q": 1.55,
+   "p": 0.627,
    "pros": [
-    "Modello Foresportia: GG 59%",
-    "Empoli 34 gol subiti in 18 gare",
-    "Over 1,5 Empoli 5 su 5"
+    "Quote 1X2: 2,77 · 3,45 · 2,50",
+    "Modello Foresportia: 1X 65%"
    ],
    "stato": "provvisorio",
-   "scalata": false,
-   "esito": "ko",
-   "risultato": "0-0"
+   "scalata": true,
+   "esito": "wait"
   },
   {
-   "id": "c27-det",
-   "giorno": "2026-12-27",
+   "id": "c28-den",
+   "giorno": "2026-12-28",
    "lega": "NBA",
    "fase": "Regular season",
-   "data": "Lun 28/12",
-   "ora": "01:00",
-   "casa": "Detroit Pistons",
-   "osp": "Portland Trail Blazers",
+   "data": "Mar 29/12",
+   "ora": "04:30",
+   "casa": "Denver Nuggets",
+   "osp": "Minnesota Timberwolves",
    "mercato": "Vincente (testa a testa)",
    "pick": "1",
-   "gioco": "Vincono i Pistons in casa",
+   "gioco": "Vincono i Nuggets in casa",
    "segno": "1",
-   "q": 1.71,
-   "p": 0.563,
+   "q": 1.68,
+   "p": 0.575,
    "pros": [
-    "Pistons favoriti -3 sullo spread",
-    "Totale fissato a 216,5"
+    "Quote: Nuggets -147, Wolves +127",
+    "Wolves 21-11, Nuggets 16-12",
+    "Modello non trovato: non da scalata"
    ],
    "stato": "provvisorio",
    "scalata": false,
    "esito": "wait"
   },
   {
-   "id": "c27-che",
-   "giorno": "2026-12-27",
+   "id": "c29-mci",
+   "giorno": "2026-12-29",
    "lega": "Premier League",
-   "fase": "Giornata 17",
-   "data": "Dom 27/12",
-   "ora": "15:00",
-   "casa": "Coventry City",
-   "osp": "Chelsea",
+   "fase": "Giornata 18",
+   "data": "Mar 29/12",
+   "ora": "21:15",
+   "casa": "Everton",
+   "osp": "Manchester City",
    "mercato": "Esito finale 1X2",
    "pick": "2",
-   "gioco": "Vince il Chelsea in trasferta",
+   "gioco": "Vince il City a Liverpool",
    "segno": "2",
    "q": 1.67,
-   "p": 0.561,
+   "p": 0.564,
    "pros": [
-    "Modello Foresportia: Chelsea 52%",
-    "Coventry 10 sconfitte in 16",
-    "Chelsea senza Reece James"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ok",
-   "risultato": "1-3"
-  },
-  {
-   "id": "c27-cre-ov",
-   "giorno": "2026-12-27",
-   "lega": "Serie B",
-   "fase": "Giornata 19",
-   "data": "Dom 27/12",
-   "ora": "15:00",
-   "casa": "Cremonese",
-   "osp": "Ascoli",
-   "mercato": "Over/Under 2,5",
-   "pick": "Over 2,5",
-   "gioco": "Almeno 3 gol in totale",
-   "segno": "Over 2,5",
-   "q": 1.7,
-   "p": 0.548,
-   "pros": [
-    "Quote Over 2,5 -143",
-    "Modello Foresportia: Over 53%"
-   ],
-   "stato": "confermato",
-   "scalata": false,
-   "esito": "ko",
-   "risultato": "1-1"
-  },
-  {
-   "id": "c27-man-gg",
-   "giorno": "2026-12-27",
-   "lega": "Serie B",
-   "fase": "Giornata 19",
-   "data": "Dom 27/12",
-   "ora": "15:00",
-   "casa": "Mantova",
-   "osp": "Padova",
-   "mercato": "GG/NG",
-   "pick": "GG",
-   "gioco": "Segnano entrambe",
-   "segno": "GG",
-   "q": 1.76,
-   "p": 0.54,
-   "pros": [
-    "Over 1,5 in tutte le ultime 5 di entrambe",
-    "Modello Foresportia: GG 55%"
+    "Quote: City 1,67, pari 4,10",
+    "Modello Foresportia: City 55%"
    ],
    "stato": "provvisorio",
    "scalata": false,
-   "esito": "ko",
-   "risultato": "1-0"
+   "esito": "wait"
   },
   {
-   "id": "c27-cre",
-   "giorno": "2026-12-27",
-   "lega": "Serie B",
-   "fase": "Giornata 19",
-   "data": "Dom 27/12",
-   "ora": "15:00",
-   "casa": "Cremonese",
-   "osp": "Ascoli",
-   "mercato": "Esito finale 1X2",
-   "pick": "1",
-   "gioco": "Vince la Cremonese in casa",
-   "segno": "1",
-   "q": 2.05,
-   "p": 0.458,
+   "id": "c28-nop-hc0",
+   "giorno": "2026-12-28",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Mar 29/12",
+   "ora": "01:30",
+   "casa": "Toronto Raptors",
+   "osp": "New Orleans Pelicans",
+   "mercato": "Handicap",
+   "pick": "Raptors -5,5",
+   "gioco": "Raptors vincono con 6+ punti",
+   "segno": "Raptors -5,5",
+   "q": 1.9,
+   "p": 0.5,
    "pros": [
-    "Modello Foresportia: Cremonese 41%",
-    "Cremonese favorita a +105"
+    "Linea -5,5 a 1,90",
+    "Modello BettingNews: Raptors -7"
    ],
-   "stato": "confermato",
+   "stato": "provvisorio",
    "scalata": false,
-   "esito": "ko",
-   "risultato": "1-1"
+   "esito": "wait"
   },
   {
-   "id": "c27-mun",
-   "giorno": "2026-12-27",
-   "lega": "Premier League",
-   "fase": "Giornata 17",
-   "data": "Dom 27/12",
-   "ora": "17:30",
-   "casa": "Manchester United",
-   "osp": "Nottingham Forest",
-   "mercato": "Esito finale 1X2",
-   "pick": "1",
-   "gioco": "Vince lo United in casa",
-   "segno": "1",
-   "q": 2.1,
-   "p": 0.444,
+   "id": "c28-nop-hc1",
+   "giorno": "2026-12-28",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Mar 29/12",
+   "ora": "01:30",
+   "casa": "Toronto Raptors",
+   "osp": "New Orleans Pelicans",
+   "mercato": "Handicap",
+   "pick": "Pelicans +5,5",
+   "gioco": "Pelicans perdono di 5 o meno",
+   "segno": "Pelicans +5,5",
+   "q": 1.9,
+   "p": 0.5,
    "pros": [
-    "Modello Foresportia: United 39%",
-    "United senza Sesko e Ugarte"
+    "Linea +5,5 a 1,90"
    ],
-   "stato": "confermato",
+   "stato": "provvisorio",
    "scalata": false,
-   "esito": "ok",
-   "risultato": "2-0"
+   "esito": "wait"
   },
   {
-   "id": "c27-pis",
-   "giorno": "2026-12-27",
-   "lega": "Serie B",
-   "fase": "Giornata 19",
-   "data": "Dom 27/12",
-   "ora": "17:15",
-   "casa": "Cesena",
-   "osp": "Pisa",
-   "mercato": "Esito finale 1X2",
+   "id": "c28-gsw-hc2",
+   "giorno": "2026-12-28",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Mar 29/12",
+   "ora": "03:00",
+   "casa": "Phoenix Suns",
+   "osp": "Golden State Warriors",
+   "mercato": "Handicap",
+   "pick": "Suns -7",
+   "gioco": "Suns vincono con 8+ punti",
+   "segno": "Suns -7",
+   "q": 1.9,
+   "p": 0.5,
+   "pros": [
+    "Linea -7 a 1,90",
+    "Modello BettingNews: Suns -6,1"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "c28-gsw-hc3",
+   "giorno": "2026-12-28",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Mar 29/12",
+   "ora": "03:00",
+   "casa": "Phoenix Suns",
+   "osp": "Golden State Warriors",
+   "mercato": "Handicap",
+   "pick": "Warriors +7",
+   "gioco": "Warriors perdono di 6 o meno",
+   "segno": "Warriors +7",
+   "q": 1.9,
+   "p": 0.5,
+   "pros": [
+    "Linea +7 a 1,90",
+    "Modello BettingNews: Suns -6,1"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "c28-cle-hc4",
+   "giorno": "2026-12-28",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Mar 29/12",
+   "ora": "02:00",
+   "casa": "Boston Celtics",
+   "osp": "Cleveland Cavaliers",
+   "mercato": "Handicap",
+   "pick": "Celtics -12,5",
+   "gioco": "Celtics vincono con 13+ punti",
+   "segno": "Celtics -12,5",
+   "q": 1.9,
+   "p": 0.5,
+   "pros": [
+    "Linea -12,5 a 1,90",
+    "Celtics 23-8, 11 vittorie di fila"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "c28-cle-hc5",
+   "giorno": "2026-12-28",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Mar 29/12",
+   "ora": "02:00",
+   "casa": "Boston Celtics",
+   "osp": "Cleveland Cavaliers",
+   "mercato": "Handicap",
+   "pick": "Cavaliers +12,5",
+   "gioco": "Cavaliers perdono di 12 o meno",
+   "segno": "Cavaliers +12,5",
+   "q": 1.9,
+   "p": 0.5,
+   "pros": [
+    "Linea +12,5 a 1,90",
+    "Cavaliers 3 vittorie di fila"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "c28-min-hc6",
+   "giorno": "2026-12-28",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Mar 29/12",
+   "ora": "04:30",
+   "casa": "Denver Nuggets",
+   "osp": "Minnesota Timberwolves",
+   "mercato": "Handicap",
+   "pick": "Nuggets -3",
+   "gioco": "Nuggets vincono con 4+ punti",
+   "segno": "Nuggets -3",
+   "q": 1.9,
+   "p": 0.5,
+   "pros": [
+    "Linea -3 a 1,90"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "c28-min-hc7",
+   "giorno": "2026-12-28",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Mar 29/12",
+   "ora": "04:30",
+   "casa": "Denver Nuggets",
+   "osp": "Minnesota Timberwolves",
+   "mercato": "Handicap",
+   "pick": "Timberwolves +3",
+   "gioco": "Wolves perdono di 2 o meno o vincono",
+   "segno": "Timberwolves +3",
+   "q": 1.9,
+   "p": 0.5,
+   "pros": [
+    "Linea +3 a 1,90",
+    "Wolves 21-11"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "c28-nop-ov",
+   "giorno": "2026-12-28",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Mar 29/12",
+   "ora": "01:30",
+   "casa": "Toronto Raptors",
+   "osp": "New Orleans Pelicans",
+   "mercato": "Totale punti",
+   "pick": "Over 222,5",
+   "gioco": "Più di 222,5 punti in totale",
+   "segno": "Over 222,5",
+   "q": 1.9,
+   "p": 0.5,
+   "pros": [
+    "Proiezione BettingNews 222,6"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "c28-gsw-ov",
+   "giorno": "2026-12-28",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Mar 29/12",
+   "ora": "03:00",
+   "casa": "Phoenix Suns",
+   "osp": "Golden State Warriors",
+   "mercato": "Totale punti",
+   "pick": "Over 220",
+   "gioco": "Più di 220 punti in totale",
+   "segno": "Over 220",
+   "q": 1.9,
+   "p": 0.5,
+   "pros": [
+    "Proiezione BettingNews 226,5"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "c28-cle-ov",
+   "giorno": "2026-12-28",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Mar 29/12",
+   "ora": "02:00",
+   "casa": "Boston Celtics",
+   "osp": "Cleveland Cavaliers",
+   "mercato": "Totale punti",
+   "pick": "Over 223,5",
+   "gioco": "Più di 223,5 punti in totale",
+   "segno": "Over 223,5",
+   "q": 1.9,
+   "p": 0.5,
+   "pros": [
+    "Celtics concedono 103,9 a partita"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "c28-min-ov",
+   "giorno": "2026-12-28",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Mar 29/12",
+   "ora": "04:30",
+   "casa": "Denver Nuggets",
+   "osp": "Minnesota Timberwolves",
+   "mercato": "Totale punti",
+   "pick": "Over 229,5",
+   "gioco": "Più di 229,5 punti in totale",
+   "segno": "Over 229,5",
+   "q": 1.9,
+   "p": 0.5,
+   "pros": [
+    "Linea a 1,90 per lato"
+   ],
+   "stato": "provvisorio",
+   "scalata": false,
+   "esito": "wait"
+  },
+  {
+   "id": "c28-min",
+   "giorno": "2026-12-28",
+   "lega": "NBA",
+   "fase": "Regular season",
+   "data": "Mar 29/12",
+   "ora": "04:30",
+   "casa": "Denver Nuggets",
+   "osp": "Minnesota Timberwolves",
+   "mercato": "Vincente (testa a testa)",
    "pick": "2",
-   "gioco": "Vince il Pisa in trasferta",
+   "gioco": "Vincono i Timberwolves a Denver",
    "segno": "2",
-   "q": 2.2,
-   "p": 0.415,
+   "q": 2.27,
+   "p": 0.425,
    "pros": [
-    "Pisa favorito a 2,20",
-    "Modello Foresportia: Pisa 36%"
+    "Quote: Wolves +127",
+    "Wolves 21-11, miglior record"
    ],
    "stato": "provvisorio",
    "scalata": false,
-   "esito": "ko",
-   "risultato": "2-0"
+   "esito": "wait"
   }
  ],
- "tris": [
-  "c27-cov-gg",
-  "c27-mun-gg",
-  "c27-ars"
- ],
+ "tris": null,
  "scalate": [
   {
    "id": "pru",
@@ -751,6 +716,27 @@
        "stato": "confermato",
        "esito": "ko",
        "risultato": "1-1"
+      }
+     ]
+    },
+    {
+     "inizio": "2026-12-28",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-29",
+       "data": "29/12",
+       "ora": "20:30",
+       "desc": "Tottenham Hotspur – Brighton & Hove Albion · X2",
+       "partita": "Tottenham Hotspur – Brighton & Hove Albion",
+       "lega": "Premier League",
+       "pick": "X2",
+       "mercato": "Doppia chance",
+       "q": 1.47,
+       "p": 0.654,
+       "stato": "provvisorio",
+       "esito": "wait"
       }
      ]
     }
@@ -1099,6 +1085,41 @@
        "risultato": "2-0"
       }
      ]
+    },
+    {
+     "inizio": "2026-12-28",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-28",
+       "data": "29/12",
+       "ora": "01:30",
+       "desc": "Toronto Raptors – New Orleans Pelicans · 1",
+       "partita": "Toronto Raptors – New Orleans Pelicans",
+       "lega": "NBA",
+       "pick": "1",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.51,
+       "p": 0.657,
+       "stato": "confermato",
+       "esito": "wait"
+      }
+     ],
+     "prossimo": {
+      "giorno": "2026-12-29",
+      "data": "29/12",
+      "ora": "20:30",
+      "desc": "Tottenham Hotspur – Brighton & Hove Albion · 1X",
+      "partita": "Tottenham Hotspur – Brighton & Hove Albion",
+      "lega": "Premier League",
+      "pick": "1X",
+      "mercato": "Doppia chance",
+      "q": 1.55,
+      "p": 0.627,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
@@ -1610,6 +1631,12 @@
        "risultato": "1-3 · 2-0"
       }
      ]
+    },
+    {
+     "inizio": "2026-12-28",
+     "fine": null,
+     "fine_data": null,
+     "steps": []
     }
    ]
   },
@@ -1805,6 +1832,41 @@
        "risultato": "1-1"
       }
      ]
+    },
+    {
+     "inizio": "2026-12-28",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-28",
+       "data": "29/12",
+       "ora": "01:30",
+       "desc": "Toronto Raptors – New Orleans Pelicans · 1",
+       "partita": "Toronto Raptors – New Orleans Pelicans",
+       "lega": "NBA",
+       "pick": "1",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.51,
+       "p": 0.657,
+       "stato": "confermato",
+       "esito": "wait"
+      }
+     ],
+     "prossimo": {
+      "giorno": "2026-12-29",
+      "data": "29/12",
+      "ora": "20:30",
+      "desc": "Tottenham Hotspur – Brighton & Hove Albion · X2",
+      "partita": "Tottenham Hotspur – Brighton & Hove Albion",
+      "lega": "Premier League",
+      "pick": "X2",
+      "mercato": "Doppia chance",
+      "q": 1.47,
+      "p": 0.654,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
@@ -1999,6 +2061,41 @@
        "risultato": "1-1"
       }
      ]
+    },
+    {
+     "inizio": "2026-12-28",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-28",
+       "data": "29/12",
+       "ora": "01:30",
+       "desc": "Toronto Raptors – New Orleans Pelicans · 1",
+       "partita": "Toronto Raptors – New Orleans Pelicans",
+       "lega": "NBA",
+       "pick": "1",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.51,
+       "p": 0.657,
+       "stato": "confermato",
+       "esito": "wait"
+      }
+     ],
+     "prossimo": {
+      "giorno": "2026-12-29",
+      "data": "29/12",
+      "ora": "20:30",
+      "desc": "Tottenham Hotspur – Brighton & Hove Albion · X2",
+      "partita": "Tottenham Hotspur – Brighton & Hove Albion",
+      "lega": "Premier League",
+      "pick": "X2",
+      "mercato": "Doppia chance",
+      "q": 1.47,
+      "p": 0.654,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
@@ -2192,6 +2289,41 @@
        "risultato": "1-1"
       }
      ]
+    },
+    {
+     "inizio": "2026-12-28",
+     "fine": null,
+     "fine_data": null,
+     "steps": [
+      {
+       "giorno": "2026-12-28",
+       "data": "29/12",
+       "ora": "01:30",
+       "desc": "Toronto Raptors – New Orleans Pelicans · 1",
+       "partita": "Toronto Raptors – New Orleans Pelicans",
+       "lega": "NBA",
+       "pick": "1",
+       "mercato": "Vincente (testa a testa)",
+       "q": 1.51,
+       "p": 0.657,
+       "stato": "confermato",
+       "esito": "wait"
+      }
+     ],
+     "prossimo": {
+      "giorno": "2026-12-29",
+      "data": "29/12",
+      "ora": "20:30",
+      "desc": "Tottenham Hotspur – Brighton & Hove Albion · X2",
+      "partita": "Tottenham Hotspur – Brighton & Hove Albion",
+      "lega": "Premier League",
+      "pick": "X2",
+      "mercato": "Doppia chance",
+      "q": 1.47,
+      "p": 0.654,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   }
@@ -2331,6 +2463,14 @@
    "p": 0.638,
    "esito": "ko",
    "risultato": "1-1"
+  },
+  {
+   "giorno": "2026-12-28",
+   "data": "29/12",
+   "desc": "Toronto Raptors – New Orleans Pelicans · 1",
+   "q": 1.51,
+   "p": 0.657,
+   "esito": "wait"
   }
  ]
 }
