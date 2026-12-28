@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-28T01:15:00+01:00",
+ "aggiornato": "2026-12-28T13:40:00+01:00",
  "giorno": "2026-12-28",
  "titolo": "Consigli di lunedì 28 dicembre",
  "consigli": [
@@ -22,7 +22,7 @@
    "pros": [
     "Quote: Raptors -194, Pelicans +175",
     "Modelli: BettingNews 69%, Statz 62%",
-    "Barnes fuori dal 16/12, già nelle quote"
+    "Barnes fuori, già nelle quote"
    ],
    "stato": "confermato",
    "scalata": true,
@@ -46,7 +46,7 @@
    "pros": [
     "Quote 1X2: 2,77 · 3,45 · 2,50",
     "Modello Foresportia: X2 65%",
-    "Oddslot: modello per Brighton o pari"
+    "Fascia 1,46–1,50: solo Rischiosa (p ≥ 65%)"
    ],
    "stato": "provvisorio",
    "scalata": true,
@@ -88,12 +88,12 @@
    "pick": "1",
    "gioco": "Vincono i Nuggets in casa",
    "segno": "1",
-   "q": 1.68,
-   "p": 0.575,
+   "q": 1.49,
+   "p": 0.671,
    "pros": [
-    "Quote: Nuggets -147, Wolves +127",
-    "Wolves 21-11, Nuggets 16-12",
-    "Modello non trovato: non da scalata"
+    "Quote: Nuggets -205 (Edwards fuori)",
+    "Modello Dimers: Nuggets 70,5%",
+    "Segno 1 sopra 1,45: da evitare"
    ],
    "stato": "provvisorio",
    "scalata": false,
@@ -117,29 +117,6 @@
    "pros": [
     "Quote: City 1,67, pari 4,10",
     "Modello Foresportia: City 55%"
-   ],
-   "stato": "provvisorio",
-   "scalata": false,
-   "esito": "wait"
-  },
-  {
-   "id": "c28-min",
-   "giorno": "2026-12-28",
-   "lega": "NBA",
-   "fase": "Regular season",
-   "data": "Mar 29/12",
-   "ora": "04:30",
-   "casa": "Denver Nuggets",
-   "osp": "Minnesota Timberwolves",
-   "mercato": "Vincente (testa a testa)",
-   "pick": "2",
-   "gioco": "Vincono i Timberwolves a Denver",
-   "segno": "2",
-   "q": 2.27,
-   "p": 0.425,
-   "pros": [
-    "Quote: Wolves +127",
-    "Wolves 21-11, miglior record"
    ],
    "stato": "provvisorio",
    "scalata": false,
@@ -453,22 +430,7 @@
      "inizio": "2026-12-28",
      "fine": null,
      "fine_data": null,
-     "steps": [
-      {
-       "giorno": "2026-12-29",
-       "data": "29/12",
-       "ora": "20:30",
-       "desc": "Tottenham Hotspur – Brighton & Hove Albion · X2",
-       "partita": "Tottenham Hotspur – Brighton & Hove Albion",
-       "lega": "Premier League",
-       "pick": "X2",
-       "mercato": "Doppia chance",
-       "q": 1.47,
-       "p": 0.654,
-       "stato": "provvisorio",
-       "esito": "wait"
-      }
-     ]
+     "steps": []
     }
    ],
    "parte": {
@@ -840,7 +802,21 @@
        "stato": "confermato",
        "esito": "wait"
       }
-     ]
+     ],
+     "prossimo": {
+      "giorno": "2026-12-29",
+      "data": "29/12",
+      "ora": "20:30",
+      "desc": "Tottenham Hotspur – Brighton & Hove Albion · X2",
+      "partita": "Tottenham Hotspur – Brighton & Hove Albion",
+      "lega": "Premier League",
+      "pick": "X2",
+      "mercato": "Doppia chance",
+      "q": 1.47,
+      "p": 0.654,
+      "stato": "provvisorio",
+      "esito": "wait"
+     }
     }
    ]
   },
