@@ -1,57 +1,9 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-29T19:50:00+01:00",
+ "aggiornato": "2026-12-29T23:00:00+01:00",
  "giorno": "2026-12-29",
  "titolo": "Consigli di martedì 29 dicembre",
  "consigli": [
-  {
-   "id": "c29-por-1",
-   "giorno": "2026-12-29",
-   "lega": "NBA",
-   "fase": "Regular season",
-   "data": "Mer 30/12",
-   "ora": "04:00",
-   "casa": "Portland Trail Blazers",
-   "osp": "Brooklyn Nets",
-   "mercato": "Vincente (testa a testa)",
-   "pick": "1",
-   "gioco": "Vincono i Blazers",
-   "segno": "1",
-   "q": 1.41,
-   "p": 0.697,
-   "pros": [
-    "Blazers -243 (1,41), -6,5; mercato 70%",
-    "numberFire Blazers 77%",
-    "Lillard fuori, Clingan in dubbio"
-   ],
-   "stato": "provvisorio",
-   "scalata": true,
-   "esito": "wait"
-  },
-  {
-   "id": "c29-ind-1",
-   "giorno": "2026-12-29",
-   "lega": "NBA",
-   "fase": "Regular season",
-   "data": "Mer 30/12",
-   "ora": "01:00",
-   "casa": "Indiana Pacers",
-   "osp": "Los Angeles Clippers",
-   "mercato": "Vincente (testa a testa)",
-   "pick": "1",
-   "gioco": "Vincono i Pacers",
-   "segno": "1",
-   "q": 1.4,
-   "p": 0.681,
-   "pros": [
-    "Quote 1,40 · 3,39 (Pacers -6,5)",
-    "numberFire Pacers 60%, Dimers 70%",
-    "Clippers 6-25, senza Beal"
-   ],
-   "stato": "provvisorio",
-   "scalata": true,
-   "esito": "wait"
-  },
   {
    "id": "c29-tot-x2",
    "giorno": "2026-12-29",
@@ -74,7 +26,8 @@
    ],
    "stato": "confermato",
    "scalata": true,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "1-1"
   },
   {
    "id": "c29-mid-o25",
@@ -122,7 +75,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "1-1"
   },
   {
    "id": "c29-eve-o25",
@@ -218,7 +172,8 @@
    ],
    "stato": "confermato",
    "scalata": false,
-   "esito": "wait"
+   "esito": "ko",
+   "risultato": "0-5"
   },
   {
    "id": "c29-eve-gg",
@@ -565,23 +520,10 @@
        "q": 1.4,
        "p": 0.668,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ok",
+       "risultato": "1-1"
       }
-     ],
-     "prossimo": {
-      "giorno": "2026-12-29",
-      "data": "30/12",
-      "ora": "04:00",
-      "desc": "Portland Trail Blazers – Brooklyn Nets · 1",
-      "partita": "Portland Trail Blazers – Brooklyn Nets",
-      "lega": "NBA",
-      "pick": "1",
-      "mercato": "Vincente (testa a testa)",
-      "q": 1.41,
-      "p": 0.697,
-      "stato": "provvisorio",
-      "esito": "wait"
-     }
+     ]
     }
    ],
    "parte": {
@@ -953,20 +895,6 @@
        "stato": "confermato",
        "esito": "ok",
        "risultato": "108-95"
-      },
-      {
-       "giorno": "2026-12-29",
-       "data": "30/12",
-       "ora": "01:00",
-       "desc": "Indiana Pacers – Los Angeles Clippers · 1",
-       "partita": "Indiana Pacers – Los Angeles Clippers",
-       "lega": "NBA",
-       "pick": "1",
-       "mercato": "Vincente (testa a testa)",
-       "q": 1.4,
-       "p": 0.681,
-       "stato": "provvisorio",
-       "esito": "wait"
       }
      ]
     }
@@ -1862,7 +1790,8 @@
    "desc": "Tottenham Hotspur – Brighton & Hove Albion · X2",
    "q": 1.4,
    "p": 0.668,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "1-1"
   }
  ]
 }
