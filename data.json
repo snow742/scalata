@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-29T00:50:00+01:00",
+ "aggiornato": "2026-12-29T04:55:00+01:00",
  "giorno": "2026-12-29",
  "titolo": "Consigli di martedì 29 dicembre",
  "consigli": [
@@ -889,7 +889,8 @@
        "q": 1.51,
        "p": 0.657,
        "stato": "confermato",
-       "esito": "wait"
+       "esito": "ok",
+       "risultato": "108-95"
       }
      ]
     }
@@ -1776,7 +1777,8 @@
    "desc": "Toronto Raptors – New Orleans Pelicans · 1",
    "q": 1.51,
    "p": 0.657,
-   "esito": "wait"
+   "esito": "ok",
+   "risultato": "108-95"
   },
   {
    "giorno": "2026-12-29",
