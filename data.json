@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-29T18:45:00+01:00",
+ "aggiornato": "2026-12-29T19:50:00+01:00",
  "giorno": "2026-12-29",
  "titolo": "Consigli di martedì 29 dicembre",
  "consigli": [
@@ -144,7 +144,7 @@
     "KickOff: gol attesi 1,2 + 1,7",
     "Quota sopra 1,50"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -168,7 +168,7 @@
     "KickOff City 50%",
     "City 2° in classifica"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -192,7 +192,7 @@
     "Foresportia Wolves solo 44,5%",
     "Modello sotto il 50%: niente scalata"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -216,7 +216,7 @@
     "KickOff Under 62%, gol attesi 2,2",
     "Quota sopra 1,50"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   },
@@ -240,7 +240,7 @@
     "KickOff GG 58%",
     "Quota sopra 1,50"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": false,
    "esito": "wait"
   }
