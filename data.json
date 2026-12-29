@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-29T17:45:00+01:00",
+ "aggiornato": "2026-12-29T18:45:00+01:00",
  "giorno": "2026-12-29",
  "titolo": "Consigli di martedì 29 dicembre",
  "consigli": [
@@ -96,7 +96,7 @@
     "Foresportia Over 2,5 53%, xG totali 2,74",
     "Bolton: 1,6 gol fatti e 1,8 subiti a partita"
    ],
-   "stato": "provvisorio",
+   "stato": "confermato",
    "scalata": true,
    "esito": "wait"
   },
@@ -1697,7 +1697,7 @@
        "mercato": "Over/Under 2,5",
        "q": 1.44,
        "p": 0.625,
-       "stato": "provvisorio",
+       "stato": "confermato",
        "esito": "wait"
       }
      ]
