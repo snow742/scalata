@@ -29,6 +29,25 @@ Questa procedura la segue l'attività programmata che gira a mezzanotte (ora ita
 - **Più step al giorno.** Una scalata può giocare più step nello stesso giorno, uno dopo l'altro: lo step successivo deve iniziare dopo la fine del precedente (calcio: almeno 2 ore e 15 dopo il suo inizio; NBA: 3 ore). In ogni ciclo aperto (non il Tris) tieni sempre pronto il campo `prossimo` (stesso formato di uno step, `stato: "provvisorio"`, `esito: "wait"`): è la giocata da fare se lo step in corso è centrato, da una partita che inizia dopo la fine di quella in corso (oggi se possibile, altrimenti domani) e non usata da altre scalate. Quando lo step in corso diventa `"ok"`: sposta `prossimo` in `steps` (ricontrollando quota e formazioni) e preparane uno nuovo. Se diventa `"ko"` o il ciclo finisce, togli `prossimo`.
 - Se nessuna partita rispetta la soglia, la scalata non gioca: ma prima cerca in tutti i campionati e i mercati.
 
+## Studio della partita (campo `studio`)
+
+Per ogni consiglio con `scalata: true` e per ogni partita usata in uno step, in `prossimo` o nel Tris, aggiungi al consiglio il campo `studio` (se la partita non è tra i consigli, mettilo nello step stesso). Lo si prepara una volta, quando la partita entra nei consigli; non serve rifarlo a ogni esecuzione.
+
+```json
+"studio": {
+  "h2h": [{"data": "2026-11-20", "casa": "Miami Heat", "osp": "Boston Celtics", "ris": "110-118"}],
+  "casa_ult": [{"data": "2026-12-28", "avv": "Cleveland Cavaliers", "dove": "C", "ris": "121-115"}],
+  "osp_ult": [{"data": "2026-12-27", "avv": "New York Knicks", "dove": "F", "ris": "99-107"}],
+  "linea": {"valore": 221.5, "tipo": "totale", "lato": "over"},
+  "fonte": "ESPN"
+}
+```
+
+- `h2h`: ultime 5 sfide dirette (anche di stagioni passate), dalla più recente; `ris` = punteggio "casa-ospite" di quella partita.
+- `casa_ult` e `osp_ult`: ultime 5 partite ufficiali di ciascuna squadra; `dove` = "C" in casa, "F" fuori; `ris` = "fatti-subiti" **dal punto di vista della squadra** (es. Heat che perde 99-107 a New York → "99-107").
+- `linea` solo se la giocata è su una linea: `tipo` = "totale" (punti o gol della partita), "casa" o "osp" (punti di una sola squadra); `lato` = "over" o "under". Se la giocata non è su una linea, togli `linea`.
+- Date in formato AAAA-MM-GG. Risultati solo da fonti affidabili (ESPN, siti delle leghe, Flashscore/Diretta). Se una parte non si trova, lascia la lista vuota: mai inventare.
+
 ## Cosa fare a ogni esecuzione
 
 1. **Esiti.** Per ogni step o consiglio con `esito: "wait"` la cui partita è finita (calcio: 2 ore dopo il calcio d'inizio; NBA: 3 ore), cerca il risultato finale da almeno una fonte affidabile (sito della lega, UEFA, Flashscore/Diretta, ESPN). Scrivi `risultato` (es. "3-0") e `esito`: `"ok"` se la giocata è vinta, `"ko"` se persa. Per il tris: `"ok"` solo se vincono tutte e tre. Se il risultato non è ancora certo, lascia `"wait"`.
