@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2026-12-30T17:55:00+01:00",
+  "aggiornato": "2026-12-30T18:45:00+01:00",
   "giorno": "2026-12-30",
   "titolo": "Consigli di mercoledì 30 dicembre",
   "consigli": [
@@ -24,7 +24,7 @@
         "Foresportia GG 57%; Liverpool GG in 4 delle ultime 5",
         "Liverpool senza Van Dijk; Villa 31 gol in 17 gare"
       ],
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": true,
       "esito": "wait"
     },
@@ -71,7 +71,7 @@
         "22Bet X2 1.53 (1X2 2.55/3.90/2.50)",
         "Foresportia X2 71%"
       ],
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": false,
       "esito": "wait"
     },
@@ -118,7 +118,7 @@
         "Mostbet 1X 1.57",
         "Villa imbattuto nelle ultime 5 (14 gol fatti)"
       ],
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": false,
       "esito": "wait"
     },
@@ -165,7 +165,7 @@
         "Foresportia Chelsea 59%",
         "Ipswich: 1 gol fatto nelle ultime 5"
       ],
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": false,
       "esito": "wait"
     },
@@ -188,7 +188,7 @@
         "bet365 GG 1.67, NG 2.18",
         "Foresportia GG 57%"
       ],
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": false,
       "esito": "wait"
     },
@@ -619,7 +619,7 @@
               "mercato": "GG/NG",
               "q": 1.4,
               "p": 0.657,
-              "stato": "provvisorio",
+              "stato": "confermato",
               "esito": "wait"
             }
           ],
