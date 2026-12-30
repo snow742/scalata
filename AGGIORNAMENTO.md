@@ -31,7 +31,7 @@ Questa procedura la segue l'attività programmata che gira a mezzanotte (ora ita
 
 ## Studio della partita (campo `studio`)
 
-Per ogni consiglio con `scalata: true` e per ogni partita usata in uno step, in `prossimo` o nel Tris, aggiungi al consiglio il campo `studio` (se la partita non è tra i consigli, mettilo nello step stesso). Lo si prepara una volta, quando la partita entra nei consigli; non serve rifarlo a ogni esecuzione.
+Per ogni consiglio con `scalata: true` e per ogni partita usata in uno step, in `prossimo` o nel Tris, aggiungi al consiglio il campo `studio` (se la partita non è tra i consigli, mettilo nello step stesso). Lo si prepara una volta sola: a ogni esecuzione aggiungilo ai consigli da scalata e agli step che non ce l'hanno ancora (prima quelli che iniziano prima); quelli che lo hanno già non vanno rifatti.
 
 ```json
 "studio": {
