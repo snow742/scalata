@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2026-12-30T18:45:00+01:00",
+  "aggiornato": "2026-12-30T19:55:00+01:00",
   "giorno": "2026-12-30",
   "titolo": "Consigli di mercoledì 30 dicembre",
   "consigli": [
@@ -26,7 +26,106 @@
       ],
       "stato": "confermato",
       "scalata": true,
-      "esito": "wait"
+      "esito": "wait",
+      "studio": {
+        "h2h": [
+          {
+            "data": "2026-05-15",
+            "casa": "Aston Villa",
+            "osp": "Liverpool",
+            "ris": "4-2"
+          },
+          {
+            "data": "2025-11-01",
+            "casa": "Liverpool",
+            "osp": "Aston Villa",
+            "ris": "2-0"
+          },
+          {
+            "data": "2025-02-19",
+            "casa": "Aston Villa",
+            "osp": "Liverpool",
+            "ris": "2-2"
+          },
+          {
+            "data": "2024-11-09",
+            "casa": "Liverpool",
+            "osp": "Aston Villa",
+            "ris": "2-0"
+          },
+          {
+            "data": "2024-05-13",
+            "casa": "Aston Villa",
+            "osp": "Liverpool",
+            "ris": "3-3"
+          }
+        ],
+        "casa_ult": [
+          {
+            "data": "2026-12-26",
+            "avv": "Leeds United",
+            "dove": "C",
+            "ris": "2-0"
+          },
+          {
+            "data": "2026-12-21",
+            "avv": "Chelsea",
+            "dove": "F",
+            "ris": "2-0"
+          },
+          {
+            "data": "2026-12-13",
+            "avv": "Coventry City",
+            "dove": "F",
+            "ris": "6-0"
+          },
+          {
+            "data": "2026-12-08",
+            "avv": "Paris Saint-Germain",
+            "dove": "C",
+            "ris": "1-1"
+          },
+          {
+            "data": "2026-12-05",
+            "avv": "Crystal Palace",
+            "dove": "C",
+            "ris": "3-3"
+          }
+        ],
+        "osp_ult": [
+          {
+            "data": "2026-12-26",
+            "avv": "Hull City",
+            "dove": "F",
+            "ris": "1-1"
+          },
+          {
+            "data": "2026-12-19",
+            "avv": "Tottenham Hotspur",
+            "dove": "C",
+            "ris": "2-1"
+          },
+          {
+            "data": "2026-12-12",
+            "avv": "Leeds United",
+            "dove": "C",
+            "ris": "0-0"
+          },
+          {
+            "data": "2026-12-09",
+            "avv": "FC Porto",
+            "dove": "C",
+            "ris": "1-2"
+          },
+          {
+            "data": "2026-12-05",
+            "avv": "Chelsea",
+            "dove": "F",
+            "ris": "0-3"
+          }
+        ],
+        "fonte": "Sports Mole, Gidstats, Read Aston Villa, Al Jazeera"
+      }
     },
     {
       "id": "c30-nyk-1",
@@ -50,7 +149,70 @@
       ],
       "stato": "provvisorio",
       "scalata": true,
-      "esito": "wait"
+      "esito": "wait",
+      "studio": {
+        "h2h": [
+          {
+            "data": "2026-12-23",
+            "casa": "New York Knicks",
+            "osp": "Utah Jazz",
+            "ris": "114-127"
+          },
+          {
+            "data": "2026-03-11",
+            "casa": "Utah Jazz",
+            "osp": "New York Knicks",
+            "ris": "117-134"
+          },
+          {
+            "data": "2025-12-05",
+            "casa": "New York Knicks",
+            "osp": "Utah Jazz",
+            "ris": "146-112"
+          }
+        ],
+        "casa_ult": [
+          {
+            "data": "2026-12-27",
+            "avv": "Sacramento Kings",
+            "dove": "F",
+            "ris": "122-117"
+          },
+          {
+            "data": "2026-12-23",
+            "avv": "New York Knicks",
+            "dove": "F",
+            "ris": "127-114"
+          }
+        ],
+        "osp_ult": [
+          {
+            "data": "2026-12-27",
+            "avv": "Brooklyn Nets",
+            "dove": "C",
+            "ris": "115-106"
+          },
+          {
+            "data": "2026-12-25",
+            "avv": "San Antonio Spurs",
+            "dove": "C",
+            "ris": "91-93"
+          },
+          {
+            "data": "2026-12-23",
+            "avv": "Utah Jazz",
+            "dove": "C",
+            "ris": "114-127"
+          },
+          {
+            "data": "2026-12-21",
+            "avv": "Cleveland Cavaliers",
+            "dove": "F",
+            "ris": "100-107"
+          }
+        ],
+        "fonte": "AP, NBA.com, ESPN"
+      }
     },
     {
       "id": "c30-avl-x2",
