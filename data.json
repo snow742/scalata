@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2026-12-30T19:55:00+01:00",
+  "aggiornato": "2026-12-30T22:50:00+01:00",
   "giorno": "2026-12-30",
   "titolo": "Consigli di mercoledì 30 dicembre",
   "consigli": [
@@ -259,7 +259,8 @@
       ],
       "stato": "confermato",
       "scalata": false,
-      "esito": "wait"
+      "esito": "ok",
+      "risultato": "1-2"
     },
     {
       "id": "c30-avl-1x",
@@ -305,7 +306,8 @@
       ],
       "stato": "confermato",
       "scalata": false,
-      "esito": "wait"
+      "esito": "ok",
+      "risultato": "1-3"
     },
     {
       "id": "c30-ips-2",
@@ -375,7 +377,8 @@
       ],
       "stato": "confermato",
       "scalata": false,
-      "esito": "wait"
+      "esito": "ok",
+      "risultato": "2-0"
     },
     {
       "id": "c30-mun-gg",
@@ -398,7 +401,8 @@
       ],
       "stato": "confermato",
       "scalata": false,
-      "esito": "wait"
+      "esito": "ko",
+      "risultato": "2-0"
     },
     {
       "id": "c30-ful-o25",
@@ -421,7 +425,8 @@
       ],
       "stato": "confermato",
       "scalata": false,
-      "esito": "wait"
+      "esito": "ok",
+      "risultato": "1-2"
     },
     {
       "id": "c30-cov-2",
@@ -444,7 +449,8 @@
       ],
       "stato": "confermato",
       "scalata": false,
-      "esito": "wait"
+      "esito": "ok",
+      "risultato": "1-3"
     }
   ],
   "tris": null,
