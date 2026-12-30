@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2026-12-30T22:50:00+01:00",
+  "aggiornato": "2026-12-30T23:50:00+01:00",
   "giorno": "2026-12-30",
   "titolo": "Consigli di mercoledì 30 dicembre",
   "consigli": [
@@ -26,7 +26,7 @@
       ],
       "stato": "confermato",
       "scalata": true,
-      "esito": "wait",
+      "esito": "ok",
       "studio": {
         "h2h": [
           {
@@ -125,7 +125,8 @@
           }
         ],
         "fonte": "Sports Mole, Gidstats, Read Aston Villa, Al Jazeera"
-      }
+      },
+      "risultato": "2-5"
     },
     {
       "id": "c30-nyk-1",
@@ -235,7 +236,8 @@
       ],
       "stato": "confermato",
       "scalata": false,
-      "esito": "wait"
+      "esito": "ok",
+      "risultato": "2-5"
     },
     {
       "id": "c30-ful-2",
@@ -283,7 +285,8 @@
       ],
       "stato": "confermato",
       "scalata": false,
-      "esito": "wait"
+      "esito": "ko",
+      "risultato": "2-5"
     },
     {
       "id": "c30-cov-gg",
@@ -331,7 +334,8 @@
       ],
       "stato": "confermato",
       "scalata": false,
-      "esito": "wait"
+      "esito": "ok",
+      "risultato": "0-4"
     },
     {
       "id": "c30-ips-gg",
@@ -354,7 +358,8 @@
       ],
       "stato": "confermato",
       "scalata": false,
-      "esito": "wait"
+      "esito": "ko",
+      "risultato": "0-4"
     },
     {
       "id": "c30-mun-1",
@@ -788,23 +793,24 @@
               "q": 1.4,
               "p": 0.657,
               "stato": "confermato",
+              "esito": "ok",
+              "risultato": "2-5"
+            },
+            {
+              "giorno": "2026-12-30",
+              "data": "31/12",
+              "ora": "03:00",
+              "desc": "Utah Jazz – New York Knicks · 2",
+              "partita": "Utah Jazz – New York Knicks",
+              "lega": "NBA",
+              "pick": "2",
+              "mercato": "Vincente (testa a testa)",
+              "q": 1.45,
+              "p": 0.656,
+              "stato": "provvisorio",
               "esito": "wait"
             }
-          ],
-          "prossimo": {
-            "giorno": "2026-12-30",
-            "data": "31/12",
-            "ora": "03:00",
-            "desc": "Utah Jazz – New York Knicks · 2",
-            "partita": "Utah Jazz – New York Knicks",
-            "lega": "NBA",
-            "pick": "2",
-            "mercato": "Vincente (testa a testa)",
-            "q": 1.45,
-            "p": 0.656,
-            "stato": "provvisorio",
-            "esito": "wait"
-          }
+          ]
         }
       ],
       "parte": {
@@ -2081,7 +2087,8 @@
       "desc": "Aston Villa – Liverpool · GG",
       "q": 1.4,
       "p": 0.657,
-      "esito": "wait"
+      "esito": "ok",
+      "risultato": "2-5"
     }
   ]
 }
