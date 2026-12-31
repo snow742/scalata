@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2026-12-31T11:45:00+01:00",
+  "aggiornato": "2026-12-31T13:45:00+01:00",
   "giorno": "2026-12-31",
   "titolo": "Consigli di giovedì 31 dicembre",
   "consigli": [
@@ -139,7 +139,7 @@
         "Betfred 21/20 (2.05), X 11/4, 2 23/10",
         "Foresportia: 1 38%, xG 1.35-1.23"
       ],
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": false,
       "esito": "wait"
     },
