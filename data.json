@@ -1,132 +1,84 @@
 {
   "versione": 1,
-  "aggiornato": "2026-12-31T00:55:00+01:00",
-  "giorno": "2026-12-30",
-  "titolo": "Consigli di mercoledì 30 dicembre",
+  "aggiornato": "2026-12-31T01:55:00+01:00",
+  "giorno": "2026-12-31",
+  "titolo": "Consigli di giovedì 31 dicembre",
   "consigli": [
     {
-      "id": "c30-avl-gg",
-      "giorno": "2026-12-30",
-      "lega": "Premier League",
-      "fase": "Giornata 18",
-      "data": "Mer 30/12",
-      "ora": "21:15",
-      "casa": "Aston Villa",
-      "osp": "Liverpool",
-      "mercato": "GG/NG",
-      "pick": "GG",
-      "gioco": "Segnano entrambe",
-      "segno": "GG",
-      "q": 1.4,
-      "p": 0.657,
+      "id": "c31-sas-2",
+      "giorno": "2026-12-31",
+      "lega": "NBA",
+      "fase": "Regular season",
+      "data": "Gio 31/12",
+      "ora": "19:00",
+      "casa": "Charlotte Hornets",
+      "osp": "San Antonio Spurs",
+      "mercato": "Vincente (testa a testa)",
+      "pick": "2",
+      "gioco": "Vincono gli Spurs in trasferta",
+      "segno": "2",
+      "q": 1.46,
+      "p": 0.663,
       "pros": [
-        "bet365 GG 1.40, NG 3.05",
-        "Foresportia GG 57%; Liverpool GG in 4 delle ultime 5",
-        "Liverpool senza Van Dijk; Villa 31 gol in 17 gare"
+        "22bet/Paripesa Spurs 1.46, Hornets 2.71",
+        "DRatings: Spurs 70%; Spurs 29-7, 5 vittorie di fila",
+        "Wembanyama in dubbio (caviglia), Fox out: da confermare"
       ],
-      "stato": "confermato",
+      "stato": "provvisorio",
       "scalata": true,
-      "esito": "ok",
+      "esito": "wait",
       "studio": {
-        "h2h": [
-          {
-            "data": "2026-05-15",
-            "casa": "Aston Villa",
-            "osp": "Liverpool",
-            "ris": "4-2"
-          },
-          {
-            "data": "2025-11-01",
-            "casa": "Liverpool",
-            "osp": "Aston Villa",
-            "ris": "2-0"
-          },
-          {
-            "data": "2025-02-19",
-            "casa": "Aston Villa",
-            "osp": "Liverpool",
-            "ris": "2-2"
-          },
-          {
-            "data": "2024-11-09",
-            "casa": "Liverpool",
-            "osp": "Aston Villa",
-            "ris": "2-0"
-          },
-          {
-            "data": "2024-05-13",
-            "casa": "Aston Villa",
-            "osp": "Liverpool",
-            "ris": "3-3"
-          }
-        ],
-        "casa_ult": [
-          {
-            "data": "2026-12-26",
-            "avv": "Leeds United",
-            "dove": "C",
-            "ris": "2-0"
-          },
-          {
-            "data": "2026-12-21",
-            "avv": "Chelsea",
-            "dove": "F",
-            "ris": "2-0"
-          },
-          {
-            "data": "2026-12-13",
-            "avv": "Coventry City",
-            "dove": "F",
-            "ris": "6-0"
-          },
-          {
-            "data": "2026-12-08",
-            "avv": "Paris Saint-Germain",
-            "dove": "C",
-            "ris": "1-1"
-          },
-          {
-            "data": "2026-12-05",
-            "avv": "Crystal Palace",
-            "dove": "C",
-            "ris": "3-3"
-          }
-        ],
-        "osp_ult": [
-          {
-            "data": "2026-12-26",
-            "avv": "Hull City",
-            "dove": "F",
-            "ris": "1-1"
-          },
-          {
-            "data": "2026-12-19",
-            "avv": "Tottenham Hotspur",
-            "dove": "C",
-            "ris": "2-1"
-          },
-          {
-            "data": "2026-12-12",
-            "avv": "Leeds United",
-            "dove": "C",
-            "ris": "0-0"
-          },
-          {
-            "data": "2026-12-09",
-            "avv": "FC Porto",
-            "dove": "C",
-            "ris": "1-2"
-          },
-          {
-            "data": "2026-12-05",
-            "avv": "Chelsea",
-            "dove": "F",
-            "ris": "0-3"
-          }
-        ],
-        "fonte": "Sports Mole, Gidstats, Read Aston Villa, Al Jazeera"
-      },
-      "risultato": "2-5"
+        "h2h": [],
+        "casa_ult": [],
+        "osp_ult": [],
+        "fonte": "RealGM, OG.com"
+      }
+    },
+    {
+      "id": "c31-ett-1",
+      "giorno": "2026-12-31",
+      "lega": "Saudi Pro League",
+      "fase": "Giornata 17",
+      "data": "Gio 31/12",
+      "ora": "14:10",
+      "casa": "Al Ettifaq",
+      "osp": "Al Fayha",
+      "mercato": "Esito finale 1X2",
+      "pick": "1",
+      "gioco": "Vince l'Al Ettifaq in casa",
+      "segno": "1",
+      "q": 1.91,
+      "p": 0.479,
+      "pros": [
+        "Betfred 10/11 (1.91), X 11/4, 2 11/4",
+        "Foresportia: 1 43%, 1X 74%"
+      ],
+      "stato": "provvisorio",
+      "scalata": false,
+      "esito": "wait"
+    },
+    {
+      "id": "c31-kho-1",
+      "giorno": "2026-12-31",
+      "lega": "Saudi Pro League",
+      "fase": "Giornata 17",
+      "data": "Gio 31/12",
+      "ora": "16:10",
+      "casa": "Al Kholood",
+      "osp": "Al Hazem",
+      "mercato": "Esito finale 1X2",
+      "pick": "1",
+      "gioco": "Vince l'Al Kholood in casa",
+      "segno": "1",
+      "q": 2.05,
+      "p": 0.442,
+      "pros": [
+        "Betfred 21/20 (2.05), X 11/4, 2 23/10",
+        "Foresportia: 1 38%, xG 1.35-1.23"
+      ],
+      "stato": "provvisorio",
+      "scalata": false,
+      "esito": "wait"
     },
     {
       "id": "c30-nyk-1",
@@ -214,248 +166,6 @@
         ],
         "fonte": "AP, NBA.com, ESPN"
       }
-    },
-    {
-      "id": "c30-avl-x2",
-      "giorno": "2026-12-30",
-      "lega": "Premier League",
-      "fase": "Giornata 18",
-      "data": "Mer 30/12",
-      "ora": "21:15",
-      "casa": "Aston Villa",
-      "osp": "Liverpool",
-      "mercato": "Doppia chance",
-      "pick": "X2",
-      "gioco": "Liverpool o pareggio",
-      "segno": "X2",
-      "q": 1.53,
-      "p": 0.648,
-      "pros": [
-        "22Bet X2 1.53 (1X2 2.55/3.90/2.50)",
-        "Foresportia X2 71%"
-      ],
-      "stato": "confermato",
-      "scalata": false,
-      "esito": "ok",
-      "risultato": "2-5"
-    },
-    {
-      "id": "c30-ful-2",
-      "giorno": "2026-12-30",
-      "lega": "Premier League",
-      "fase": "Giornata 18",
-      "data": "Mer 30/12",
-      "ora": "20:30",
-      "casa": "Fulham",
-      "osp": "Arsenal",
-      "mercato": "Esito finale 1X2",
-      "pick": "2",
-      "gioco": "Vince l'Arsenal",
-      "segno": "2",
-      "q": 1.5,
-      "p": 0.611,
-      "pros": [
-        "1X2 6.50/4.50/1.50",
-        "Foresportia Arsenal 53%",
-        "Fulham: 0 vittorie e 12 gol subiti nelle ultime 5"
-      ],
-      "stato": "confermato",
-      "scalata": false,
-      "esito": "ok",
-      "risultato": "1-2"
-    },
-    {
-      "id": "c30-avl-1x",
-      "giorno": "2026-12-30",
-      "lega": "Premier League",
-      "fase": "Giornata 18",
-      "data": "Mer 30/12",
-      "ora": "21:15",
-      "casa": "Aston Villa",
-      "osp": "Liverpool",
-      "mercato": "Doppia chance",
-      "pick": "1X",
-      "gioco": "Aston Villa o pareggio",
-      "segno": "1X",
-      "q": 1.57,
-      "p": 0.605,
-      "pros": [
-        "Mostbet 1X 1.57",
-        "Villa imbattuto nelle ultime 5 (14 gol fatti)"
-      ],
-      "stato": "confermato",
-      "scalata": false,
-      "esito": "ko",
-      "risultato": "2-5"
-    },
-    {
-      "id": "c30-cov-gg",
-      "giorno": "2026-12-30",
-      "lega": "Premier League",
-      "fase": "Giornata 18",
-      "data": "Mer 30/12",
-      "ora": "20:30",
-      "casa": "Coventry City",
-      "osp": "Brentford",
-      "mercato": "GG/NG",
-      "pick": "GG",
-      "gioco": "Segnano entrambe",
-      "segno": "GG",
-      "q": 1.59,
-      "p": 0.593,
-      "pros": [
-        "DraftKings GG 1.59, NG 2.40",
-        "Foresportia GG 57%"
-      ],
-      "stato": "confermato",
-      "scalata": false,
-      "esito": "ok",
-      "risultato": "1-3"
-    },
-    {
-      "id": "c30-ips-2",
-      "giorno": "2026-12-30",
-      "lega": "Premier League",
-      "fase": "Giornata 18",
-      "data": "Mer 30/12",
-      "ora": "21:15",
-      "casa": "Ipswich Town",
-      "osp": "Chelsea",
-      "mercato": "Esito finale 1X2",
-      "pick": "2",
-      "gioco": "Vince il Chelsea",
-      "segno": "2",
-      "q": 1.6,
-      "p": 0.59,
-      "pros": [
-        "1X2 5.00/4.33/1.60",
-        "Foresportia Chelsea 59%",
-        "Ipswich: 1 gol fatto nelle ultime 5"
-      ],
-      "stato": "confermato",
-      "scalata": false,
-      "esito": "ok",
-      "risultato": "0-4"
-    },
-    {
-      "id": "c30-ips-gg",
-      "giorno": "2026-12-30",
-      "lega": "Premier League",
-      "fase": "Giornata 18",
-      "data": "Mer 30/12",
-      "ora": "21:15",
-      "casa": "Ipswich Town",
-      "osp": "Chelsea",
-      "mercato": "GG/NG",
-      "pick": "GG",
-      "gioco": "Segnano entrambe",
-      "segno": "GG",
-      "q": 1.67,
-      "p": 0.568,
-      "pros": [
-        "bet365 GG 1.67, NG 2.18",
-        "Foresportia GG 57%"
-      ],
-      "stato": "confermato",
-      "scalata": false,
-      "esito": "ko",
-      "risultato": "0-4"
-    },
-    {
-      "id": "c30-mun-1",
-      "giorno": "2026-12-30",
-      "lega": "Premier League",
-      "fase": "Giornata 18",
-      "data": "Mer 30/12",
-      "ora": "20:30",
-      "casa": "Manchester United",
-      "osp": "Sunderland",
-      "mercato": "Esito finale 1X2",
-      "pick": "1",
-      "gioco": "Vince il Manchester United",
-      "segno": "1",
-      "q": 1.57,
-      "p": 0.56,
-      "pros": [
-        "1X2 1.57/4.33/5.50",
-        "Foresportia United solo 42%"
-      ],
-      "stato": "confermato",
-      "scalata": false,
-      "esito": "ok",
-      "risultato": "2-0"
-    },
-    {
-      "id": "c30-mun-gg",
-      "giorno": "2026-12-30",
-      "lega": "Premier League",
-      "fase": "Giornata 18",
-      "data": "Mer 30/12",
-      "ora": "20:30",
-      "casa": "Manchester United",
-      "osp": "Sunderland",
-      "mercato": "GG/NG",
-      "pick": "GG",
-      "gioco": "Segnano entrambe",
-      "segno": "GG",
-      "q": 1.71,
-      "p": 0.546,
-      "pros": [
-        "DraftKings GG 1.71, NG 2.12",
-        "United GG in 4 delle ultime 5"
-      ],
-      "stato": "confermato",
-      "scalata": false,
-      "esito": "ko",
-      "risultato": "2-0"
-    },
-    {
-      "id": "c30-ful-o25",
-      "giorno": "2026-12-30",
-      "lega": "Premier League",
-      "fase": "Giornata 18",
-      "data": "Mer 30/12",
-      "ora": "20:30",
-      "casa": "Fulham",
-      "osp": "Arsenal",
-      "mercato": "Over/Under 2,5",
-      "pick": "Over 2,5",
-      "gioco": "Almeno 3 gol",
-      "segno": "Over 2,5",
-      "q": 1.77,
-      "p": 0.528,
-      "pros": [
-        "DraftKings Over 1.77, Under 2.08",
-        "Foresportia Over 2,5 49%"
-      ],
-      "stato": "confermato",
-      "scalata": false,
-      "esito": "ok",
-      "risultato": "1-2"
-    },
-    {
-      "id": "c30-cov-2",
-      "giorno": "2026-12-30",
-      "lega": "Premier League",
-      "fase": "Giornata 18",
-      "data": "Mer 30/12",
-      "ora": "20:30",
-      "casa": "Coventry City",
-      "osp": "Brentford",
-      "mercato": "Esito finale 1X2",
-      "pick": "2",
-      "gioco": "Vince il Brentford",
-      "segno": "2",
-      "q": 1.78,
-      "p": 0.527,
-      "pros": [
-        "1X2 4.25/4.00/1.78",
-        "Foresportia Brentford 50%"
-      ],
-      "stato": "confermato",
-      "scalata": false,
-      "esito": "ok",
-      "risultato": "1-3"
     }
   ],
   "tris": null,
@@ -1182,6 +892,20 @@
               "stato": "confermato",
               "esito": "ok",
               "risultato": "108-95"
+            },
+            {
+              "giorno": "2026-12-31",
+              "data": "31/12",
+              "ora": "19:00",
+              "desc": "Charlotte Hornets – San Antonio Spurs · 2",
+              "partita": "Charlotte Hornets – San Antonio Spurs",
+              "lega": "NBA",
+              "pick": "2",
+              "mercato": "Vincente (testa a testa)",
+              "q": 1.46,
+              "p": 0.663,
+              "stato": "provvisorio",
+              "esito": "wait"
             }
           ]
         }
@@ -2089,6 +1813,14 @@
       "p": 0.657,
       "esito": "ok",
       "risultato": "2-5"
+    },
+    {
+      "giorno": "2026-12-31",
+      "data": "31/12",
+      "desc": "Charlotte Hornets – San Antonio Spurs · 2",
+      "q": 1.46,
+      "p": 0.663,
+      "esito": "wait"
     }
   ]
 }
