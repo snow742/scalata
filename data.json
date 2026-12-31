@@ -1,237 +1,308 @@
 {
   "versione": 1,
-  "aggiornato": "2026-12-31T23:45:00+01:00",
-  "giorno": "2026-12-31",
-  "titolo": "Consigli di giovedì 31 dicembre",
+  "aggiornato": "2027-01-01T00:59:00+01:00",
+  "giorno": "2027-01-01",
+  "titolo": "Consigli di venerdì 1 gennaio",
   "consigli": [
     {
-      "giorno": "2026-12-31",
+      "id": "c01-hou-1",
+      "giorno": "2027-01-01",
       "lega": "NBA",
       "fase": "Regular season",
+      "data": "Sab 02/01",
+      "ora": "02:30",
+      "casa": "Houston Rockets",
+      "osp": "Dallas Mavericks",
       "mercato": "Vincente (testa a testa)",
-      "stato": "confermato",
+      "pick": "1",
+      "gioco": "Vincono i Rockets in casa",
+      "segno": "1",
+      "q": 1.46,
+      "p": 0.697,
+      "pros": [
+        "Polymarket Rockets 68% (1.46); Kalshi 67–70%",
+        "ESPN BPI Rockets 76,4%; Rockets 14-3 in casa",
+        "Dallas senza Irving; Flagg e Gafford in dubbio"
+      ],
+      "stato": "provvisorio",
       "scalata": false,
-      "esito": "wait",
-      "id": "c31-bkn-1",
+      "esito": "wait"
+    },
+    {
+      "id": "c01-der-1",
+      "giorno": "2027-01-01",
+      "lega": "Championship",
+      "fase": "Campionato",
       "data": "Ven 01/01",
-      "ora": "00:00",
-      "casa": "Sacramento Kings",
-      "osp": "Brooklyn Nets",
-      "pick": "2",
-      "gioco": "Vincono i Nets in trasferta",
-      "segno": "2",
-      "q": 1.58,
-      "p": 0.658,
+      "ora": "16:00",
+      "casa": "Derby County",
+      "osp": "Blackburn Rovers",
+      "mercato": "Doppia chance",
+      "pick": "1X",
+      "gioco": "Derby vince o pareggia",
+      "segno": "1X",
+      "q": 1.4,
+      "p": 0.684,
       "pros": [
-        "FanDuel Nets 1.58; Polymarket Nets 66%",
-        "Dimers: Nets 65%",
-        "Kings 4-27, cinque sconfitte di fila"
-      ]
-    },
-    {
-      "giorno": "2026-12-31",
-      "lega": "NBA",
-      "fase": "Regular season",
-      "mercato": "Vincente (testa a testa)",
-      "stato": "confermato",
-      "scalata": false,
-      "esito": "wait",
-      "id": "c31-ind-1",
-      "data": "Gio 31/12",
-      "ora": "21:00",
-      "casa": "Indiana Pacers",
-      "osp": "Orlando Magic",
-      "pick": "1",
-      "gioco": "Vincono i Pacers in casa",
-      "segno": "1",
-      "q": 1.72,
-      "p": 0.566,
-      "pros": [
-        "ESPN Pacers 1.72, Magic 2.17",
-        "Dimers: Pacers 59%"
-      ]
-    },
-    {
-      "giorno": "2026-12-31",
-      "lega": "NBA",
-      "fase": "Regular season",
-      "mercato": "Vincente (testa a testa)",
-      "stato": "confermato",
-      "scalata": false,
-      "esito": "wait",
-      "id": "c31-okc-1",
-      "data": "Ven 01/01",
-      "ora": "02:00",
-      "casa": "Oklahoma City Thunder",
-      "osp": "Miami Heat",
-      "pick": "1",
-      "gioco": "Vincono i Thunder in casa",
-      "segno": "1",
-      "q": 1.79,
-      "p": 0.546,
-      "pros": [
-        "ESPN Thunder 1.79, Heat 2.06",
-        "Dimers: Thunder 58%"
-      ]
-    },
-    {
-      "giorno": "2026-12-31",
-      "lega": "NBA",
-      "fase": "Regular season",
-      "mercato": "Vincente (testa a testa)",
-      "stato": "confermato",
-      "scalata": false,
-      "esito": "wait",
-      "id": "c31-den-1",
-      "data": "Gio 31/12",
-      "ora": "22:00",
-      "casa": "Minnesota Timberwolves",
-      "osp": "Denver Nuggets",
-      "pick": "2",
-      "gioco": "Vincono i Nuggets in trasferta",
-      "segno": "2",
-      "q": 1.88,
-      "p": 0.53,
-      "pros": [
-        "ESPN Nuggets 1.88, Wolves 1.96",
-        "Dimers: Nuggets 59%"
-      ]
-    },
-    {
-      "id": "c31-ett-1",
-      "giorno": "2026-12-31",
-      "lega": "Saudi Pro League",
-      "fase": "Giornata 17",
-      "data": "Gio 31/12",
-      "ora": "14:10",
-      "casa": "Al Ettifaq",
-      "osp": "Al Fayha",
-      "mercato": "Esito finale 1X2",
-      "pick": "1",
-      "gioco": "Vince l'Al Ettifaq in casa",
-      "segno": "1",
-      "q": 1.91,
-      "p": 0.479,
-      "pros": [
-        "Betfred 10/11 (1.91), X 11/4, 2 11/4",
-        "Foresportia: 1 43%, 1X 74%"
+        "1X 1.40; 1X2 2.32/3.50/3.07",
+        "Foresportia 1X 67,6%",
+        "Derby DDDWW, 0,8 gol subiti; Blackburn WLLLD"
       ],
-      "stato": "confermato",
-      "scalata": false,
-      "esito": "ok",
-      "risultato": "2-1"
-    },
-    {
-      "id": "c31-kho-1",
-      "giorno": "2026-12-31",
-      "lega": "Saudi Pro League",
-      "fase": "Giornata 17",
-      "data": "Gio 31/12",
-      "ora": "16:10",
-      "casa": "Al Kholood",
-      "osp": "Al Hazem",
-      "mercato": "Esito finale 1X2",
-      "pick": "1",
-      "gioco": "Vince l'Al Kholood in casa",
-      "segno": "1",
-      "q": 2.05,
-      "p": 0.442,
-      "pros": [
-        "Betfred 21/20 (2.05), X 11/4, 2 23/10",
-        "Foresportia: 1 38%, xG 1.35-1.23"
-      ],
-      "stato": "confermato",
-      "scalata": false,
-      "esito": "ko",
-      "risultato": "1-3"
-    },
-    {
-      "id": "c30-nyk-1",
-      "giorno": "2026-12-30",
-      "lega": "NBA",
-      "fase": "Regular season",
-      "data": "Gio 31/12",
-      "ora": "03:00",
-      "casa": "Utah Jazz",
-      "osp": "New York Knicks",
-      "mercato": "Vincente (testa a testa)",
-      "pick": "2",
-      "gioco": "Vincono i Knicks in trasferta",
-      "segno": "2",
-      "q": 1.45,
-      "p": 0.656,
-      "pros": [
-        "bet365 Knicks 1.45, Jazz 2.80",
-        "Statz: Knicks 65%; Jazz 9-24",
-        "Jazz senza Nurkic, Peterson e Green; Brunson disponibile"
-      ],
-      "stato": "confermato",
+      "stato": "provvisorio",
       "scalata": true,
-      "esito": "ok",
+      "esito": "wait",
+      "studio": {
+        "h2h": [],
+        "casa_ult": [],
+        "osp_ult": [],
+        "fonte": "Foresportia, Wincomparator"
+      }
+    },
+    {
+      "id": "c01-nor-1",
+      "giorno": "2027-01-01",
+      "lega": "Championship",
+      "fase": "Campionato",
+      "data": "Ven 01/01",
+      "ora": "16:00",
+      "casa": "Norwich City",
+      "osp": "Lincoln City",
+      "mercato": "Over/Under 3,5",
+      "pick": "Under 3,5",
+      "gioco": "Al massimo 3 gol",
+      "segno": "Under 3,5",
+      "q": 1.44,
+      "p": 0.678,
+      "pros": [
+        "Under 3,5 1.44 (Over 2.83)",
+        "Foresportia xG totale 2,65",
+        "Norwich cinque pareggi di fila"
+      ],
+      "stato": "provvisorio",
+      "scalata": true,
+      "esito": "wait",
       "studio": {
         "h2h": [
           {
-            "data": "2026-12-23",
-            "casa": "New York Knicks",
-            "osp": "Utah Jazz",
-            "ris": "114-127"
+            "data": "2026-12-13",
+            "casa": "Lincoln City",
+            "osp": "Norwich City",
+            "ris": "2-2"
           },
           {
-            "data": "2026-03-11",
-            "casa": "Utah Jazz",
-            "osp": "New York Knicks",
-            "ris": "117-134"
+            "data": "1961-10-04",
+            "casa": "Norwich City",
+            "osp": "Lincoln City",
+            "ris": "3-2"
           },
           {
-            "data": "2025-12-05",
-            "casa": "New York Knicks",
-            "osp": "Utah Jazz",
-            "ris": "146-112"
+            "data": "1961-02-04",
+            "casa": "Lincoln City",
+            "osp": "Norwich City",
+            "ris": "1-4"
+          },
+          {
+            "data": "1960-09-17",
+            "casa": "Norwich City",
+            "osp": "Lincoln City",
+            "ris": "5-1"
           }
         ],
-        "casa_ult": [
+        "casa_ult": [],
+        "osp_ult": [],
+        "linea": {
+          "valore": 3.5,
+          "tipo": "totale",
+          "lato": "under"
+        },
+        "fonte": "Livetipsportal, Foresportia"
+      }
+    },
+    {
+      "id": "c01-det-1",
+      "giorno": "2027-01-01",
+      "lega": "NBA",
+      "fase": "Regular season",
+      "data": "Sab 02/01",
+      "ora": "01:30",
+      "casa": "Detroit Pistons",
+      "osp": "Orlando Magic",
+      "mercato": "Vincente (testa a testa)",
+      "pick": "1",
+      "gioco": "Vincono i Pistons in casa",
+      "segno": "1",
+      "q": 1.52,
+      "p": 0.66,
+      "pros": [
+        "Polymarket Pistons 66% (1.52)",
+        "Pistons 20-13, Magic 17-15",
+        "Nessun modello trovato: solo mercato"
+      ],
+      "stato": "provvisorio",
+      "scalata": false,
+      "esito": "wait"
+    },
+    {
+      "id": "c01-mid-1",
+      "giorno": "2027-01-01",
+      "lega": "Championship",
+      "fase": "Campionato",
+      "data": "Ven 01/01",
+      "ora": "16:00",
+      "casa": "Middlesbrough",
+      "osp": "Preston North End",
+      "mercato": "Over/Under 2,5",
+      "pick": "Over 2,5",
+      "gioco": "Almeno 3 gol",
+      "segno": "Over 2,5",
+      "q": 1.45,
+      "p": 0.623,
+      "pros": [
+        "Over 2,5 1.45–1.46 (Under 2.50–2.63)",
+        "Foresportia Over 2,5 57,8%; xG 1,62–0,95",
+        "H2H recenti: 3-1 e 4-0 per il Boro"
+      ],
+      "stato": "provvisorio",
+      "scalata": true,
+      "esito": "wait",
+      "studio": {
+        "h2h": [
           {
-            "data": "2026-12-27",
-            "avv": "Sacramento Kings",
-            "dove": "F",
-            "ris": "122-117"
+            "data": "2026-12-12",
+            "casa": "Preston North End",
+            "osp": "Middlesbrough",
+            "ris": "1-3"
           },
           {
-            "data": "2026-12-23",
-            "avv": "New York Knicks",
-            "dove": "F",
-            "ris": "127-114"
+            "data": "2026-01-24",
+            "casa": "Middlesbrough",
+            "osp": "Preston North End",
+            "ris": "4-0"
+          },
+          {
+            "data": "2025-09-13",
+            "casa": "Preston North End",
+            "osp": "Middlesbrough",
+            "ris": "2-2"
+          },
+          {
+            "data": "2025-01-25",
+            "casa": "Preston North End",
+            "osp": "Middlesbrough",
+            "ris": "2-1"
+          },
+          {
+            "data": "2024-09-14",
+            "casa": "Middlesbrough",
+            "osp": "Preston North End",
+            "ris": "1-1"
           }
         ],
-        "osp_ult": [
-          {
-            "data": "2026-12-27",
-            "avv": "Brooklyn Nets",
-            "dove": "C",
-            "ris": "115-106"
-          },
-          {
-            "data": "2026-12-25",
-            "avv": "San Antonio Spurs",
-            "dove": "C",
-            "ris": "91-93"
-          },
-          {
-            "data": "2026-12-23",
-            "avv": "Utah Jazz",
-            "dove": "C",
-            "ris": "114-127"
-          },
-          {
-            "data": "2026-12-21",
-            "avv": "Cleveland Cavaliers",
-            "dove": "F",
-            "ris": "100-107"
-          }
-        ],
-        "fonte": "AP, NBA.com, ESPN"
-      },
-      "risultato": "111-115"
+        "casa_ult": [],
+        "osp_ult": [],
+        "linea": {
+          "valore": 2.5,
+          "tipo": "totale",
+          "lato": "over"
+        },
+        "fonte": "Livetipsportal, Foresportia"
+      }
+    },
+    {
+      "id": "c01-whu-1",
+      "giorno": "2027-01-01",
+      "lega": "Championship",
+      "fase": "Campionato",
+      "data": "Ven 01/01",
+      "ora": "16:00",
+      "casa": "Bristol City",
+      "osp": "West Ham United",
+      "mercato": "Esito finale 1X2",
+      "pick": "2",
+      "gioco": "Vince il West Ham in trasferta",
+      "segno": "2",
+      "q": 1.65,
+      "p": 0.583,
+      "pros": [
+        "bet365 West Ham 1.65",
+        "Foresportia West Ham 55,8%",
+        "Bristol City cinque sconfitte di fila"
+      ],
+      "stato": "provvisorio",
+      "scalata": false,
+      "esito": "wait"
+    },
+    {
+      "id": "c01-swa-1",
+      "giorno": "2027-01-01",
+      "lega": "Championship",
+      "fase": "Campionato",
+      "data": "Ven 01/01",
+      "ora": "16:00",
+      "casa": "Swansea City",
+      "osp": "Charlton Athletic",
+      "mercato": "Esito finale 1X2",
+      "pick": "1",
+      "gioco": "Vince lo Swansea in casa",
+      "segno": "1",
+      "q": 1.57,
+      "p": 0.579,
+      "pros": [
+        "bet365 Swansea 1.57",
+        "Foresportia Swansea 44,9%",
+        "Swansea WWLDD"
+      ],
+      "stato": "provvisorio",
+      "scalata": false,
+      "esito": "wait"
+    },
+    {
+      "id": "c01-lee-1",
+      "giorno": "2027-01-01",
+      "lega": "Premier League",
+      "fase": "Campionato",
+      "data": "Ven 01/01",
+      "ora": "21:00",
+      "casa": "Leeds United",
+      "osp": "Everton",
+      "mercato": "Over/Under 2,5",
+      "pick": "Under 2,5",
+      "gioco": "Al massimo 2 gol",
+      "segno": "Under 2,5",
+      "q": 1.74,
+      "p": 0.539,
+      "pros": [
+        "DraftKings Under 2,5 -135 (1.74)",
+        "Foresportia Under 2,5 51,4%; risultato più probabile 1-0",
+        "Everton 0,8 gol fatti nelle ultime 5"
+      ],
+      "stato": "provvisorio",
+      "scalata": false,
+      "esito": "wait"
+    },
+    {
+      "id": "c01-has-1",
+      "giorno": "2027-01-01",
+      "lega": "Saudi Pro League",
+      "fase": "Campionato",
+      "data": "Ven 01/01",
+      "ora": "17:30",
+      "casa": "Al Nassr",
+      "osp": "Al Hilal",
+      "mercato": "Esito finale 1X2",
+      "pick": "2",
+      "gioco": "Vince l'Al Hilal in trasferta",
+      "segno": "2",
+      "q": 1.88,
+      "p": 0.472,
+      "pros": [
+        "Al Hilal 1.88; Nassr 3.63, X 3.79",
+        "Foresportia Al Hilal 39,8%",
+        "Al Hilal DWWWW, 3 gol subiti nelle ultime 5"
+      ],
+      "stato": "provvisorio",
+      "scalata": false,
+      "esito": "wait"
     }
   ],
   "tris": null,
@@ -593,7 +664,22 @@
           "inizio": "2026-12-31",
           "fine": null,
           "fine_data": null,
-          "steps": []
+          "steps": [
+            {
+              "giorno": "2027-01-01",
+              "data": "01/01",
+              "ora": "16:00",
+              "desc": "Derby County – Blackburn Rovers · 1X",
+              "partita": "Derby County – Blackburn Rovers",
+              "lega": "Championship",
+              "pick": "1X",
+              "mercato": "Doppia chance",
+              "q": 1.4,
+              "p": 0.684,
+              "stato": "provvisorio",
+              "esito": "wait"
+            }
+          ]
         }
       ],
       "parte": {
@@ -965,6 +1051,20 @@
               "stato": "confermato",
               "esito": "ok",
               "risultato": "108-95"
+            },
+            {
+              "giorno": "2027-01-01",
+              "data": "01/01",
+              "ora": "16:00",
+              "desc": "Middlesbrough – Preston North End · Over 2,5",
+              "partita": "Middlesbrough – Preston North End",
+              "lega": "Championship",
+              "pick": "Over 2,5",
+              "mercato": "Over/Under 2,5",
+              "q": 1.45,
+              "p": 0.623,
+              "stato": "provvisorio",
+              "esito": "wait"
             }
           ]
         }
@@ -1698,6 +1798,20 @@
               "stato": "confermato",
               "esito": "ok",
               "risultato": "3-2"
+            },
+            {
+              "giorno": "2027-01-01",
+              "data": "01/01",
+              "ora": "16:00",
+              "desc": "Norwich City – Lincoln City · Under 3,5",
+              "partita": "Norwich City – Lincoln City",
+              "lega": "Championship",
+              "pick": "Under 3,5",
+              "mercato": "Over/Under 3,5",
+              "q": 1.44,
+              "p": 0.678,
+              "stato": "provvisorio",
+              "esito": "wait"
             }
           ]
         }
@@ -1872,6 +1986,14 @@
       "p": 0.657,
       "esito": "ok",
       "risultato": "2-5"
+    },
+    {
+      "giorno": "2027-01-01",
+      "data": "01/01",
+      "desc": "Derby County – Blackburn Rovers · 1X",
+      "q": 1.4,
+      "p": 0.684,
+      "esito": "wait"
     }
   ]
 }
