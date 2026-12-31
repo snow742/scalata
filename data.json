@@ -1,39 +1,9 @@
 {
   "versione": 1,
-  "aggiornato": "2026-12-31T01:55:00+01:00",
+  "aggiornato": "2026-12-31T06:55:00+01:00",
   "giorno": "2026-12-31",
   "titolo": "Consigli di giovedì 31 dicembre",
   "consigli": [
-    {
-      "id": "c31-sas-2",
-      "giorno": "2026-12-31",
-      "lega": "NBA",
-      "fase": "Regular season",
-      "data": "Gio 31/12",
-      "ora": "19:00",
-      "casa": "Charlotte Hornets",
-      "osp": "San Antonio Spurs",
-      "mercato": "Vincente (testa a testa)",
-      "pick": "2",
-      "gioco": "Vincono gli Spurs in trasferta",
-      "segno": "2",
-      "q": 1.46,
-      "p": 0.663,
-      "pros": [
-        "22bet/Paripesa Spurs 1.46, Hornets 2.71",
-        "DRatings: Spurs 70%; Spurs 29-7, 5 vittorie di fila",
-        "Wembanyama in dubbio (caviglia), Fox out: da confermare"
-      ],
-      "stato": "provvisorio",
-      "scalata": true,
-      "esito": "wait",
-      "studio": {
-        "h2h": [],
-        "casa_ult": [],
-        "osp_ult": [],
-        "fonte": "RealGM, OG.com"
-      }
-    },
     {
       "id": "c31-ett-1",
       "giorno": "2026-12-31",
@@ -102,7 +72,7 @@
       ],
       "stato": "confermato",
       "scalata": true,
-      "esito": "wait",
+      "esito": "ok",
       "studio": {
         "h2h": [
           {
@@ -165,7 +135,8 @@
           }
         ],
         "fonte": "AP, NBA.com, ESPN"
-      }
+      },
+      "risultato": "111-115"
     }
   ],
   "tris": null,
@@ -473,8 +444,8 @@
         },
         {
           "inizio": "2026-12-28",
-          "fine": null,
-          "fine_data": null,
+          "fine": "riuscita",
+          "fine_data": "2026-12-30",
           "steps": [
             {
               "giorno": "2026-12-29",
@@ -518,9 +489,16 @@
               "q": 1.45,
               "p": 0.656,
               "stato": "confermato",
-              "esito": "wait"
+              "esito": "ok",
+              "risultato": "111-115"
             }
           ]
+        },
+        {
+          "inizio": "2026-12-31",
+          "fine": null,
+          "fine_data": null,
+          "steps": []
         }
       ],
       "parte": {
@@ -892,20 +870,6 @@
               "stato": "confermato",
               "esito": "ok",
               "risultato": "108-95"
-            },
-            {
-              "giorno": "2026-12-31",
-              "data": "31/12",
-              "ora": "19:00",
-              "desc": "Charlotte Hornets – San Antonio Spurs · 2",
-              "partita": "Charlotte Hornets – San Antonio Spurs",
-              "lega": "NBA",
-              "pick": "2",
-              "mercato": "Vincente (testa a testa)",
-              "q": 1.46,
-              "p": 0.663,
-              "stato": "provvisorio",
-              "esito": "wait"
             }
           ]
         }
@@ -1813,14 +1777,6 @@
       "p": 0.657,
       "esito": "ok",
       "risultato": "2-5"
-    },
-    {
-      "giorno": "2026-12-31",
-      "data": "31/12",
-      "desc": "Charlotte Hornets – San Antonio Spurs · 2",
-      "q": 1.46,
-      "p": 0.663,
-      "esito": "wait"
     }
   ]
 }
