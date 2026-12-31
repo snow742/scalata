@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2026-12-31T13:45:00+01:00",
+  "aggiornato": "2026-12-31T16:50:00+01:00",
   "giorno": "2026-12-31",
   "titolo": "Consigli di giovedì 31 dicembre",
   "consigli": [
@@ -118,7 +118,8 @@
       ],
       "stato": "confermato",
       "scalata": false,
-      "esito": "wait"
+      "esito": "ok",
+      "risultato": "2-1"
     },
     {
       "id": "c31-kho-1",
