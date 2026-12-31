@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2026-12-31T18:50:00+01:00",
+  "aggiornato": "2026-12-31T19:45:00+01:00",
   "giorno": "2026-12-31",
   "titolo": "Consigli di giovedì 31 dicembre",
   "consigli": [
@@ -33,7 +33,7 @@
       "lega": "NBA",
       "fase": "Regular season",
       "mercato": "Vincente (testa a testa)",
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": false,
       "esito": "wait",
       "id": "c31-ind-1",
@@ -79,7 +79,7 @@
       "lega": "NBA",
       "fase": "Regular season",
       "mercato": "Vincente (testa a testa)",
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": false,
       "esito": "wait",
       "id": "c31-den-1",
