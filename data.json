@@ -1,9 +1,102 @@
 {
   "versione": 1,
-  "aggiornato": "2026-12-31T06:55:00+01:00",
+  "aggiornato": "2026-12-31T09:55:00+01:00",
   "giorno": "2026-12-31",
   "titolo": "Consigli di giovedì 31 dicembre",
   "consigli": [
+    {
+      "giorno": "2026-12-31",
+      "lega": "NBA",
+      "fase": "Regular season",
+      "mercato": "Vincente (testa a testa)",
+      "stato": "provvisorio",
+      "scalata": false,
+      "esito": "wait",
+      "id": "c31-bkn-1",
+      "data": "Ven 01/01",
+      "ora": "00:00",
+      "casa": "Sacramento Kings",
+      "osp": "Brooklyn Nets",
+      "pick": "2",
+      "gioco": "Vincono i Nets in trasferta",
+      "segno": "2",
+      "q": 1.58,
+      "p": 0.658,
+      "pros": [
+        "FanDuel Nets 1.58; Polymarket Nets 66%",
+        "Dimers: Nets 65%",
+        "Kings 4-27, cinque sconfitte di fila"
+      ]
+    },
+    {
+      "giorno": "2026-12-31",
+      "lega": "NBA",
+      "fase": "Regular season",
+      "mercato": "Vincente (testa a testa)",
+      "stato": "provvisorio",
+      "scalata": false,
+      "esito": "wait",
+      "id": "c31-ind-1",
+      "data": "Gio 31/12",
+      "ora": "21:00",
+      "casa": "Indiana Pacers",
+      "osp": "Orlando Magic",
+      "pick": "1",
+      "gioco": "Vincono i Pacers in casa",
+      "segno": "1",
+      "q": 1.72,
+      "p": 0.566,
+      "pros": [
+        "ESPN Pacers 1.72, Magic 2.17",
+        "Dimers: Pacers 59%"
+      ]
+    },
+    {
+      "giorno": "2026-12-31",
+      "lega": "NBA",
+      "fase": "Regular season",
+      "mercato": "Vincente (testa a testa)",
+      "stato": "provvisorio",
+      "scalata": false,
+      "esito": "wait",
+      "id": "c31-okc-1",
+      "data": "Ven 01/01",
+      "ora": "02:00",
+      "casa": "Oklahoma City Thunder",
+      "osp": "Miami Heat",
+      "pick": "1",
+      "gioco": "Vincono i Thunder in casa",
+      "segno": "1",
+      "q": 1.79,
+      "p": 0.546,
+      "pros": [
+        "ESPN Thunder 1.79, Heat 2.06",
+        "Dimers: Thunder 58%"
+      ]
+    },
+    {
+      "giorno": "2026-12-31",
+      "lega": "NBA",
+      "fase": "Regular season",
+      "mercato": "Vincente (testa a testa)",
+      "stato": "provvisorio",
+      "scalata": false,
+      "esito": "wait",
+      "id": "c31-den-1",
+      "data": "Gio 31/12",
+      "ora": "22:00",
+      "casa": "Minnesota Timberwolves",
+      "osp": "Denver Nuggets",
+      "pick": "2",
+      "gioco": "Vincono i Nuggets in trasferta",
+      "segno": "2",
+      "q": 1.88,
+      "p": 0.53,
+      "pros": [
+        "ESPN Nuggets 1.88, Wolves 1.96",
+        "Dimers: Nuggets 59%"
+      ]
+    },
     {
       "id": "c31-ett-1",
       "giorno": "2026-12-31",
