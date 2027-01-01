@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2027-01-01T06:55:00+01:00",
+  "aggiornato": "2027-01-01T07:55:00+01:00",
   "giorno": "2027-01-01",
   "titolo": "Consigli di venerdì 1 gennaio",
   "consigli": [
@@ -1086,7 +1086,125 @@
               "stato": "provvisorio",
               "esito": "wait"
             }
-          ]
+          ],
+          "prossimo": {
+            "giorno": "2027-01-02",
+            "data": "02/01",
+            "ora": "21:00",
+            "desc": "Toulouse – Angers · 1",
+            "partita": "Toulouse – Angers",
+            "lega": "Ligue 1",
+            "pick": "1",
+            "mercato": "Esito finale 1X2",
+            "q": 1.44,
+            "p": 0.606,
+            "stato": "provvisorio",
+            "esito": "wait",
+            "pros": [
+              "Angers 17° con 30 gol subiti in 14 gare",
+              "xG 1,56–0,86 per il Toulouse",
+              "Angers 1 vittoria in 6 trasferte"
+            ],
+            "studio": {
+              "h2h": [
+                {
+                  "data": "2026-02-08",
+                  "casa": "Angers",
+                  "osp": "Toulouse",
+                  "ris": "1-0"
+                },
+                {
+                  "data": "2026-01-10",
+                  "casa": "Angers",
+                  "osp": "Toulouse",
+                  "ris": "1-1"
+                },
+                {
+                  "data": "2025-11-23",
+                  "casa": "Toulouse",
+                  "osp": "Angers",
+                  "ris": "0-1"
+                },
+                {
+                  "data": "2025-03-02",
+                  "casa": "Angers",
+                  "osp": "Toulouse",
+                  "ris": "0-4"
+                },
+                {
+                  "data": "2024-10-20",
+                  "casa": "Toulouse",
+                  "osp": "Angers",
+                  "ris": "1-1"
+                }
+              ],
+              "casa_ult": [
+                {
+                  "data": "2026-12-18",
+                  "avv": "Nice",
+                  "dove": "F",
+                  "ris": "1-3"
+                },
+                {
+                  "data": "2026-12-11",
+                  "avv": "Auxerre",
+                  "dove": "F",
+                  "ris": "1-1"
+                },
+                {
+                  "data": "2026-12-04",
+                  "avv": "Paris Saint-Germain",
+                  "dove": "C",
+                  "ris": "0-2"
+                },
+                {
+                  "data": "2026-11-29",
+                  "avv": "Rennes",
+                  "dove": "C",
+                  "ris": "3-2"
+                },
+                {
+                  "data": "2026-11-21",
+                  "avv": "Lens",
+                  "dove": "F",
+                  "ris": "1-1"
+                }
+              ],
+              "osp_ult": [
+                {
+                  "data": "2026-12-18",
+                  "avv": "Bayonne",
+                  "dove": "F",
+                  "ris": "0-3"
+                },
+                {
+                  "data": "2026-12-12",
+                  "avv": "Strasbourg",
+                  "dove": "C",
+                  "ris": "1-0"
+                },
+                {
+                  "data": "2026-12-05",
+                  "avv": "Monaco",
+                  "dove": "F",
+                  "ris": "1-2"
+                },
+                {
+                  "data": "2026-11-28",
+                  "avv": "Lens",
+                  "dove": "C",
+                  "ris": "2-5"
+                },
+                {
+                  "data": "2026-11-22",
+                  "avv": "Paris FC",
+                  "dove": "F",
+                  "ris": "0-4"
+                }
+              ],
+              "fonte": "Betfred (1X2 4/9 · 10/3 · 5/1), Windrawwin (-200/+333/+550), Foresportia (Toulouse 51,9%, xG 1,56–0,86), Scores24 (risultati, assenti Nicolaisen; Diatta)"
+            }
+          }
         }
       ]
     },
