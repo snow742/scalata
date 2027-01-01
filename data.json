@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2027-01-01T19:50:00+01:00",
+  "aggiornato": "2027-01-01T23:45:00+01:00",
   "giorno": "2027-01-01",
   "titolo": "Consigli di venerdì 1 gennaio",
   "consigli": [
@@ -140,7 +140,7 @@
         "Pistons 20-13, Magic 17-15",
         "Nessun modello trovato: solo mercato"
       ],
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": false,
       "esito": "wait"
     },
@@ -283,7 +283,8 @@
       ],
       "stato": "confermato",
       "scalata": false,
-      "esito": "wait"
+      "esito": "ko",
+      "risultato": "3-1"
     },
     {
       "id": "c01-has-1",
