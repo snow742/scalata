@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2027-01-01T01:55:00+01:00",
+  "aggiornato": "2027-01-01T06:55:00+01:00",
   "giorno": "2027-01-01",
   "titolo": "Consigli di venerdì 1 gennaio",
   "consigli": [
@@ -1833,7 +1833,32 @@
               "stato": "provvisorio",
               "esito": "wait"
             }
-          ]
+          ],
+          "prossimo": {
+            "giorno": "2027-01-02",
+            "data": "02/01",
+            "ora": "20:45",
+            "desc": "AC Monza – AC Milan · Under 3,5",
+            "partita": "AC Monza – AC Milan",
+            "lega": "Serie A",
+            "pick": "Under 3,5",
+            "mercato": "Over/Under 3,5",
+            "q": 1.4,
+            "p": 0.692,
+            "stato": "provvisorio",
+            "esito": "wait",
+            "studio": {
+              "h2h": [],
+              "casa_ult": [],
+              "osp_ult": [],
+              "linea": {
+                "valore": 3.5,
+                "tipo": "totale",
+                "lato": "under"
+              },
+              "fonte": "Wincomparator (Under 3,5 1.40 · Over 2.97), Foresportia (xG 0,84–1,79; media gol Monza 1,2/1,4, Milan 2,0/0,6), Calciomercato (assenti Milan Gabbia, Gila)"
+            }
+          }
         }
       ],
       "tappe": [
