@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2027-01-01T07:55:00+01:00",
+  "aggiornato": "2027-01-01T13:45:00+01:00",
   "giorno": "2027-01-01",
   "titolo": "Consigli di venerdì 1 gennaio",
   "consigli": [
@@ -48,7 +48,7 @@
         "Foresportia 1X 67,6%",
         "Derby DDDWW, 0,8 gol subiti; Blackburn WLLLD"
       ],
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": true,
       "esito": "wait",
       "studio": {
@@ -78,7 +78,7 @@
         "Foresportia xG totale 2,65",
         "Norwich cinque pareggi di fila"
       ],
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": true,
       "esito": "wait",
       "studio": {
@@ -162,7 +162,7 @@
         "Foresportia Over 2,5 57,8%; xG 1,62–0,95",
         "H2H recenti: 3-1 e 4-0 per il Boro"
       ],
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": true,
       "esito": "wait",
       "studio": {
@@ -228,7 +228,7 @@
         "Foresportia West Ham 55,8%",
         "Bristol City cinque sconfitte di fila"
       ],
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": false,
       "esito": "wait"
     },
@@ -252,7 +252,7 @@
         "Foresportia Swansea 44,9%",
         "Swansea WWLDD"
       ],
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": false,
       "esito": "wait"
     },
@@ -676,7 +676,7 @@
               "mercato": "Doppia chance",
               "q": 1.4,
               "p": 0.684,
-              "stato": "provvisorio",
+              "stato": "confermato",
               "esito": "wait"
             }
           ],
@@ -1083,7 +1083,7 @@
               "mercato": "Over/Under 2,5",
               "q": 1.45,
               "p": 0.623,
-              "stato": "provvisorio",
+              "stato": "confermato",
               "esito": "wait"
             }
           ],
@@ -1948,7 +1948,7 @@
               "mercato": "Over/Under 3,5",
               "q": 1.44,
               "p": 0.678,
-              "stato": "provvisorio",
+              "stato": "confermato",
               "esito": "wait"
             }
           ],
