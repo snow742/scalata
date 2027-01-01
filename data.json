@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2027-01-01T19:25:00+01:00",
+  "aggiornato": "2027-01-01T19:50:00+01:00",
   "giorno": "2027-01-01",
   "titolo": "Consigli di venerdì 1 gennaio",
   "consigli": [
@@ -281,7 +281,7 @@
         "Foresportia Under 2,5 51,4%; risultato più probabile 1-0",
         "Everton 0,8 gol fatti nelle ultime 5"
       ],
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": false,
       "esito": "wait"
     },
@@ -307,7 +307,8 @@
       ],
       "stato": "confermato",
       "scalata": false,
-      "esito": "wait"
+      "esito": "ok",
+      "risultato": "0-1"
     }
   ],
   "tris": null,
