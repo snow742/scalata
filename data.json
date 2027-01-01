@@ -1,9 +1,101 @@
 {
   "versione": 1,
-  "aggiornato": "2027-01-01T23:45:00+01:00",
-  "giorno": "2027-01-01",
-  "titolo": "Consigli di venerdì 1 gennaio",
+  "aggiornato": "2027-01-02T00:52:00+01:00",
+  "giorno": "2027-01-02",
+  "titolo": "Consigli di sabato 2 gennaio",
   "consigli": [
+    {
+      "id": "c02-chi-2",
+      "giorno": "2027-01-02",
+      "lega": "NBA",
+      "fase": "Regular season",
+      "data": "Dom 03/01",
+      "ora": "02:00",
+      "casa": "Chicago Bulls",
+      "osp": "Los Angeles Lakers",
+      "mercato": "Vincente (testa a testa)",
+      "pick": "2",
+      "gioco": "Vincono i Lakers a Chicago",
+      "segno": "2",
+      "q": 1.43,
+      "p": 0.722,
+      "pros": [
+        "Polymarket Lakers 70¢ (1,43), senza margine 69%",
+        "Staaty Lakers 81%, spread previsto -10,4",
+        "Lakers 26-8; Bulls 13-20 e 1 vinta nelle ultime 5"
+      ],
+      "stato": "provvisorio",
+      "scalata": true,
+      "esito": "wait",
+      "studio": {
+        "h2h": [],
+        "casa_ult": [
+          {
+            "data": "2026-12-30",
+            "avv": "Boston Celtics",
+            "dove": "C",
+            "ris": "100-115"
+          },
+          {
+            "data": "2026-12-29",
+            "avv": "Atlanta Hawks",
+            "dove": "F",
+            "ris": "111-112"
+          },
+          {
+            "data": "2026-12-26",
+            "avv": "Detroit Pistons",
+            "dove": "C",
+            "ris": "106-115"
+          },
+          {
+            "data": "2026-12-23",
+            "avv": "Miami Heat",
+            "dove": "F",
+            "ris": "143-110"
+          },
+          {
+            "data": "2026-12-21",
+            "avv": "Miami Heat",
+            "dove": "F",
+            "ris": "122-128"
+          }
+        ],
+        "osp_ult": [
+          {
+            "data": "2026-12-31",
+            "avv": "New Orleans Pelicans",
+            "dove": "F",
+            "ris": "116-111"
+          },
+          {
+            "data": "2026-12-29",
+            "avv": "Houston Rockets",
+            "dove": "C",
+            "ris": "131-113"
+          },
+          {
+            "data": "2026-12-27",
+            "avv": "Memphis Grizzlies",
+            "dove": "C",
+            "ris": "110-98"
+          },
+          {
+            "data": "2026-12-25",
+            "avv": "Philadelphia 76ers",
+            "dove": "C",
+            "ris": "104-126"
+          },
+          {
+            "data": "2026-12-23",
+            "avv": "Denver Nuggets",
+            "dove": "C",
+            "ris": "110-132"
+          }
+        ],
+        "fonte": "Polymarket (Lakers 70¢ · Bulls 31¢), Kalshi (Lakers 67–68%), Staaty (Lakers 81%), StatChasers (risultati, assenti Kessler; J. Smith)"
+      }
+    },
     {
       "id": "c01-hou-1",
       "giorno": "2027-01-01",
@@ -29,86 +121,30 @@
       "esito": "wait"
     },
     {
-      "id": "c01-der-1",
-      "giorno": "2027-01-01",
-      "lega": "Championship",
+      "id": "c02-mon-1",
+      "giorno": "2027-01-02",
+      "lega": "Serie A",
       "fase": "Campionato",
-      "data": "Ven 01/01",
-      "ora": "16:00",
-      "casa": "Derby County",
-      "osp": "Blackburn Rovers",
-      "mercato": "Doppia chance",
-      "pick": "1X",
-      "gioco": "Derby vince o pareggia",
-      "segno": "1X",
-      "q": 1.4,
-      "p": 0.684,
-      "pros": [
-        "1X 1.40; 1X2 2.32/3.50/3.07",
-        "Foresportia 1X 67,6%",
-        "Derby DDDWW, 0,8 gol subiti; Blackburn WLLLD"
-      ],
-      "stato": "confermato",
-      "scalata": true,
-      "esito": "ok",
-      "studio": {
-        "h2h": [],
-        "casa_ult": [],
-        "osp_ult": [],
-        "fonte": "Foresportia, Wincomparator"
-      },
-      "risultato": "3-1"
-    },
-    {
-      "id": "c01-nor-1",
-      "giorno": "2027-01-01",
-      "lega": "Championship",
-      "fase": "Campionato",
-      "data": "Ven 01/01",
-      "ora": "16:00",
-      "casa": "Norwich City",
-      "osp": "Lincoln City",
+      "data": "Sab 02/01",
+      "ora": "20:45",
+      "casa": "AC Monza",
+      "osp": "AC Milan",
       "mercato": "Over/Under 3,5",
       "pick": "Under 3,5",
-      "gioco": "Al massimo 3 gol",
+      "gioco": "Massimo 3 gol",
       "segno": "Under 3,5",
-      "q": 1.44,
-      "p": 0.678,
+      "q": 1.4,
+      "p": 0.692,
       "pros": [
-        "Under 3,5 1.44 (Over 2.83)",
-        "Foresportia xG totale 2,65",
-        "Norwich cinque pareggi di fila"
+        "Under 3,5 a 1,40; Over 2,97",
+        "Foresportia xG 0,84–1,79",
+        "Media gol Monza 1,2 fatti / 1,4 subiti"
       ],
-      "stato": "confermato",
+      "stato": "provvisorio",
       "scalata": true,
-      "esito": "ok",
+      "esito": "wait",
       "studio": {
-        "h2h": [
-          {
-            "data": "2026-12-13",
-            "casa": "Lincoln City",
-            "osp": "Norwich City",
-            "ris": "2-2"
-          },
-          {
-            "data": "1961-10-04",
-            "casa": "Norwich City",
-            "osp": "Lincoln City",
-            "ris": "3-2"
-          },
-          {
-            "data": "1961-02-04",
-            "casa": "Lincoln City",
-            "osp": "Norwich City",
-            "ris": "1-4"
-          },
-          {
-            "data": "1960-09-17",
-            "casa": "Norwich City",
-            "osp": "Lincoln City",
-            "ris": "5-1"
-          }
-        ],
+        "h2h": [],
         "casa_ult": [],
         "osp_ult": [],
         "linea": {
@@ -116,9 +152,108 @@
           "tipo": "totale",
           "lato": "under"
         },
-        "fonte": "Livetipsportal, Foresportia"
-      },
-      "risultato": "3-0"
+        "fonte": "Wincomparator (Under 3,5 1.40 · Over 2.97), Foresportia (xG 0,84–1,79; media gol Monza 1,2/1,4, Milan 2,0/0,6), Calciomercato (assenti Milan Gabbia, Gila)"
+      }
+    },
+    {
+      "id": "c02-ray-1",
+      "giorno": "2027-01-02",
+      "lega": "Liga",
+      "fase": "Campionato",
+      "data": "Sab 02/01",
+      "ora": "14:00",
+      "casa": "Rayo Vallecano",
+      "osp": "Atlético Madrid",
+      "mercato": "Over/Under 3,5",
+      "pick": "Under 3,5",
+      "gioco": "Massimo 3 gol",
+      "segno": "Under 3,5",
+      "q": 1.42,
+      "p": 0.685,
+      "pros": [
+        "Under 3,5 1,40–1,45; Over 2,60–2,86",
+        "Foresportia Under 3,5 76,7%, xG 2,46",
+        "Rayo 0,6 gol fatti a partita nelle ultime 5"
+      ],
+      "stato": "provvisorio",
+      "scalata": true,
+      "esito": "wait",
+      "studio": {
+        "h2h": [],
+        "casa_ult": [],
+        "osp_ult": [],
+        "fonte": "Wincomparator (Under 3,5 1,40–1,45 · Over 2,60–2,86), Foresportia (Under 3,5 76,7%, xG 0,88–1,58), Statarea (Over 3,5 28%)",
+        "linea": {
+          "valore": 3.5,
+          "tipo": "totale",
+          "lato": "under"
+        }
+      }
+    },
+    {
+      "id": "c02-sun-1",
+      "giorno": "2027-01-02",
+      "lega": "Premier League",
+      "fase": "Campionato",
+      "data": "Sab 02/01",
+      "ora": "16:00",
+      "casa": "Sunderland",
+      "osp": "Hull City",
+      "mercato": "Over/Under 1,5",
+      "pick": "Over 1,5",
+      "gioco": "Almeno 2 gol",
+      "segno": "Over 1,5",
+      "q": 1.43,
+      "p": 0.68,
+      "pros": [
+        "Over 1,5 1,40–1,45; Under 2,66–2,90",
+        "Foresportia Over 1,5 73,9%, xG 2,18",
+        "Sunderland 1,4 fatti/1,2 subiti; Hull 1,2/1,6"
+      ],
+      "stato": "provvisorio",
+      "scalata": true,
+      "esito": "wait",
+      "studio": {
+        "h2h": [],
+        "casa_ult": [],
+        "osp_ult": [],
+        "fonte": "Wincomparator (Over 1,5 1,40–1,45 · Under 2,66–2,90), Foresportia (Over 1,5 73,9%, xG 1,00–1,18), Statarea (Over 1,5 67%)",
+        "linea": {
+          "valore": 1.5,
+          "tipo": "totale",
+          "lato": "over"
+        }
+      }
+    },
+    {
+      "id": "c02-cag-1",
+      "giorno": "2027-01-02",
+      "lega": "Serie A",
+      "fase": "Campionato",
+      "data": "Sab 02/01",
+      "ora": "12:30",
+      "casa": "Cagliari",
+      "osp": "Genoa",
+      "mercato": "Doppia chance",
+      "pick": "1X",
+      "gioco": "Cagliari vince o pareggia",
+      "segno": "1X",
+      "q": 1.44,
+      "p": 0.672,
+      "pros": [
+        "1X 1,40–1,47; 1X2 2,70/3,00/2,88",
+        "Foresportia 1X 67,6%; Statarea 76%",
+        "Genoa 2,2 gol subiti a partita nelle ultime 5"
+      ],
+      "stato": "provvisorio",
+      "scalata": true,
+      "esito": "wait",
+      "studio": {
+        "h2h": [],
+        "casa_ult": [],
+        "osp_ult": [],
+        "fonte": "Wincomparator (1X 1,40–1,47 · 1X2 2,70/3,00/2,88), Foresportia (1X 67,6%, xG 1,13–1,10), Statarea (1X 76%)"
+      }
     },
     {
       "id": "c01-det-1",
@@ -145,171 +280,154 @@
       "esito": "wait"
     },
     {
-      "id": "c01-mid-1",
-      "giorno": "2027-01-01",
-      "lega": "Championship",
+      "id": "c02-mco-1",
+      "giorno": "2027-01-02",
+      "lega": "Ligue 1",
       "fase": "Campionato",
-      "data": "Ven 01/01",
-      "ora": "16:00",
-      "casa": "Middlesbrough",
-      "osp": "Preston North End",
-      "mercato": "Over/Under 2,5",
-      "pick": "Over 2,5",
-      "gioco": "Almeno 3 gol",
-      "segno": "Over 2,5",
-      "q": 1.45,
-      "p": 0.623,
+      "data": "Sab 02/01",
+      "ora": "21:00",
+      "casa": "AS Monaco",
+      "osp": "OGC Nice",
+      "mercato": "Over/Under 3,5",
+      "pick": "Under 3,5",
+      "gioco": "Massimo 3 gol",
+      "segno": "Under 3,5",
+      "q": 1.48,
+      "p": 0.643,
       "pros": [
-        "Over 2,5 1.45–1.46 (Under 2.50–2.63)",
-        "Foresportia Over 2,5 57,8%; xG 1,62–0,95",
-        "H2H recenti: 3-1 e 4-0 per il Boro"
+        "Under 3,5 1,44–1,52; Over 2,01–2,70",
+        "Foresportia Under 3,5 73,1%",
+        "Quota 1,46–1,50: per lo storico serve p più alta"
       ],
-      "stato": "confermato",
-      "scalata": true,
-      "esito": "ok",
-      "studio": {
-        "h2h": [
-          {
-            "data": "2026-12-12",
-            "casa": "Preston North End",
-            "osp": "Middlesbrough",
-            "ris": "1-3"
-          },
-          {
-            "data": "2026-01-24",
-            "casa": "Middlesbrough",
-            "osp": "Preston North End",
-            "ris": "4-0"
-          },
-          {
-            "data": "2025-09-13",
-            "casa": "Preston North End",
-            "osp": "Middlesbrough",
-            "ris": "2-2"
-          },
-          {
-            "data": "2025-01-25",
-            "casa": "Preston North End",
-            "osp": "Middlesbrough",
-            "ris": "2-1"
-          },
-          {
-            "data": "2024-09-14",
-            "casa": "Middlesbrough",
-            "osp": "Preston North End",
-            "ris": "1-1"
-          }
-        ],
-        "casa_ult": [],
-        "osp_ult": [],
-        "linea": {
-          "valore": 2.5,
-          "tipo": "totale",
-          "lato": "over"
-        },
-        "fonte": "Livetipsportal, Foresportia"
-      },
-      "risultato": "7-1"
-    },
-    {
-      "id": "c01-whu-1",
-      "giorno": "2027-01-01",
-      "lega": "Championship",
-      "fase": "Campionato",
-      "data": "Ven 01/01",
-      "ora": "16:00",
-      "casa": "Bristol City",
-      "osp": "West Ham United",
-      "mercato": "Esito finale 1X2",
-      "pick": "2",
-      "gioco": "Vince il West Ham in trasferta",
-      "segno": "2",
-      "q": 1.65,
-      "p": 0.583,
-      "pros": [
-        "bet365 West Ham 1.65",
-        "Foresportia West Ham 55,8%",
-        "Bristol City cinque sconfitte di fila"
-      ],
-      "stato": "confermato",
+      "stato": "provvisorio",
       "scalata": false,
-      "esito": "ok",
-      "risultato": "1-2"
+      "esito": "wait"
     },
     {
-      "id": "c01-swa-1",
-      "giorno": "2027-01-01",
-      "lega": "Championship",
+      "id": "c02-rom-1",
+      "giorno": "2027-01-02",
+      "lega": "Serie A",
       "fase": "Campionato",
-      "data": "Ven 01/01",
-      "ora": "16:00",
-      "casa": "Swansea City",
-      "osp": "Charlton Athletic",
+      "data": "Sab 02/01",
+      "ora": "18:00",
+      "casa": "AS Roma",
+      "osp": "Frosinone",
       "mercato": "Esito finale 1X2",
       "pick": "1",
-      "gioco": "Vince lo Swansea in casa",
+      "gioco": "Vince la Roma",
       "segno": "1",
-      "q": 1.57,
-      "p": 0.579,
+      "q": 1.44,
+      "p": 0.632,
       "pros": [
-        "bet365 Swansea 1.57",
-        "Foresportia Swansea 44,9%",
-        "Swansea WWLDD"
+        "1X2 Betfred 4/9 · 5/1 · 5/1",
+        "Foresportia Roma 56,4%, xG 1,81–1,00",
+        "Statarea Roma 55%, Over 1,5 95%"
       ],
-      "stato": "confermato",
-      "scalata": false,
-      "esito": "ok",
-      "risultato": "3-1"
+      "stato": "provvisorio",
+      "scalata": true,
+      "esito": "wait",
+      "studio": {
+        "h2h": [],
+        "casa_ult": [],
+        "osp_ult": [],
+        "fonte": "Betfred (1X2 4/9 · 5/1 · 5/1), Foresportia (Roma 56,4%, xG 1,81–1,00)"
+      }
     },
     {
-      "id": "c01-lee-1",
-      "giorno": "2027-01-01",
+      "id": "c02-bou-1",
+      "giorno": "2027-01-02",
       "lega": "Premier League",
       "fase": "Campionato",
-      "data": "Ven 01/01",
-      "ora": "21:00",
-      "casa": "Leeds United",
-      "osp": "Everton",
-      "mercato": "Over/Under 2,5",
-      "pick": "Under 2,5",
-      "gioco": "Al massimo 2 gol",
-      "segno": "Under 2,5",
-      "q": 1.74,
-      "p": 0.539,
+      "data": "Sab 02/01",
+      "ora": "18:30",
+      "casa": "AFC Bournemouth",
+      "osp": "Aston Villa",
+      "mercato": "GG/NG",
+      "pick": "GG",
+      "gioco": "Segnano entrambe",
+      "segno": "GG",
+      "q": 1.47,
+      "p": 0.626,
       "pros": [
-        "DraftKings Under 2,5 -135 (1.74)",
-        "Foresportia Under 2,5 51,4%; risultato più probabile 1-0",
-        "Everton 0,8 gol fatti nelle ultime 5"
+        "GG 1,44–1,50; NG 2,45–2,62",
+        "Foresportia GG 60,8%, xG 2,74",
+        "Villa 3,0 gol fatti a partita nelle ultime 5"
       ],
-      "stato": "confermato",
+      "stato": "provvisorio",
       "scalata": false,
-      "esito": "ko",
-      "risultato": "3-1"
+      "esito": "wait"
     },
     {
-      "id": "c01-has-1",
-      "giorno": "2027-01-01",
-      "lega": "Saudi Pro League",
+      "id": "c02-fio-1",
+      "giorno": "2027-01-02",
+      "lega": "Serie A",
       "fase": "Campionato",
-      "data": "Ven 01/01",
-      "ora": "17:30",
-      "casa": "Al Nassr",
-      "osp": "Al Hilal",
-      "mercato": "Esito finale 1X2",
-      "pick": "2",
-      "gioco": "Vince l'Al Hilal in trasferta",
-      "segno": "2",
-      "q": 1.88,
-      "p": 0.472,
+      "data": "Sab 02/01",
+      "ora": "15:00",
+      "casa": "Fiorentina",
+      "osp": "Lazio",
+      "mercato": "GG/NG",
+      "pick": "GG",
+      "gioco": "Segnano entrambe",
+      "segno": "GG",
+      "q": 1.53,
+      "p": 0.619,
       "pros": [
-        "Al Hilal 1.88; Nassr 3.63, X 3.79",
-        "Foresportia Al Hilal 39,8%",
-        "Al Hilal DWWWW, 3 gol subiti nelle ultime 5"
+        "GG -188 (1,53), NG +137",
+        "Statarea GG 65%",
+        "Fiorentina 2,13 gol subiti, Lazio 2,50 fatti"
       ],
-      "stato": "confermato",
+      "stato": "provvisorio",
       "scalata": false,
-      "esito": "ok",
-      "risultato": "0-1"
+      "esito": "wait"
+    },
+    {
+      "id": "c02-tou-1",
+      "giorno": "2027-01-02",
+      "lega": "Ligue 1",
+      "fase": "Campionato",
+      "data": "Sab 02/01",
+      "ora": "21:00",
+      "casa": "Toulouse",
+      "osp": "Angers",
+      "mercato": "Esito finale 1X2",
+      "pick": "1",
+      "gioco": "Vince il Toulouse",
+      "segno": "1",
+      "q": 1.48,
+      "p": 0.619,
+      "pros": [
+        "1X2 1,43–1,55 / 4,20–4,70 / 5,80–6,50",
+        "Statarea Toulouse 57%",
+        "Vittoria in casa sopra 1,45: da evitare"
+      ],
+      "stato": "provvisorio",
+      "scalata": false,
+      "esito": "wait"
+    },
+    {
+      "id": "c02-bri-1",
+      "giorno": "2027-01-02",
+      "lega": "Premier League",
+      "fase": "Campionato",
+      "data": "Sab 02/01",
+      "ora": "13:30",
+      "casa": "Brighton & Hove Albion",
+      "osp": "Manchester United",
+      "mercato": "GG/NG",
+      "pick": "GG",
+      "gioco": "Segnano entrambe",
+      "segno": "GG",
+      "q": 1.5,
+      "p": 0.601,
+      "pros": [
+        "GG 1,48–1,52; NG 2,35–2,52",
+        "Foresportia GG 54,5%",
+        "Brighton 2,2 fatti, United 2,0 fatti (ultime 5)"
+      ],
+      "stato": "provvisorio",
+      "scalata": false,
+      "esito": "wait"
     }
   ],
   "tris": null,
@@ -690,109 +808,47 @@
             {
               "giorno": "2027-01-02",
               "data": "02/01",
-              "ora": "18:00",
-              "desc": "AS Roma – Frosinone · 1",
-              "partita": "AS Roma – Frosinone",
+              "ora": "12:30",
+              "desc": "Cagliari – Genoa · 1X",
+              "partita": "Cagliari – Genoa",
               "lega": "Serie A",
-              "pick": "1",
-              "mercato": "Esito finale 1X2",
+              "pick": "1X",
+              "mercato": "Doppia chance",
               "q": 1.44,
-              "p": 0.632,
+              "p": 0.672,
               "stato": "provvisorio",
               "esito": "wait",
               "studio": {
                 "h2h": [],
                 "casa_ult": [],
                 "osp_ult": [],
-                "fonte": "Betfred (1X2 4/9 · 5/1 · 5/1), Foresportia (Roma 56,4%, xG 1,81–1,00)"
+                "fonte": "Wincomparator (1X 1,40–1,47 · 1X2 2,70/3,00/2,88), Foresportia (1X 67,6%, xG 1,13–1,10), Statarea (1X 76%)"
               }
             }
           ],
           "prossimo": {
             "giorno": "2027-01-02",
-            "data": "03/01",
-            "ora": "02:00",
-            "desc": "Chicago Bulls – Los Angeles Lakers · 2",
-            "partita": "Chicago Bulls – Los Angeles Lakers",
-            "lega": "NBA",
-            "pick": "2",
-            "mercato": "Vincente (testa a testa)",
+            "data": "02/01",
+            "ora": "16:00",
+            "desc": "Sunderland – Hull City · Over 1,5",
+            "partita": "Sunderland – Hull City",
+            "lega": "Premier League",
+            "pick": "Over 1,5",
+            "mercato": "Over/Under 1,5",
             "q": 1.43,
-            "p": 0.722,
+            "p": 0.68,
             "stato": "provvisorio",
             "esito": "wait",
-            "pros": [
-              "Polymarket Lakers 70¢ (1,43), senza margine 69%",
-              "Staaty Lakers 81%, spread previsto -10,4",
-              "Lakers 26-8; Bulls 13-20 e 1 vinta nelle ultime 5"
-            ],
             "studio": {
               "h2h": [],
-              "casa_ult": [
-                {
-                  "data": "2026-12-30",
-                  "avv": "Boston Celtics",
-                  "dove": "C",
-                  "ris": "100-115"
-                },
-                {
-                  "data": "2026-12-29",
-                  "avv": "Atlanta Hawks",
-                  "dove": "F",
-                  "ris": "111-112"
-                },
-                {
-                  "data": "2026-12-26",
-                  "avv": "Detroit Pistons",
-                  "dove": "C",
-                  "ris": "106-115"
-                },
-                {
-                  "data": "2026-12-23",
-                  "avv": "Miami Heat",
-                  "dove": "F",
-                  "ris": "143-110"
-                },
-                {
-                  "data": "2026-12-21",
-                  "avv": "Miami Heat",
-                  "dove": "F",
-                  "ris": "122-128"
-                }
-              ],
-              "osp_ult": [
-                {
-                  "data": "2026-12-31",
-                  "avv": "New Orleans Pelicans",
-                  "dove": "F",
-                  "ris": "116-111"
-                },
-                {
-                  "data": "2026-12-29",
-                  "avv": "Houston Rockets",
-                  "dove": "C",
-                  "ris": "131-113"
-                },
-                {
-                  "data": "2026-12-27",
-                  "avv": "Memphis Grizzlies",
-                  "dove": "C",
-                  "ris": "110-98"
-                },
-                {
-                  "data": "2026-12-25",
-                  "avv": "Philadelphia 76ers",
-                  "dove": "C",
-                  "ris": "104-126"
-                },
-                {
-                  "data": "2026-12-23",
-                  "avv": "Denver Nuggets",
-                  "dove": "C",
-                  "ris": "110-132"
-                }
-              ],
-              "fonte": "Polymarket (Lakers 70¢ · Bulls 31¢), Kalshi (Lakers 67–68%), Staaty (Lakers 81%), StatChasers (risultati, assenti Kessler; J. Smith)"
+              "casa_ult": [],
+              "osp_ult": [],
+              "fonte": "Wincomparator (Over 1,5 1,40–1,45 · Under 2,66–2,90), Foresportia (Over 1,5 73,9%, xG 1,00–1,18), Statarea (Over 1,5 67%)",
+              "linea": {
+                "valore": 1.5,
+                "tipo": "totale",
+                "lato": "over"
+              }
             }
           }
         }
@@ -1183,6 +1239,58 @@
               "risultato": "7-1"
             }
           ]
+        },
+        {
+          "inizio": "2027-01-02",
+          "fine": null,
+          "fine_data": null,
+          "steps": [
+            {
+              "giorno": "2027-01-02",
+              "data": "02/01",
+              "ora": "14:00",
+              "desc": "Rayo Vallecano – Atlético Madrid · Under 3,5",
+              "partita": "Rayo Vallecano – Atlético Madrid",
+              "lega": "Liga",
+              "pick": "Under 3,5",
+              "mercato": "Over/Under 3,5",
+              "q": 1.42,
+              "p": 0.685,
+              "stato": "provvisorio",
+              "esito": "wait",
+              "studio": {
+                "h2h": [],
+                "casa_ult": [],
+                "osp_ult": [],
+                "fonte": "Wincomparator (Under 3,5 1,40–1,45 · Over 2,60–2,86), Foresportia (Under 3,5 76,7%, xG 0,88–1,58), Statarea (Over 3,5 28%)",
+                "linea": {
+                  "valore": 3.5,
+                  "tipo": "totale",
+                  "lato": "under"
+                }
+              }
+            }
+          ],
+          "prossimo": {
+            "giorno": "2027-01-02",
+            "data": "02/01",
+            "ora": "18:00",
+            "desc": "AS Roma – Frosinone · 1",
+            "partita": "AS Roma – Frosinone",
+            "lega": "Serie A",
+            "pick": "1",
+            "mercato": "Esito finale 1X2",
+            "q": 1.44,
+            "p": 0.632,
+            "stato": "provvisorio",
+            "esito": "wait",
+            "studio": {
+              "h2h": [],
+              "casa_ult": [],
+              "osp_ult": [],
+              "fonte": "Betfred (1X2 4/9 · 5/1 · 5/1), Foresportia (Roma 56,4%, xG 1,81–1,00)"
+            }
+          }
         }
       ]
     },
@@ -1955,7 +2063,94 @@
                 "fonte": "Wincomparator (Under 3,5 1.40 · Over 2.97), Foresportia (xG 0,84–1,79; media gol Monza 1,2/1,4, Milan 2,0/0,6), Calciomercato (assenti Milan Gabbia, Gila)"
               }
             }
-          ]
+          ],
+          "prossimo": {
+            "giorno": "2027-01-02",
+            "data": "03/01",
+            "ora": "02:00",
+            "desc": "Chicago Bulls – Los Angeles Lakers · 2",
+            "partita": "Chicago Bulls – Los Angeles Lakers",
+            "lega": "NBA",
+            "pick": "2",
+            "mercato": "Vincente (testa a testa)",
+            "q": 1.43,
+            "p": 0.722,
+            "stato": "provvisorio",
+            "esito": "wait",
+            "pros": [
+              "Polymarket Lakers 70¢ (1,43), senza margine 69%",
+              "Staaty Lakers 81%, spread previsto -10,4",
+              "Lakers 26-8; Bulls 13-20 e 1 vinta nelle ultime 5"
+            ],
+            "studio": {
+              "h2h": [],
+              "casa_ult": [
+                {
+                  "data": "2026-12-30",
+                  "avv": "Boston Celtics",
+                  "dove": "C",
+                  "ris": "100-115"
+                },
+                {
+                  "data": "2026-12-29",
+                  "avv": "Atlanta Hawks",
+                  "dove": "F",
+                  "ris": "111-112"
+                },
+                {
+                  "data": "2026-12-26",
+                  "avv": "Detroit Pistons",
+                  "dove": "C",
+                  "ris": "106-115"
+                },
+                {
+                  "data": "2026-12-23",
+                  "avv": "Miami Heat",
+                  "dove": "F",
+                  "ris": "143-110"
+                },
+                {
+                  "data": "2026-12-21",
+                  "avv": "Miami Heat",
+                  "dove": "F",
+                  "ris": "122-128"
+                }
+              ],
+              "osp_ult": [
+                {
+                  "data": "2026-12-31",
+                  "avv": "New Orleans Pelicans",
+                  "dove": "F",
+                  "ris": "116-111"
+                },
+                {
+                  "data": "2026-12-29",
+                  "avv": "Houston Rockets",
+                  "dove": "C",
+                  "ris": "131-113"
+                },
+                {
+                  "data": "2026-12-27",
+                  "avv": "Memphis Grizzlies",
+                  "dove": "C",
+                  "ris": "110-98"
+                },
+                {
+                  "data": "2026-12-25",
+                  "avv": "Philadelphia 76ers",
+                  "dove": "C",
+                  "ris": "104-126"
+                },
+                {
+                  "data": "2026-12-23",
+                  "avv": "Denver Nuggets",
+                  "dove": "C",
+                  "ris": "110-132"
+                }
+              ],
+              "fonte": "Polymarket (Lakers 70¢ · Bulls 31¢), Kalshi (Lakers 67–68%), Staaty (Lakers 81%), StatChasers (risultati, assenti Kessler; J. Smith)"
+            }
+          }
         }
       ],
       "tappe": [
@@ -2137,6 +2332,14 @@
       "p": 0.684,
       "esito": "ok",
       "risultato": "3-1"
+    },
+    {
+      "giorno": "2027-01-02",
+      "data": "03/01",
+      "desc": "Chicago Bulls – Los Angeles Lakers · 2",
+      "q": 1.43,
+      "p": 0.722,
+      "esito": "wait"
     }
   ]
 }
