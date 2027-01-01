@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2027-01-01T00:59:00+01:00",
+  "aggiornato": "2027-01-01T01:55:00+01:00",
   "giorno": "2027-01-01",
   "titolo": "Consigli di venerdì 1 gennaio",
   "consigli": [
@@ -679,7 +679,27 @@
               "stato": "provvisorio",
               "esito": "wait"
             }
-          ]
+          ],
+          "prossimo": {
+            "giorno": "2027-01-02",
+            "data": "02/01",
+            "ora": "18:00",
+            "desc": "AS Roma – Frosinone · 1",
+            "partita": "AS Roma – Frosinone",
+            "lega": "Serie A",
+            "pick": "1",
+            "mercato": "Esito finale 1X2",
+            "q": 1.44,
+            "p": 0.632,
+            "stato": "provvisorio",
+            "esito": "wait",
+            "studio": {
+              "h2h": [],
+              "casa_ult": [],
+              "osp_ult": [],
+              "fonte": "Betfred (1X2 4/9 · 5/1 · 5/1), Foresportia (Roma 56,4%, xG 1,81–1,00)"
+            }
+          }
         }
       ],
       "parte": {
