@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2027-01-02T05:50:00+01:00",
+  "aggiornato": "2027-01-02T09:45:00+01:00",
   "giorno": "2027-01-02",
   "titolo": "Consigli di sabato 2 gennaio",
   "consigli": [
@@ -246,7 +246,7 @@
         "Foresportia 1X 67,6%; Statarea 76%",
         "Genoa 2,2 gol subiti a partita nelle ultime 5"
       ],
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": true,
       "esito": "wait",
       "studio": {
@@ -818,7 +818,7 @@
               "mercato": "Doppia chance",
               "q": 1.44,
               "p": 0.672,
-              "stato": "provvisorio",
+              "stato": "confermato",
               "esito": "wait",
               "studio": {
                 "h2h": [],
