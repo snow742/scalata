@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2027-01-02T09:45:00+01:00",
+  "aggiornato": "2027-01-02T11:45:00+01:00",
   "giorno": "2027-01-02",
   "titolo": "Consigli di sabato 2 gennaio",
   "consigli": [
@@ -176,7 +176,7 @@
         "Foresportia Under 3,5 76,7%, xG 2,46",
         "Rayo 0,6 gol fatti a partita nelle ultime 5"
       ],
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": true,
       "esito": "wait",
       "studio": {
@@ -427,7 +427,7 @@
         "Foresportia GG 54,5%",
         "Brighton 2,2 fatti, United 2,0 fatti (ultime 5)"
       ],
-      "stato": "provvisorio",
+      "stato": "confermato",
       "scalata": false,
       "esito": "wait"
     }
@@ -1258,7 +1258,7 @@
               "mercato": "Over/Under 3,5",
               "q": 1.42,
               "p": 0.685,
-              "stato": "provvisorio",
+              "stato": "confermato",
               "esito": "wait",
               "studio": {
                 "h2h": [],
