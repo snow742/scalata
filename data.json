@@ -1,6 +1,6 @@
 {
   "versione": 1,
-  "aggiornato": "2027-01-02T00:52:00+01:00",
+  "aggiornato": "2027-01-02T04:50:00+01:00",
   "giorno": "2027-01-02",
   "titolo": "Consigli di sabato 2 gennaio",
   "consigli": [
@@ -277,7 +277,8 @@
       ],
       "stato": "confermato",
       "scalata": false,
-      "esito": "wait"
+      "esito": "ok",
+      "risultato": "119-104"
     },
     {
       "id": "c02-mco-1",
